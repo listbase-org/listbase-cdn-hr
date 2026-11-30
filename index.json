@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-11-30T02:18:09.372Z",
-  "total_datasets": 532,
-  "total_records": 835037,
+  "generated": "2026-11-30T02:18:18.402Z",
+  "total_datasets": 533,
+  "total_records": 835075,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -4547,6 +4547,33 @@
         "xlsx": {
           "name": "hr-melodije-hrvatskog-jadrana-skladbe_HR.xlsx",
           "size": 8728
+        }
+      }
+    },
+    {
+      "id": "hr-opatijski-festival-nagradene-pjesme",
+      "name": "Opatijski festival — nagrađene pjesme (1958.–1986.)",
+      "category": "music",
+      "record_count": 38,
+      "columns": [
+        "year",
+        "performer",
+        "song",
+        "composer",
+        "lyricist",
+        "awards"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Opatijski_festival",
+      "updated": "2026-11",
+      "size": 10919,
+      "files": {
+        "csv": {
+          "name": "hr-opatijski-festival-nagradene-pjesme_HR.csv",
+          "size": 4736
+        },
+        "xlsx": {
+          "name": "hr-opatijski-festival-nagradene-pjesme_HR.xlsx",
+          "size": 9513
         }
       }
     },

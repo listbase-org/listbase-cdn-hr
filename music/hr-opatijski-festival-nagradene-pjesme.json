@@ -1,0 +1,360 @@
+{
+  "id": "hr-opatijski-festival-nagradene-pjesme",
+  "name": "Opatijski festival — nagrađene pjesme (1958.–1986.)",
+  "title": "Opatijski festival — nagrađene pjesme (1958.–1986.)",
+  "description": "Nagrađene pjesme Opatijskog festivala zabavne glazbe od 1958. do 1986. s izvođačima, skladateljima, tekstopiscima i osvojenim nagradama.",
+  "category": "music",
+  "source": "https://hr.wikipedia.org/wiki/Opatijski_festival",
+  "source_url": "https://hr.wikipedia.org/wiki/Opatijski_festival",
+  "updated": "2026-11",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "performer",
+      "label": "Performer",
+      "type": "string"
+    },
+    {
+      "key": "song",
+      "label": "Song",
+      "type": "string"
+    },
+    {
+      "key": "composer",
+      "label": "Composer",
+      "type": "string"
+    },
+    {
+      "key": "lyricist",
+      "label": "Lyricist",
+      "type": "string"
+    },
+    {
+      "key": "awards",
+      "label": "Awards",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1958,
+      "performer": "Zdenka Vučković i Ivo Robić / Marjana Deržaj i Dušan Jakšić",
+      "song": "Mala djevojčica",
+      "composer": "Vandekar",
+      "lyricist": "Ruben",
+      "awards": "I nagrada slušalaca Radio Zagreba, I nagrada slušalaca Radio Ljubljane, II nagrada slušalaca Radio Beograda"
+    },
+    {
+      "year": 1958,
+      "performer": "Dušan Jakšić / Anica Zubović",
+      "song": "More, more",
+      "composer": "Miroslav Biro",
+      "lyricist": "Norbert Neugebauer",
+      "awards": "I nagrada slušalaca Radio Beograda, II nagrada slušalaca Radio Zagreba"
+    },
+    {
+      "year": 1958,
+      "performer": "Toni Kljaković",
+      "song": "Sretna luka",
+      "composer": "Milutin Vandekar",
+      "lyricist": "Alka Ruben",
+      "awards": "I nagrada publike u dvorani"
+    },
+    {
+      "year": 1958,
+      "performer": "Beti Jurković i Marjana Deržaj",
+      "song": "Vozi me vlak",
+      "composer": "Jože Privšek",
+      "lyricist": "Aleksandar Skale",
+      "awards": "I. nagrada slušalaca jugoslavenskih RTV-stanica, II. nagrada stručnog žirija"
+    },
+    {
+      "year": 1958,
+      "performer": "Zdenka Vučković i Lola Novaković",
+      "song": "Kućica u cveću",
+      "composer": "Žarko Roje",
+      "lyricist": "Žarko Roje",
+      "awards": "II. nagrada slušalaca u dvorani, II. nagrada žirija jugoslavenskih RTV - stanica"
+    },
+    {
+      "year": 1958,
+      "performer": "Anica Zubović",
+      "song": "Okrećem listove kalendara",
+      "composer": "Dragiša Dukić",
+      "lyricist": "Drago Britvić",
+      "awards": "I. nagrada žirija jugoslavenskih RTV-stanica, II. nagrada strunog žirija"
+    },
+    {
+      "year": 1959,
+      "performer": "Vice Vukov / Dušan Jakšić",
+      "song": "Mirno teku rijeke",
+      "composer": "Miroslav Biro",
+      "lyricist": "Drago Britvić",
+      "awards": "I nagrada slušalaca Radio Beograda, II nagrada slušalaca Radio Zagreba i nagrada za najbolji tekst"
+    },
+    {
+      "year": 1959,
+      "performer": "Dušan Jakšić i Tihomir Petrović",
+      "song": "Priča sata",
+      "composer": "Mihailo Živanović",
+      "lyricist": "Nikola Drenovac",
+      "awards": "II. nagrada"
+    },
+    {
+      "year": 1959,
+      "performer": "Anica Zubović i Vice Vukov",
+      "song": "Stih u pijesku",
+      "composer": "Mario Nardelli",
+      "lyricist": "Mario Nardelli",
+      "awards": "II. nagrada"
+    },
+    {
+      "year": 1959,
+      "performer": "Marjana Deržaj i Beti Jurković",
+      "song": "Prišla je pomlad",
+      "composer": "Vladimir Stiasny",
+      "lyricist": "Lev Svetek",
+      "awards": "III. nagrada"
+    },
+    {
+      "year": 1959,
+      "performer": "Gabi Novak i Tihomir Petrović",
+      "song": "Već davno",
+      "composer": "Mirko Šouc",
+      "lyricist": "Sava Šandorov",
+      "awards": "III. nagrada"
+    },
+    {
+      "year": 1960,
+      "performer": "Đorđe Marjanović",
+      "song": "Pesma raznosača mleka",
+      "composer": "Dušan Vidak",
+      "lyricist": "Olivera Živković",
+      "awards": "I nagrada slušalaca jugoslovenskih radio i TV stanica"
+    },
+    {
+      "year": 1960,
+      "performer": "Đorđe Marjanović / Marko Novosel",
+      "song": "Prodavač novina",
+      "composer": "Mario Bogliuni",
+      "lyricist": "Igor Krimov",
+      "awards": "II nagrada žirija muzičke kritike, III nagrada slušalaca JRT"
+    },
+    {
+      "year": 1961,
+      "performer": "Dušan Jakšić / Marko Novosel",
+      "song": "Julijana",
+      "composer": "Dušan Jakšić",
+      "lyricist": "Olivera Živković",
+      "awards": "I nagrada slušalaca JRT, I nagrada žirija muzičke kritike, II nagrada publike u dvorani"
+    },
+    {
+      "year": 1961,
+      "performer": "Lola Novaković / Vice Vukov",
+      "song": "Jednom u gradu ko zna kom",
+      "composer": "Angelo Vlatković",
+      "lyricist": "Slobodan Marković",
+      "awards": "I nagrada publike, II nagrada žirija, II nagrada slušalica JRT"
+    },
+    {
+      "year": 1961,
+      "performer": "Anica Zubović / Dušan Jakšić",
+      "song": "Tišina bez suza",
+      "composer": "Dušan Vidak",
+      "lyricist": "Vera Jakovljević",
+      "awards": "III nagrada slušalaca jugoslovenskih radio i TV stanica"
+    },
+    {
+      "year": 1962,
+      "performer": "Nina Spirova / Zoran Georgiev",
+      "song": "Eden baknež",
+      "composer": "Petar Pešev",
+      "lyricist": "Hristo Krstevski",
+      "awards": "I nagrada publike u dvorani i slušalaca 8 RTV"
+    },
+    {
+      "year": 1963,
+      "performer": "Dušan Jakšić / Vice Vukov",
+      "song": "Otišla si s lastama",
+      "composer": "Dušan Jakšić",
+      "lyricist": "Đorđe Marjanović",
+      "awards": "I. nagrada stručnog žirija, II. nagrada publike"
+    },
+    {
+      "year": 1963,
+      "performer": "Drago Diklić / Senka Veletanlić",
+      "song": "Oprosti, volim te",
+      "composer": "Drago Diklić",
+      "lyricist": "Ivica Krajač",
+      "awards": "III: nagrada stručnog žirija"
+    },
+    {
+      "year": 1963,
+      "performer": "Anica Zubović i Dušan Jakšić",
+      "song": "Kad jednom odeš",
+      "composer": "Aleksandar Nećak",
+      "lyricist": "Milan Kotlić",
+      "awards": "I. nagrada publike"
+    },
+    {
+      "year": 1963,
+      "performer": "Tereza Kesovija i Sabahudin Kurt",
+      "song": "Poruka mora",
+      "composer": "Mario Nardelli",
+      "lyricist": "Mario Nardelli",
+      "awards": "II. nagrada stručnog žirija, III. nagrada publike"
+    },
+    {
+      "year": 1964,
+      "performer": "Lado Leskovar / Đorđe Marjanović",
+      "song": "\"Potraži me u predgrađu\"",
+      "composer": "Zdenko Runjić",
+      "lyricist": "Drago Britvić",
+      "awards": ""
+    },
+    {
+      "year": 1965,
+      "performer": "Zafir Hadžimanov / Dragan Stojnić",
+      "song": "Zašto dolazis samo s kišom",
+      "composer": "Alfons Vučer",
+      "lyricist": "Vesna Lukatela",
+      "awards": ""
+    },
+    {
+      "year": 1966,
+      "performer": "Gabi Novak",
+      "song": "Adrese moje mladosti",
+      "composer": "Stipica Kalogjera",
+      "lyricist": "Arsen Dedić",
+      "awards": ""
+    },
+    {
+      "year": 1966,
+      "performer": "Arsen Dedić / Dragan Stojnić",
+      "song": "Ni ti ni ja",
+      "composer": "Arsen Dedić",
+      "lyricist": "Arsen Dedić / Zvonimir Golob",
+      "awards": "I nagrada stručnog žirija"
+    },
+    {
+      "year": 1967,
+      "performer": "Elda Viler",
+      "song": "Na deževen dan",
+      "composer": "Jure Robežnik",
+      "lyricist": "E. Budau",
+      "awards": ""
+    },
+    {
+      "year": 1968,
+      "performer": "Tereza Kesovija / Kvartet 4M",
+      "song": "\"Tvoj glas\"",
+      "composer": "",
+      "lyricist": "",
+      "awards": ""
+    },
+    {
+      "year": 1970,
+      "performer": "Ana Štefok",
+      "song": "Želim malo nježnosti i ljubavi",
+      "composer": "Alfi Kabiljo",
+      "lyricist": "Alfi Kabiljo",
+      "awards": ""
+    },
+    {
+      "year": 1973,
+      "performer": "Zdravko Čolić",
+      "song": "\"Gori Vatra\"",
+      "composer": "Kemal Monteno",
+      "lyricist": "Kemal Monteno",
+      "awards": ""
+    },
+    {
+      "year": 1974,
+      "performer": "Korni grupa",
+      "song": "Generacija 42",
+      "composer": "Kornelije Kovač",
+      "lyricist": "Kornelije Kovač",
+      "awards": ""
+    },
+    {
+      "year": 1975,
+      "performer": "Pepel in kri",
+      "song": "Dan ljubezni",
+      "composer": "Tadej Hrušovar",
+      "lyricist": "Dušan Velkaverh",
+      "awards": ""
+    },
+    {
+      "year": 1976,
+      "performer": "grupa Ambasadori",
+      "song": "Ne mogu skriti svoju bol",
+      "composer": "Slobodan Vujević",
+      "lyricist": "Slobodan Vujević",
+      "awards": ""
+    },
+    {
+      "year": 1978,
+      "performer": "Oliver Dragojević",
+      "song": "Zbogom ostaj ljubavi",
+      "composer": "Zdenko Runjić",
+      "lyricist": "Momčilo Popadić, M. Labić",
+      "awards": ""
+    },
+    {
+      "year": 1979,
+      "performer": "Novi fosili",
+      "song": "Sklopi oči",
+      "composer": "Rajko Dujmić",
+      "lyricist": "Dea Volarić",
+      "awards": ""
+    },
+    {
+      "year": 1980,
+      "performer": "Novi fosili",
+      "song": "Najdraže moje",
+      "composer": "Rajko Dujmić",
+      "lyricist": "Dea Volarić",
+      "awards": ""
+    },
+    {
+      "year": 1984,
+      "performer": "Oliver Dragojević",
+      "song": "Kamen ispod glave",
+      "composer": "Zdenko Runjić",
+      "lyricist": "Jakša Fiamengo",
+      "awards": "I nagrada žirija jugoslavenskih radio-stanica - „Zlatna kamelija“"
+    },
+    {
+      "year": 1985,
+      "performer": "Seid Memić Vajta",
+      "song": "\"Labudovi moji\"",
+      "composer": "N. Vučina",
+      "lyricist": "I. Vinković",
+      "awards": ""
+    },
+    {
+      "year": 1986,
+      "performer": "Zorica Kondža",
+      "song": "Bar da znam",
+      "composer": "Aleksandar Sanja Ilić",
+      "lyricist": "Mladen Popović",
+      "awards": ""
+    }
+  ],
+  "meta": {
+    "title": "Opatijski festival — nagrađene pjesme (1958.–1986.) - Free Download",
+    "description": "Nagrađene pjesme Opatijskog festivala zabavne glazbe od 1958. do 1986. s izvođačima, skladateljima, tekstopiscima i osvojenim nagradama. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Opatijski festival — nagrađene pjesme (1958.–1986.) | ListBase",
+    "seo_description": "Download Opatijski festival — nagrađene pjesme (1958.–1986.) — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Opatijski_festival"
+    ]
+  }
+}
