@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-01T02:13:26.248Z",
-  "total_datasets": 534,
-  "total_records": 835153,
+  "generated": "2026-12-01T02:13:34.656Z",
+  "total_datasets": 535,
+  "total_records": 835208,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -4223,6 +4223,30 @@
         "xlsx": {
           "name": "hr-rusizmi_HR.xlsx",
           "size": 25699
+        }
+      }
+    },
+    {
+      "id": "hr-turcizmi-u-hrvatskom-jeziku",
+      "name": "Turcizmi u hrvatskom jeziku",
+      "category": "language",
+      "record_count": 55,
+      "columns": [
+        "hrvatski",
+        "turski",
+        "izvorni_jezik_i_oblik"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Turcizam",
+      "updated": "2026-12",
+      "size": 7541,
+      "files": {
+        "csv": {
+          "name": "hr-turcizmi-u-hrvatskom-jeziku_HR.csv",
+          "size": 1609
+        },
+        "xlsx": {
+          "name": "hr-turcizmi-u-hrvatskom-jeziku_HR.xlsx",
+          "size": 8313
         }
       }
     },

@@ -1,0 +1,316 @@
+{
+  "id": "hr-turcizmi-u-hrvatskom-jeziku",
+  "name": "Turcizmi u hrvatskom jeziku",
+  "title": "Turcizmi u hrvatskom jeziku",
+  "description": "Riječi turskog podrijetla u hrvatskom jeziku s turskim oblikom i, gdje je poznato, izvornim (arapskim ili perzijskim) oblikom iz kojeg je turska riječ preuzeta. Izvor: Wikipedija na hrvatskom.",
+  "category": "language",
+  "source": "https://hr.wikipedia.org/wiki/Turcizam",
+  "source_url": "https://hr.wikipedia.org/wiki/Turcizam",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "hrvatski",
+      "label": "Hrvatski",
+      "type": "string"
+    },
+    {
+      "key": "turski",
+      "label": "Turski",
+      "type": "string"
+    },
+    {
+      "key": "izvorni_jezik_i_oblik",
+      "label": "Izvorni Jezik I Oblik",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hrvatski": "alat",
+      "turski": "âlet",
+      "izvorni_jezik_i_oblik": "arap. ālāt"
+    },
+    {
+      "hrvatski": "bakar",
+      "turski": "bakır",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "boja",
+      "turski": "boya",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "bubreg",
+      "turski": "böbrek",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "budala",
+      "turski": "budala",
+      "izvorni_jezik_i_oblik": "arap. badal"
+    },
+    {
+      "hrvatski": "bunar",
+      "turski": "pınar",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "čak",
+      "turski": "çak",
+      "izvorni_jezik_i_oblik": "perz. čak"
+    },
+    {
+      "hrvatski": "čarapa",
+      "turski": "çorap",
+      "izvorni_jezik_i_oblik": "perz. đūrāb"
+    },
+    {
+      "hrvatski": "čičak",
+      "turski": "çiçek",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "čelik",
+      "turski": "çelik",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "ćup",
+      "turski": "kȕp",
+      "izvorni_jezik_i_oblik": "perz. kūp"
+    },
+    {
+      "hrvatski": "dadilja",
+      "turski": "dadı",
+      "izvorni_jezik_i_oblik": "perz. dādā"
+    },
+    {
+      "hrvatski": "dućan",
+      "turski": "dükkan",
+      "izvorni_jezik_i_oblik": "arap. duhkān"
+    },
+    {
+      "hrvatski": "dugme",
+      "turski": "düǧme",
+      "izvorni_jezik_i_oblik": "perz. tukme"
+    },
+    {
+      "hrvatski": "deva",
+      "turski": "deve",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "džep",
+      "turski": "cep",
+      "izvorni_jezik_i_oblik": "arap. ǧäyb"
+    },
+    {
+      "hrvatski": "fitilj",
+      "turski": "fitil",
+      "izvorni_jezik_i_oblik": "arap. fätīl"
+    },
+    {
+      "hrvatski": "jastuk",
+      "turski": "yastık",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "jogurt",
+      "turski": "yoǧurt",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "krevet",
+      "turski": "kerevet",
+      "izvorni_jezik_i_oblik": "grč. kreváti"
+    },
+    {
+      "hrvatski": "kat",
+      "turski": "kat",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "kula",
+      "turski": "kule",
+      "izvorni_jezik_i_oblik": "perz. koleh"
+    },
+    {
+      "hrvatski": "kutija",
+      "turski": "kûtu",
+      "izvorni_jezik_i_oblik": "grč. kouti"
+    },
+    {
+      "hrvatski": "majmun",
+      "turski": "maymun",
+      "izvorni_jezik_i_oblik": "arap. maimūn"
+    },
+    {
+      "hrvatski": "oluk",
+      "turski": "oluk",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "ortak",
+      "turski": "ortak",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "pamuk",
+      "turski": "panbuk,pamuk",
+      "izvorni_jezik_i_oblik": "perz. pambeh"
+    },
+    {
+      "hrvatski": "papuča",
+      "turski": "pabuç",
+      "izvorni_jezik_i_oblik": "perz. pāpūš"
+    },
+    {
+      "hrvatski": "patlidžan",
+      "turski": "patlıcan",
+      "izvorni_jezik_i_oblik": "perz. bâdendžân"
+    },
+    {
+      "hrvatski": "pekmez",
+      "turski": "pekmez",
+      "izvorni_jezik_i_oblik": "perz. begmāz"
+    },
+    {
+      "hrvatski": "rakija",
+      "turski": "rakı",
+      "izvorni_jezik_i_oblik": "arap. arak"
+    },
+    {
+      "hrvatski": "sat",
+      "turski": "sâat",
+      "izvorni_jezik_i_oblik": "perz. sât"
+    },
+    {
+      "hrvatski": "šećer",
+      "turski": "şeker",
+      "izvorni_jezik_i_oblik": "perz. šekar"
+    },
+    {
+      "hrvatski": "tava",
+      "turski": "tava",
+      "izvorni_jezik_i_oblik": "perz. tābe"
+    },
+    {
+      "hrvatski": "tavan",
+      "turski": "tavan",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "torba",
+      "turski": "torba",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "zanat",
+      "turski": "sanat,zanaat",
+      "izvorni_jezik_i_oblik": "arap. sana"
+    },
+    {
+      "hrvatski": "barjak",
+      "turski": "bayrak",
+      "izvorni_jezik_i_oblik": "perz. bajrak"
+    },
+    {
+      "hrvatski": "ćevap",
+      "turski": "kebap",
+      "izvorni_jezik_i_oblik": "perz. kabâb"
+    },
+    {
+      "hrvatski": "merak",
+      "turski": "merak",
+      "izvorni_jezik_i_oblik": "arap. mariki"
+    },
+    {
+      "hrvatski": "melek",
+      "turski": "melek",
+      "izvorni_jezik_i_oblik": "arap. málak"
+    },
+    {
+      "hrvatski": "memla",
+      "turski": "nemli",
+      "izvorni_jezik_i_oblik": "perz. nemli"
+    },
+    {
+      "hrvatski": "paša",
+      "turski": "paşa",
+      "izvorni_jezik_i_oblik": "perz. padšah"
+    },
+    {
+      "hrvatski": "ekser",
+      "turski": "ekser",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "pare",
+      "turski": "para",
+      "izvorni_jezik_i_oblik": "perz. pāre"
+    },
+    {
+      "hrvatski": "kašika",
+      "turski": "kaşık",
+      "izvorni_jezik_i_oblik": "perz. kašek"
+    },
+    {
+      "hrvatski": "kijamet",
+      "turski": "kıyamet",
+      "izvorni_jezik_i_oblik": "arap. kijāma"
+    },
+    {
+      "hrvatski": "ćufte",
+      "turski": "köfte",
+      "izvorni_jezik_i_oblik": "perz. kūfte"
+    },
+    {
+      "hrvatski": "kapija",
+      "turski": "kapı",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "jorgovan",
+      "turski": "erguvan",
+      "izvorni_jezik_i_oblik": "perz. argovan"
+    },
+    {
+      "hrvatski": "avlija",
+      "turski": "avlu",
+      "izvorni_jezik_i_oblik": "grč. aulḗ"
+    },
+    {
+      "hrvatski": "komšija",
+      "turski": "komşu",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "jok",
+      "turski": "yok",
+      "izvorni_jezik_i_oblik": ""
+    },
+    {
+      "hrvatski": "pendžer",
+      "turski": "pencere",
+      "izvorni_jezik_i_oblik": "perz. pendžereh"
+    },
+    {
+      "hrvatski": "sokak",
+      "turski": "sokak",
+      "izvorni_jezik_i_oblik": "arap. zukāk"
+    }
+  ],
+  "meta": {
+    "title": "Turcizmi u hrvatskom jeziku - Free Download",
+    "description": "Riječi turskog podrijetla u hrvatskom jeziku s turskim oblikom i, gdje je poznato, izvornim (arapskim ili perzijskim) oblikom iz kojeg je turska riječ preuzeta. Izvor: Wikipedija na hrvatskom. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Turcizmi u hrvatskom jeziku | ListBase",
+    "seo_description": "Download Turcizmi u hrvatskom jeziku — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Turcizam"
+    ]
+  }
+}
