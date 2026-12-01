@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-01T02:13:34.656Z",
-  "total_datasets": 535,
-  "total_records": 835208,
+  "generated": "2026-12-01T02:23:19.487Z",
+  "total_datasets": 536,
+  "total_records": 835400,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -3932,6 +3932,32 @@
         "xlsx": {
           "name": "hr-masovni-zlocini-nad-hrvatima-domovinski-rat_HR.xlsx",
           "size": 13708
+        }
+      }
+    },
+    {
+      "id": "hr-medunarodno-priznanje-hrvatske-po-drzavama",
+      "name": "Međunarodno priznanje Hrvatske po državama",
+      "category": "history",
+      "record_count": 192,
+      "columns": [
+        "redni_broj",
+        "drzava",
+        "datum_priznanja",
+        "uspostava_diplomatskih_odnosa",
+        "napomena"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Međunarodno_priznanje_Hrvatske",
+      "updated": "2026-12",
+      "size": 38875,
+      "files": {
+        "csv": {
+          "name": "hr-medunarodno-priznanje-hrvatske-po-drzavama_HR.csv",
+          "size": 11074
+        },
+        "xlsx": {
+          "name": "hr-medunarodno-priznanje-hrvatske-po-drzavama_HR.xlsx",
+          "size": 14320
         }
       }
     },

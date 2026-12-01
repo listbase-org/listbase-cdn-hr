@@ -1,0 +1,1395 @@
+{
+  "id": "hr-medunarodno-priznanje-hrvatske-po-drzavama",
+  "name": "Međunarodno priznanje Hrvatske po državama",
+  "title": "Međunarodno priznanje Hrvatske po državama",
+  "description": "Redoslijed država koje su priznale Republiku Hrvatsku od 1991., s datumom priznanja, datumom uspostave diplomatskih odnosa i napomenama. Izvor: Wikipedija na hrvatskom. Prazan datum priznanja znači da je priznanje uslijedilo samom uspostavom diplomatskih odnosa; napomena \"nepriznata država\" odnosi se na države koje u trenutku priznanja ni same još nisu bile međunarodno priznate.",
+  "category": "history",
+  "source": "https://hr.wikipedia.org/wiki/Međunarodno_priznanje_Hrvatske",
+  "source_url": "https://hr.wikipedia.org/wiki/Međunarodno_priznanje_Hrvatske",
+  "updated": "2026-12",
+  "record_count": 192,
+  "columns": [
+    {
+      "key": "redni_broj",
+      "label": "Redni Broj",
+      "type": "number"
+    },
+    {
+      "key": "drzava",
+      "label": "Drzava",
+      "type": "string"
+    },
+    {
+      "key": "datum_priznanja",
+      "label": "Datum Priznanja",
+      "type": "string"
+    },
+    {
+      "key": "uspostava_diplomatskih_odnosa",
+      "label": "Uspostava Diplomatskih Odnosa",
+      "type": "string"
+    },
+    {
+      "key": "napomena",
+      "label": "Napomena",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "redni_broj": 1,
+      "drzava": "Slovenija",
+      "datum_priznanja": "26. lipnja 1991.",
+      "uspostava_diplomatskih_odnosa": "6. veljače 1992.",
+      "napomena": "nepriznata država"
+    },
+    {
+      "redni_broj": 2,
+      "drzava": "Litva",
+      "datum_priznanja": "30. srpnja 1991.",
+      "uspostava_diplomatskih_odnosa": "18. ožujka 1992.",
+      "napomena": "nepriznata država"
+    },
+    {
+      "redni_broj": 3,
+      "drzava": "Ukrajina",
+      "datum_priznanja": "11. prosinca 1991.",
+      "uspostava_diplomatskih_odnosa": "18. veljače 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 4,
+      "drzava": "Latvija",
+      "datum_priznanja": "14. prosinca 1991.",
+      "uspostava_diplomatskih_odnosa": "14. veljače 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 5,
+      "drzava": "Island",
+      "datum_priznanja": "19. prosinca 1991.",
+      "uspostava_diplomatskih_odnosa": "30. lipnja 1992.",
+      "napomena": "članica NATO"
+    },
+    {
+      "redni_broj": 6,
+      "drzava": "Njemačka",
+      "datum_priznanja": "19. prosinca 1991.",
+      "uspostava_diplomatskih_odnosa": "15. siječnja 1992.",
+      "napomena": "članica EU, članica NATO priznala Hrvatsku 19. prosinca 1991., ali je priznanje stupilo na snagu 15. siječnja 1992."
+    },
+    {
+      "redni_broj": 7,
+      "drzava": "Estonija",
+      "datum_priznanja": "31. prosinca 1991.",
+      "uspostava_diplomatskih_odnosa": "2. ožujka 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 8,
+      "drzava": "Vatikan",
+      "datum_priznanja": "13. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "8. veljače 1992.",
+      "napomena": "najavljeno 20. prosinca 1991."
+    },
+    {
+      "redni_broj": 9,
+      "drzava": "San Marino",
+      "datum_priznanja": "14. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "11. veljače 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 10,
+      "drzava": "Ujedinjeno Kraljevstvo",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "24. lipnja 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 11,
+      "drzava": "Italija",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "17. siječnja 1992",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 12,
+      "drzava": "Francuska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "24. travnja 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 13,
+      "drzava": "Španjolska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "9. ožujka 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 14,
+      "drzava": "Nizozemska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "11. veljače 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 15,
+      "drzava": "Danska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. veljače 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 16,
+      "drzava": "Belgija",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "10. ožujka 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 17,
+      "drzava": "Irska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "27. siječnja 1995.",
+      "napomena": "članica EU"
+    },
+    {
+      "redni_broj": 18,
+      "drzava": "Luksemburg",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "29. travnja 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 19,
+      "drzava": "Portugal",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "3. veljače 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 20,
+      "drzava": "Grčka",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "20. srpnja 1992.",
+      "napomena": "članica EU, članica NATO"
+    },
+    {
+      "redni_broj": 21,
+      "drzava": "Austrija",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "15. siječnja 1992.",
+      "napomena": "članica EFTA"
+    },
+    {
+      "redni_broj": 22,
+      "drzava": "Bugarska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "13. kolovoza 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 23,
+      "drzava": "Kanada",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "14. travnja 1993.",
+      "napomena": "članica NATO"
+    },
+    {
+      "redni_broj": 24,
+      "drzava": "Mađarska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "18. siječnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 25,
+      "drzava": "Malta",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. lipnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 26,
+      "drzava": "Norveška",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "20. veljače 1992.",
+      "napomena": "članica EFTA, članica NATO"
+    },
+    {
+      "redni_broj": 27,
+      "drzava": "Poljska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "11. travnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 28,
+      "drzava": "Švicarska",
+      "datum_priznanja": "15. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. siječnja 1992.",
+      "napomena": "članica EFTA"
+    },
+    {
+      "redni_broj": 29,
+      "drzava": "Australija",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "13. veljače 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 30,
+      "drzava": "Argentina",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "13. travnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 31,
+      "drzava": "Čile",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "15. travnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 32,
+      "drzava": "Češka",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 33,
+      "drzava": "Lihtenštajn",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "4. veljače 1992.",
+      "napomena": "član EFTA"
+    },
+    {
+      "redni_broj": 34,
+      "drzava": "Novi Zeland",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "25. veljače 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 35,
+      "drzava": "Slovačka",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 36,
+      "drzava": "Švedska",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "29. siječnja 1992.",
+      "napomena": "članica EFTA"
+    },
+    {
+      "redni_broj": 37,
+      "drzava": "Urugvaj",
+      "datum_priznanja": "16. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "4. svibnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 38,
+      "drzava": "Finska",
+      "datum_priznanja": "17. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "19. veljače 1992.",
+      "napomena": "članica EFTA"
+    },
+    {
+      "redni_broj": 39,
+      "drzava": "Rumunjska",
+      "datum_priznanja": "18. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "29. kolovoza 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 40,
+      "drzava": "Albanija",
+      "datum_priznanja": "21. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "25. kolovoza 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 41,
+      "drzava": "Bosna i Hercegovina",
+      "datum_priznanja": "24. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "21. srpnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 42,
+      "drzava": "Brazil",
+      "datum_priznanja": "24. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "23. prosinca 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 43,
+      "drzava": "Paragvaj",
+      "datum_priznanja": "27. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "13. ožujka 1992",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 44,
+      "drzava": "Bolivija",
+      "datum_priznanja": "29. siječnja 1992.",
+      "uspostava_diplomatskih_odnosa": "26. studenoga 1992",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 45,
+      "drzava": "Turska",
+      "datum_priznanja": "6. veljače 1992.",
+      "uspostava_diplomatskih_odnosa": "26. kolovoza 1992.",
+      "napomena": "članica NATO"
+    },
+    {
+      "redni_broj": 46,
+      "drzava": "Makedonija",
+      "datum_priznanja": "12. veljače 1992.",
+      "uspostava_diplomatskih_odnosa": "30. ožujka 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 47,
+      "drzava": "Rusija",
+      "datum_priznanja": "17. veljače 1992.",
+      "uspostava_diplomatskih_odnosa": "25. svibnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 48,
+      "drzava": "Kirgistan",
+      "datum_priznanja": "26. veljače 1992.",
+      "uspostava_diplomatskih_odnosa": "23. prosinca 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 49,
+      "drzava": "Kolumbija",
+      "datum_priznanja": "3. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "25. travnja 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 50,
+      "drzava": "Iran",
+      "datum_priznanja": "15. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "18. travnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 51,
+      "drzava": "Peru",
+      "datum_priznanja": "15. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "12. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 52,
+      "drzava": "Japan",
+      "datum_priznanja": "17. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "5. ožujka 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 53,
+      "drzava": "Libija",
+      "datum_priznanja": "17. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "30. ožujka 2000.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 54,
+      "drzava": "Cipar",
+      "datum_priznanja": "27. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "4. veljače 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 55,
+      "drzava": "Tadžikistan",
+      "datum_priznanja": "31. ožujka 1992.",
+      "uspostava_diplomatskih_odnosa": "1. travnja 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 56,
+      "drzava": "Južnoafrička Republika",
+      "datum_priznanja": "2. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "19. studenoga 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 57,
+      "drzava": "Sjedinjene Američke Države",
+      "datum_priznanja": "7. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "11. kolovoza 1992.",
+      "napomena": "članica NATO"
+    },
+    {
+      "redni_broj": 58,
+      "drzava": "Republika Koreja",
+      "datum_priznanja": "15. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "18. studenoga 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 59,
+      "drzava": "Egipat",
+      "datum_priznanja": "16. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. listopada 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 60,
+      "drzava": "Izrael",
+      "datum_priznanja": "16. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "4. rujna 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 61,
+      "drzava": "Ujedinjeni Arapski Emirati",
+      "datum_priznanja": "18. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "23. lipnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 62,
+      "drzava": "Sudan",
+      "datum_priznanja": "21. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "17. srpnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 63,
+      "drzava": "Alžir",
+      "datum_priznanja": "24. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "15. listopada 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 64,
+      "drzava": "Tunis",
+      "datum_priznanja": "26. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 65,
+      "drzava": "Kina",
+      "datum_priznanja": "27. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "13. svibnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 66,
+      "drzava": "Maroko",
+      "datum_priznanja": "27. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "26. lipnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 67,
+      "drzava": "Oman",
+      "datum_priznanja": "28. travnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. lipnja 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 68,
+      "drzava": "Tajland",
+      "datum_priznanja": "2. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "9. rujna 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 69,
+      "drzava": "Filipini",
+      "datum_priznanja": "5. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "25. veljače 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 70,
+      "drzava": "Venezuela",
+      "datum_priznanja": "6. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "8. veljače 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 71,
+      "drzava": "DNR Koreja",
+      "datum_priznanja": "8. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. studenoga 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 72,
+      "drzava": "Indija",
+      "datum_priznanja": "11. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "9. srpnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 73,
+      "drzava": "Pakistan",
+      "datum_priznanja": "11. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "30. srpnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 74,
+      "drzava": "Singapur",
+      "datum_priznanja": "15. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "23. studenoga 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 75,
+      "drzava": "Indonezija",
+      "datum_priznanja": "16. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "2. rujna 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 76,
+      "drzava": "Jordan",
+      "datum_priznanja": "17. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "26. lipnja 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 77,
+      "drzava": "Brunej",
+      "datum_priznanja": "21. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. svibnja 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 78,
+      "drzava": "Kuba",
+      "datum_priznanja": "22. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "23. rujna 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 79,
+      "drzava": "Jemen",
+      "datum_priznanja": "22. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "17. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 80,
+      "drzava": "Gana",
+      "datum_priznanja": "22. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "17. veljače 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 81,
+      "drzava": "Kenija",
+      "datum_priznanja": "22. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "1. prosinca 2004.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 82,
+      "drzava": "Moldavija",
+      "datum_priznanja": "25. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "20. srpnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 83,
+      "drzava": "Meksiko",
+      "datum_priznanja": "26. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "6. prosinca 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 84,
+      "drzava": "Šri Lanka",
+      "datum_priznanja": "27. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "14. veljače 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 85,
+      "drzava": "Panama",
+      "datum_priznanja": "28. svibnja 1992.",
+      "uspostava_diplomatskih_odnosa": "12. lipnja 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 86,
+      "drzava": "Zambija",
+      "datum_priznanja": "1. lipnja 1992.",
+      "uspostava_diplomatskih_odnosa": "20. rujna 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 87,
+      "drzava": "Mauretanija",
+      "datum_priznanja": "4. lipnja 1992.",
+      "uspostava_diplomatskih_odnosa": "24. studenoga 2004.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 88,
+      "drzava": "Zelenortski Otoci",
+      "datum_priznanja": "18. lipnja 1992.",
+      "uspostava_diplomatskih_odnosa": "19. kolovoza 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 89,
+      "drzava": "Libanon",
+      "datum_priznanja": "7. srpnja 1992.",
+      "uspostava_diplomatskih_odnosa": "5. prosinca 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 90,
+      "drzava": "Kazahstan",
+      "datum_priznanja": "10. kolovoza 1992.",
+      "uspostava_diplomatskih_odnosa": "20. listopada 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 91,
+      "drzava": "Jamajka",
+      "datum_priznanja": "14. kolovoza 1992.",
+      "uspostava_diplomatskih_odnosa": "9. listopada 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 92,
+      "drzava": "Bjelorusija",
+      "datum_priznanja": "2. rujna 1992.",
+      "uspostava_diplomatskih_odnosa": "25. rujna 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 93,
+      "drzava": "Burkina Faso",
+      "datum_priznanja": "7. listopada 1992.",
+      "uspostava_diplomatskih_odnosa": "18. svibnja 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 94,
+      "drzava": "Etiopija",
+      "datum_priznanja": "6. studenoga 1992.",
+      "uspostava_diplomatskih_odnosa": "17. listopada 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 95,
+      "drzava": "Tanzanija",
+      "datum_priznanja": "13. studenoga 1992.",
+      "uspostava_diplomatskih_odnosa": "2. srpnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 96,
+      "drzava": "Mongolija",
+      "datum_priznanja": "19. studenoga 1992.",
+      "uspostava_diplomatskih_odnosa": "10. ožujka 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 97,
+      "drzava": "Katar",
+      "datum_priznanja": "5. prosinca 1992.",
+      "uspostava_diplomatskih_odnosa": "5. prosinca 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 98,
+      "drzava": "Nigerija",
+      "datum_priznanja": "21. prosinca 1992.",
+      "uspostava_diplomatskih_odnosa": "7. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 99,
+      "drzava": "Gvatemala",
+      "datum_priznanja": "22. prosinca 1992.",
+      "uspostava_diplomatskih_odnosa": "22. prosinca 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 100,
+      "drzava": "Gruzija",
+      "datum_priznanja": "13. siječnja 1993.",
+      "uspostava_diplomatskih_odnosa": "1. veljače 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 101,
+      "drzava": "Bahrein",
+      "datum_priznanja": "18. siječnja 1993.",
+      "uspostava_diplomatskih_odnosa": "18. siječnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 102,
+      "drzava": "Samoa",
+      "datum_priznanja": "8. ožujka 1994.",
+      "uspostava_diplomatskih_odnosa": "8. ožujka 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 103,
+      "drzava": "Vijetnam",
+      "datum_priznanja": "5. svibnja 1994.",
+      "uspostava_diplomatskih_odnosa": "1. srpnja 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 104,
+      "drzava": "Armenija",
+      "datum_priznanja": "21. lipnja 1994.",
+      "uspostava_diplomatskih_odnosa": "8. srpnja 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 105,
+      "drzava": "Saudijska Arabija",
+      "datum_priznanja": "22. kolovoza 1994.",
+      "uspostava_diplomatskih_odnosa": "8. lipnja 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 106,
+      "drzava": "Sveti Vincent i Grenadini",
+      "datum_priznanja": "7. listopada 1994.",
+      "uspostava_diplomatskih_odnosa": "7. listopada 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 107,
+      "drzava": "Kuvajt",
+      "datum_priznanja": "8. listopada 1994.",
+      "uspostava_diplomatskih_odnosa": "8. listopada 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 108,
+      "drzava": "Uzbekistan",
+      "datum_priznanja": "6. veljače 1995.",
+      "uspostava_diplomatskih_odnosa": "6. veljače 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 109,
+      "drzava": "Andora",
+      "datum_priznanja": "28. travnja 1995.",
+      "uspostava_diplomatskih_odnosa": "28. travnja 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 110,
+      "drzava": "Kostarika",
+      "datum_priznanja": "19. listopada 1995.",
+      "uspostava_diplomatskih_odnosa": "19. listopada 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 111,
+      "drzava": "Belize",
+      "datum_priznanja": "23. siječnja 1996.",
+      "uspostava_diplomatskih_odnosa": "23. siječnja 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 112,
+      "drzava": "Ekvador",
+      "datum_priznanja": "22. veljače 1996.",
+      "uspostava_diplomatskih_odnosa": "22. veljače 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 113,
+      "drzava": "Nikaragva",
+      "datum_priznanja": "29. ožujka 1996.",
+      "uspostava_diplomatskih_odnosa": "29. ožujka 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 114,
+      "drzava": "Srbija",
+      "datum_priznanja": "23. kolovoza 1996.",
+      "uspostava_diplomatskih_odnosa": "9. rujna 1996.",
+      "napomena": "tadašnja SR Jugoslavija"
+    },
+    {
+      "redni_broj": 115,
+      "drzava": "Crna Gora",
+      "datum_priznanja": "12. lipnja 2006.",
+      "uspostava_diplomatskih_odnosa": "7. srpnja 2006.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 116,
+      "drzava": "Kosovo",
+      "datum_priznanja": "19. ožujka 2008.",
+      "uspostava_diplomatskih_odnosa": "30. lipnja 2008.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 117,
+      "drzava": "Malezija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. svibnja 1992.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 118,
+      "drzava": "Sveti Toma i Princip",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "23. svibnja 1993.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 119,
+      "drzava": "Angola",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "16. studenoga 1994.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 120,
+      "drzava": "Azerbajdžan",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "26. siječnja 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 121,
+      "drzava": "Obala Bjelokosti",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "17. listopada 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 122,
+      "drzava": "Gvineja",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "19. listopada 1995.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 123,
+      "drzava": "Afganistan",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "3. siječnja 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 124,
+      "drzava": "Laos",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. ožujka 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 125,
+      "drzava": "Turkmenistan",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "2. srpnja 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 126,
+      "drzava": "Mozambik",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "23. kolovoza 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 127,
+      "drzava": "Kambodža",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "10. rujna 1996.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 128,
+      "drzava": "Maldivi",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "8. travnja 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 129,
+      "drzava": "Barbados",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "11. srpnja 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 130,
+      "drzava": "Fidži",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "14. srpnja 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 131,
+      "drzava": "Salvador",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "24. srpnja 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 132,
+      "drzava": "Sirija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "29. kolovoza 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 133,
+      "drzava": "Mauricijus",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "3. rujna 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 134,
+      "drzava": "Sejšeli",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "30. rujna 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 135,
+      "drzava": "Senegal",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "1. listopada 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 136,
+      "drzava": "Papua Nova Gvineja",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "5. prosinca 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 137,
+      "drzava": "Gvineja",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "8. prosinca 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 138,
+      "drzava": "Sveta Lucija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "10. prosinca 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 139,
+      "drzava": "Surinam",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "17. prosinca 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 140,
+      "drzava": "Bangladeš",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. prosinca 1997.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 141,
+      "drzava": "Nepal",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "6. veljače 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 142,
+      "drzava": "Namibija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "22. lipnja 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 143,
+      "drzava": "Gambija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "16. listopada 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 144,
+      "drzava": "Lesoto",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "6. studenoga 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 145,
+      "drzava": "Malavi",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "13. studenoga 1998.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 146,
+      "drzava": "Zimbabve",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "12. veljače 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 147,
+      "drzava": "Uganda",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "19. ožujka 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 148,
+      "drzava": "Eritreja",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. lipnja 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 149,
+      "drzava": "Antigva i Barbuda",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "15. lipnja 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 150,
+      "drzava": "Komori",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "29. lipnja 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 151,
+      "drzava": "Mjanmar",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "3. rujna 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 152,
+      "drzava": "Čad",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "17. rujna 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 153,
+      "drzava": "Honduras",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "20. rujna 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 154,
+      "drzava": "Mikronezija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "29. rujna 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 155,
+      "drzava": "Haiti",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "15. listopada 1999.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 156,
+      "drzava": "Vanuatu",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. travnja 2000.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 157,
+      "drzava": "Grenada",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "19. svibnja 2000.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 158,
+      "drzava": "Nauru",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. prosinca 2000.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 159,
+      "drzava": "Dominikanska Republika",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "5. veljače 2001.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 160,
+      "drzava": "Benin",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "26. ožujka 2001.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 161,
+      "drzava": "Mali",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "13. rujna 2001.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 162,
+      "drzava": "Gabon",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "22. listopada 2001.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 163,
+      "drzava": "Kamerun",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. listopada 2002.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 164,
+      "drzava": "Istočni Timor",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "5. veljače 2003.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 165,
+      "drzava": "Gvajana",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "25. veljače 2003.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 166,
+      "drzava": "Sijera Leone",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "23. srpnja 2003.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 167,
+      "drzava": "Irak",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. siječnja 2005.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 168,
+      "drzava": "Bocvana",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "9. rujna 2005.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 169,
+      "drzava": "Madagaskar",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "27. rujna 2006.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 170,
+      "drzava": "Republika Kongo",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "10. svibnja 2007.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 171,
+      "drzava": "Ekvatorska Gvineja",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. listopada 2007.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 172,
+      "drzava": "DR Kongo",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "19. listopada 2007.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 173,
+      "drzava": "Monako",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "14. prosinca 2007.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 174,
+      "drzava": "Trinidad i Tobago",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "14. prosinca 2011.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 175,
+      "drzava": "Solomonski Otoci",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. travnja 2012.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 176,
+      "drzava": "Dominika",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "30. travnja 2013.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 177,
+      "drzava": "Palau",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "26. rujna 2015.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 178,
+      "drzava": "Sveti Kristofor i Nevis",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "27. svibnja 2016.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 179,
+      "drzava": "Kiribati",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "26. kolovoza 2016.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 180,
+      "drzava": "Bahami",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "31. siječnja 2017.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 181,
+      "drzava": "Džibuti",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "22. svibnja 2017.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 182,
+      "drzava": "Ruanda",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "15. veljače 2018.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 183,
+      "drzava": "Esvatini",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "5. travnja 2019.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 184,
+      "drzava": "Maršalovi Otoci",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "24. rujna 2019.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 185,
+      "drzava": "Tuvalu",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "2. studenoga 2020.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 186,
+      "drzava": "Burundi",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "14. svibnja 2021.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 187,
+      "drzava": "Južni Sudan",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "16. studenoga 2021.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 188,
+      "drzava": "Somalija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "4. veljače 2022.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 189,
+      "drzava": "Srednjoafrička Republika",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. rujna 2023.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 190,
+      "drzava": "Togo",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "18. rujna 2023.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 191,
+      "drzava": "Liberija",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "26. rujna 2024.",
+      "napomena": ""
+    },
+    {
+      "redni_broj": 192,
+      "drzava": "Butan",
+      "datum_priznanja": "",
+      "uspostava_diplomatskih_odnosa": "16. lipnja 2026.",
+      "napomena": ""
+    }
+  ],
+  "meta": {
+    "title": "Međunarodno priznanje Hrvatske po državama - Free Download",
+    "description": "Redoslijed država koje su priznale Republiku Hrvatsku od 1991., s datumom priznanja, datumom uspostave diplomatskih odnosa i napomenama. Izvor: Wikipedija na hrvatskom. Prazan datum priznanja znači da je priznanje uslijedilo samom uspostavom diplomatskih odnosa; napomena \"nepriznata država\" odnosi se na države koje u trenutku priznanja ni same još nisu bile međunarodno priznate. Contains 192 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Međunarodno priznanje Hrvatske po državama | ListBase",
+    "seo_description": "Download Međunarodno priznanje Hrvatske po državama — 192 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 192 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Međunarodno_priznanje_Hrvatske"
+    ]
+  }
+}
