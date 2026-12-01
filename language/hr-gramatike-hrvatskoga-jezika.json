@@ -1,0 +1,514 @@
+{
+  "id": "hr-gramatike-hrvatskoga-jezika",
+  "name": "Gramatike hrvatskoga jezika kroz povijest",
+  "title": "Gramatike hrvatskoga jezika kroz povijest",
+  "description": "Popis gramatika hrvatskoga jezika od Kašićevih Institutiones linguae Illyricae (1604.) do suvremenih izdanja, s godinom, autorom, naslovom i kratkim opisom. Izvor: Wikipedija na hrvatskom.",
+  "category": "language",
+  "source": "https://hr.wikipedia.org/wiki/Gramatike_hrvatskoga_jezika",
+  "source_url": "https://hr.wikipedia.org/wiki/Gramatike_hrvatskoga_jezika",
+  "updated": "2026-12",
+  "record_count": 78,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "type": "string"
+    },
+    {
+      "key": "naziv",
+      "label": "Naziv",
+      "type": "string"
+    },
+    {
+      "key": "opis",
+      "label": "Opis",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "godina": "1604",
+      "autor": "Bartol Kašić",
+      "naziv": "Institutiones linguae Illyricae (Osnove ilirskoga jezika)",
+      "opis": "Gramatika je čakavsko-štokavska. Donosi nenovoštokavsko padežno ustrojstvo i tronaglasni sutav. Utemeljena ja na latinskoj gramatici, pa je opterećena mnoštvom glagolskih načina kojih nema u hrvatskom jeziku. U mnogo čem je temelj gramatikama koje su slijedile poslije nje. (Pretisci: Slavistische Forschungen herausgegeben von Reinhold Olesch, Band 21, Böhlau Verlag, Kö1n-Wien, 1977; Most/The Bridge, Zagreb, 1990; Institut za hrvatski jezik i jezikoslovlje, Zagreb, 2002."
+    },
+    {
+      "godina": "1665",
+      "autor": "Juraj Križanić",
+      "naziv": "Gramatíčno iskazánje ob rúskom jezíku",
+      "opis": "Opća slavenska gramatika objavljena u Tobolsku. Sadrži opis onodobnoga hrvatskoga jezika, poglavito u tronarječnoj dimenziji, svojstvenog ozaljskom književnojezičnom krugu (M. Moguš)."
+    },
+    {
+      "godina": "1712",
+      "autor": "Toma Babić",
+      "naziv": "Prima grammaticae institutio pro tyronibus Illiricis accomodata a p. f. Thoma Babych a Vellim",
+      "opis": "2. izdanje 1745.. Latinska gramatika, prilagođena hrvatskomu kao pretpostavljenom materinskom jeziku učenika. Značajna u izučavanju izgradnje hrv. knjiž. jezika i njegove standardizacije, koja je u to doba bila još u zametku."
+    },
+    {
+      "godina": "1713",
+      "autor": "Lovro Šitović",
+      "naziv": "Grammatica Latino-Illyrica",
+      "opis": "-"
+    },
+    {
+      "godina": "1728",
+      "autor": "Ardelio della Bella",
+      "naziv": "Instruzioni grammaticali della lingua illirica",
+      "opis": "U Dizionario Italiano—Latino—Illirico. Napisana na talijanskom i objavljena u Veneciji 1728, Dubrovnik, 1785; samostalno: Principi elemetari della grammatica illirica. Dubrovnik, 1837."
+    },
+    {
+      "godina": "1761",
+      "autor": "Blaž Tadijanović",
+      "naziv": "Svaschta po mallo illiti kratko sloxenye immenah, i ricsih u illyrski, i nyemacski jezik. (Svašta po malo iliti kratko složenje imena i riči u ilirski i njemački jezik)",
+      "opis": "-"
+    },
+    {
+      "godina": "1767",
+      "autor": "Matija Antun Relković",
+      "naziv": "Nova slavonska i nimačka gramatika. Neue Slavonische und Deutsche Grammatik.",
+      "opis": "Zagreb, 1767, Beč, 1774, 1789."
+    },
+    {
+      "godina": "1778",
+      "autor": "Marijan Lanosović",
+      "naziv": "Neue Einleitung zur Slavonischen Sprache mit einem nützlichen Wörter- und Gesprächbuche, auch einem Anhange verschiedener deutscher und slavonischer Briefe und einem kleinen Titularbuche versehen. Anleitung zur slavonischen Sprachlehre, sammt einem nützlichen Anhange mit verschiedenen Gesprächen, deutsch-slavonisch- und hungarischen Wörterbuche; Briefe, Benennung der vornehmsten geist- und weltlichen Würden, dann vorzüglichsten Festtage und anderern Personen versehen.",
+      "opis": "Objavljena u Osijeku 1778, 1789; sa «slavonskim» rječnikom na kraju Ofen, 1795."
+    },
+    {
+      "godina": "1783",
+      "autor": "Ignacij Szent-Mártony",
+      "naziv": "Einleintung zur kroatischen Sprachlehre für Deutsche.",
+      "opis": "Varaždin, 1783."
+    },
+    {
+      "godina": "1790",
+      "autor": "Franc Kornig",
+      "naziv": "Kroatische Sprachlehre oder Anweisung für Deutsche die kroatische Sprache in kurzer Zeit gründlich zu erlernen nebst beygefügten Gesprächen und verschiedenen Uebungen …",
+      "opis": "Zagreb, 1790, 1795."
+    },
+    {
+      "godina": "1793",
+      "autor": "Josip Jurin",
+      "naziv": "Grammatica Illyricae juventuti Latino-Italoque sermone instruendae accomodata. Slovkigna slavnoj slovinskoj mladosti diackim illirickim i talianskim izgovorom napravglena.",
+      "opis": "Venecija, 1793."
+    },
+    {
+      "godina": "1799",
+      "autor": "Ivan Vitković",
+      "naziv": "Gründe der kroatischen Sprache zum Nutzen der deutschen Jugend verfasst. Zagreb",
+      "opis": "Zagreb, 1799. (rukopis)."
+    },
+    {
+      "godina": "1803",
+      "autor": "M. E. Muža",
+      "naziv": "Praktische Grammatik der kroatischen Sprache: theoretisch-praktische Anleitung zur schnellen Erlernung durch Selbstunterricht.",
+      "opis": "Beč, Pešta i Leipzig, 1803, 1902, Beč, Leipzig, 1920, (Praktische Grammatik der serbisch-kroatischen Sprache fuer den Selbstunterricht: theoretisch-praktische Anleitung zur schnellen Erlernung durch Selbstunterricht) 1900."
+    },
+    {
+      "godina": "1803",
+      "autor": "Josip Voltić Istranin",
+      "naziv": "Grammatica illirica",
+      "opis": "U Ricoslovnik illiricskoga, italianskoga i nimacskoga jezika s’ jednom pridpostavljenomm grammatikom illi pismenstvom: sve ovo sabrano i sloxeno od Jose Voltiggi Istrianina. Tiskano u Beču."
+    },
+    {
+      "godina": "1808",
+      "autor": "Franjo Marija Appendini",
+      "naziv": "Grammatica della lingua Illirica...",
+      "opis": "U Dubrovniku objavljena naddijalekatska gramatika temeljena na štokavštini, no sadrži i čakavske i kajkavske elemente, Dubrovnik, 1808, 1828, 1848, 1850."
+    },
+    {
+      "godina": "1810",
+      "autor": "Josip Matijević",
+      "naziv": "Horvatzka Grammatika oder kroatische Sprachlehre.",
+      "opis": "Zagreb, 1810."
+    },
+    {
+      "godina": "1812",
+      "autor": "Šime Starčević",
+      "naziv": "Nova ricsoslovica illiricska vojnicskoj mladosti krajicsnoj poklonjena",
+      "opis": "Prva gramatika koja je identificirala novoštokavski četeveronaglasni sustav. Tiskana u Trstu, objelodanjena u Beču. Promiče ikavski izgovor."
+    },
+    {
+      "godina": "1826",
+      "autor": "Josip Đurkovečki",
+      "naziv": "Jezichnica horvatzko-slavinzka za hasen Slavincev, i potrebochu oztaleh ztranzskoga jezika narodov (Kroatisch-Slavische Sprachlehre zum Nutzen der Slavonier und Gebrauche der übrigen auswärtigen Nationen).",
+      "opis": "Pešta, 1826."
+    },
+    {
+      "godina": "1833",
+      "autor": "Ignjat Alojzije Brlić",
+      "naziv": "Grammatik der illyrischen Sprache, wie solche in Bosnien, Dalmatien, Slavonien, Serbien, Ragusa & c. dann von den Illyriern in Banat und Ungarn gesprochen wird. Für Teutsche verfasst und herausgegeben von Ignatz Al. Berlich",
+      "opis": "Ofen, 1833 'Dritte Auflage. Agram, 1850. (3. izdanje 1850. u Zagrebu)."
+    },
+    {
+      "godina": "1836",
+      "autor": "Vjekoslav Babukić",
+      "naziv": "Osnova slovnice slavjanske narěčja ilirskoga uredjena Věkoslavom Babukićem.",
+      "opis": "Prva važna gramatika ilirske jezične škole. Objavljena u Zagrebu. Danica ilirska, II, 1836, br. 10, str. 37-40; br. 11, str. 41-44; br. 12, str. 45-48; br. 13, str. 49-52; br. 14, str. 53-56; br. 15, str. 57-60; kao otisak s istim naslovom i iste godine tiskano u Zagrebu kod Milana Hiršfelda i kod Franje Suppana u nekoliko stotina primjeraka (\"Ilirska slovnica\", IX); prijevod na njemački: Věkoslav Babukić's Grundzüge der Illirischen Grammatik, durchaus mit der neuen Ortographie. Mit einer sprachvergleichenden Vorrede von Rudolf Frölich. Wien 1839, Jos. Wenedikt's sel. Witwe Buchhandlung; na talijanski: Elementi della grammatica illirica secondo la nouova ortografia di Viekoslavo Babukić con una prefazione filologica di Rodolfo Frölich. Traduzione di G.A.K. /= Giovanni Agosto Kaznačić/, Zara, fratelli Battara tipografi editori 1846 (\"Ilirska slovnica\", XIV); Trad. di Giovanni Ajosto Kaznačić, 2. ed. Zara, 1851 (NSB); Zadar, 1865. (Vince 1971, 287)."
+    },
+    {
+      "godina": "1837",
+      "autor": "Ignac Kristijanović / Ignaz Kriztianovich",
+      "naziv": "Grammatik der Kroatischen Mundart",
+      "opis": "Objavljena u Zagrebu. Pisana je njemački i goticom. Posljednja je i gramatikografski najsavršenija starokajkavska slovnica."
+    },
+    {
+      "godina": "1839",
+      "autor": "Antun Mažuranić",
+      "naziv": "Temelji ilirskoga i latinskoga jezika za početnike",
+      "opis": "Razlikovna latinsko-hrvatska gramatika, pisana u obliku pitanja i odgovora (potput katekizma). Tom je gramatikom hrvatski uzdignut na razinu latinskoga pa je gramatika potpomogla razvijanju svijesti o tom da hrvatski ima sve vrijednosti koje treba imati jedan jezik da bi bio službeni (tada je latinski bio službeni jezik u Saboru); Zagreb, 1839, 1842.."
+    },
+    {
+      "godina": "1840",
+      "autor": "Rudolph Fröhlich (Veselić)",
+      "naziv": "Der kleine Ilirer.",
+      "opis": "Beč, 1840."
+    },
+    {
+      "godina": "1843",
+      "autor": "Ilija Rukavina Ljubački",
+      "naziv": "Kroatische Abänderungs- und Abwandlungsformen nebst den Regeln der Aussprache und Rechtsschreibung. Ein Leitfaden für Lehrer und Lernende.",
+      "opis": "Trst, 1843."
+    },
+    {
+      "godina": "1847",
+      "autor": "Lavoslav Fürholzer",
+      "naziv": "Horvatsko-slavonska slovnica za početnike",
+      "opis": "Objavljena u Varaždinu 1847, 1850."
+    },
+    {
+      "godina": "1846.-49",
+      "autor": "Vjekoslav Babukić",
+      "naziv": "Grundzüge der illirischen Sprachlehre von Professor Věkoslav Babukić; Fondamenti della grammatica illirica di professore Věkoslavo Babukić tradotti da V. V-ž-ć /=Vladislav Vežić/, u: Ilirsko-němačko-talianski mali rěčnik od Josipa Drobnića, sa osnovom gramatike ilirske (protumačenom němački i talianski) od Věkoslava Babukića. Troškom Matice ilirske. Beč. Tiskom jermenskoga manastira.",
+      "opis": "Objavljena u Beču"
+    },
+    {
+      "godina": "1850",
+      "autor": "Rudolf Fröhlich (Veselić)",
+      "naziv": "Theoretische-praktische Taschen-Grammatik der illirischen Sprache",
+      "opis": "Beč, 1850. (Školski muzej, Zagreb); 1865. (preradio I. Macun) (EJ, sv. 4/1986, s.v. Fröhlich-Veselić)."
+    },
+    {
+      "godina": "1850",
+      "autor": "Andrija Stazić",
+      "naziv": "Grammatica della lingua illirica ad uso degli amatori nazionali e stranieri che bramano d’impararla",
+      "opis": "Objavljena u Zadru"
+    },
+    {
+      "godina": "1850",
+      "autor": "Jerolim Šutina / Girolamo Suttina",
+      "naziv": "Principi di grammatica illirica, u: Vocaboli di prima necessita…",
+      "opis": "Zadar, 1850, 21855, 1879."
+    },
+    {
+      "godina": "1849.-50",
+      "autor": "Šime Starčević",
+      "naziv": "Ričoslovje",
+      "opis": "Objavljivan je u zadarskom Glasniku dalmatinskom 1849. i 1850.."
+    },
+    {
+      "godina": "1850",
+      "autor": "J. Partaš",
+      "naziv": "Pravopis jezika ilirskoga",
+      "opis": "Objavljen u Zagrebu, pretisak 2002."
+    },
+    {
+      "godina": "1851",
+      "autor": "Andrija Barić",
+      "naziv": "Slovnica serbsko-ilirskoga jezika za decu u Dalmacii i u druzih deržavah jugoslavjanskih.",
+      "opis": "Spljet, 1851, 1861."
+    },
+    {
+      "godina": "oko 1852",
+      "autor": "Jere Luiđi Vrdoljak",
+      "naziv": "Ilirsko-dalmatinska slovnica s tumačenjem talijanskim",
+      "opis": "Napisao je i za ovo je tražio pretplatnike, no nema podataka o tome je li i kad je tiskao ovo djelo."
+    },
+    {
+      "godina": "1854",
+      "autor": "Vjekoslav Babukić",
+      "naziv": "Ilirska slovnica..",
+      "opis": "Zagreb"
+    },
+    {
+      "godina": "1854",
+      "autor": "Andrija Torkvat Brlić",
+      "naziv": "Grammatik der illyrischen Sprache wie solche im Munde und Schrift der Serben und Kroaten.",
+      "opis": "Beč"
+    },
+    {
+      "godina": "1854",
+      "autor": "Fran Volarić",
+      "naziv": "Ilirska slovnica za početne učionice.",
+      "opis": "Objavljana u Trstu"
+    },
+    {
+      "godina": "1855",
+      "autor": "Ivan Danilo",
+      "naziv": "Grammatica della lingua illirica. Zadar",
+      "opis": "Zadar, 1855."
+    },
+    {
+      "godina": "1855",
+      "autor": "Andrija Stazić",
+      "naziv": "Grammatica illirica pratica secondo il metodo di Ahn e di Ollendorff",
+      "opis": "Split, 1855, Trst, 1861."
+    },
+    {
+      "godina": "1859",
+      "autor": "Antun Mažuranić",
+      "naziv": "Slovnica Hérvatska. Za gimnazije i realne škole. Dio I. Rečoslovje.",
+      "opis": "Najvažnija Mažuranićeva gramatika. Zagreb, 1859, 1861, 1866, 1869."
+    },
+    {
+      "godina": "1859",
+      "autor": "Adolfo Veber Tkalčević",
+      "naziv": "Skladnja ilirskoga jezika za niže gimnazije",
+      "opis": "Početak gramatika Zagrebačke filološke škole. Beč, 1859, 1862."
+    },
+    {
+      "godina": "1860",
+      "autor": "Vinko Pacel",
+      "naziv": "Slovnica jezika Hrvatskoga ili Srbskoga",
+      "opis": "Zagreb"
+    },
+    {
+      "godina": "1862",
+      "autor": "Adolfo Veber Tkalčević",
+      "naziv": "Slovnica za četverti razred katoličkih glavnih učionah u Carevini austrijanskoj. Slovnica za IV. razred pučkih učionah Slovnica hrvatska za pučke učione Slovnica hrvatska i pismovnik za pučke učione",
+      "opis": "Beč, 1862, 1863, 1867, 1868, 1870 1875. 1876. 1878, 1879."
+    },
+    {
+      "godina": "1864",
+      "autor": "Vatroslav Jagić",
+      "naziv": "Gramatika jezika hervatskoga. Osnovana na starobugarskoj slověnštini. Dio pervi: Glasovi. Zagreb, 1864.",
+      "opis": "Jedina gramatika koju je Jagić napisao. Riječ je o stroslavenskoj gramatici u kojoj je obilje bilježaka o odnosu stsl. sa suvremenim jezikom (dakako, Jagiću suvremenim jezikom)."
+    },
+    {
+      "godina": "1865",
+      "autor": "Vinko Pacel",
+      "naziv": "Oblici književne hrvaštine",
+      "opis": "Karlovac"
+    },
+    {
+      "godina": "1867",
+      "autor": "Pero Budmani",
+      "naziv": "Grammatica della lingua serbo—croata (illirica)",
+      "opis": "Prvi puta je naziv «srpsko-hrvatski» upotrijebljen u nazivu jednoga filološkoga djela. Beč, 1867."
+    },
+    {
+      "godina": "1869",
+      "autor": "Paul Pierre",
+      "naziv": "Abrégé de grammaire française-croate et de dictionnaire français-croate.",
+      "opis": "Zagreb, 1869."
+    },
+    {
+      "godina": "1869",
+      "autor": "Josip Vitanović",
+      "naziv": "Slovnica hervatskoga jezika za nižu realku.",
+      "opis": "Osijek, 1872."
+    },
+    {
+      "godina": "1871",
+      "autor": "Adolfo Veber Tkalčević",
+      "naziv": "Slovnica hervatska za srednja učilišta",
+      "opis": "Najpoznatija gramatika Zagrebačke škole. Zagreb, 1871., 1873., 1876."
+    },
+    {
+      "godina": "1873",
+      "autor": "Ivan Danilo",
+      "naziv": "Slovnica za srednja učilišta nižega reda. Uredio po Budmanijevoj.",
+      "opis": "Zadar, 1873."
+    },
+    {
+      "godina": "1873",
+      "autor": "Dragutin Parčić",
+      "naziv": "Grammatica della lingua slava (illirica)",
+      "opis": "Zadar, 1873, 1878; prijevod na francuski: Grammaire de la langue Serbo-Croate. Pariz, 1877, 1904."
+    },
+    {
+      "godina": "1874",
+      "autor": "Ivan Mihalović",
+      "naziv": "Gyakorlati Ilir nyelvtan (Slovnica ilirskog jezika)",
+      "opis": "Baja, 1874."
+    },
+    {
+      "godina": "1879",
+      "autor": "Mirko Divković",
+      "naziv": "Hrvatske gramatike I. dio. Oblici.",
+      "opis": "Početak gramatičke djelatnosti hrvatskih vukovaca. Zagreb, 1879, 1897."
+    },
+    {
+      "godina": "1880",
+      "autor": "Josip Vitanović",
+      "naziv": "Gramatika hrvatskoga jezika za škole i samouke.",
+      "opis": "Osijek, 1880, 1882, 1888, 1891."
+    },
+    {
+      "godina": "1880",
+      "autor": "Mirko Divković",
+      "naziv": "Nauka o izreci",
+      "opis": "Zagreb, 1880, 1892."
+    },
+    {
+      "godina": "1881",
+      "autor": "Mirko Divković",
+      "naziv": "Hrvatske gramatike II dio. Sintaksa za školu.",
+      "opis": "Najutjecajnija vukovska slovnica do Maretićeve. Bila je školskom i imala je mnoštvo izdanja. Vrlo je kritzirana u svoje vrijeme, kritke su bile objektivne jer Divkovićeve gramatike vrve pogrješkama, što materijalnim, što tiskarskim. Zagreb, 1881, (Hrvatska sintaksa) 1896)."
+    },
+    {
+      "godina": "1884",
+      "autor": "József Margitai",
+      "naziv": "Horvát Nyelvtan",
+      "opis": "U Velikoj Kaniži (Nagy-Kanizsa)."
+    },
+    {
+      "godina": "1893",
+      "autor": "Rudolf Strohal",
+      "naziv": "Hrvatska slovnica",
+      "opis": "Prva hrvatska gramatika napisana Brozovim fonološkim pravopisom. Trebala je poslužiti za promicanje toga pravopisa. Kritizirana je u svoje vrijeme (a kritike i danas vrijede) jer je metodološki loša - ne razlikuje dijakroniju od sinkronije pa suvremenom jeziku prilazi s gledišta straoslavenskoga jezika. Bjelovar, 1893."
+    },
+    {
+      "godina": "1899",
+      "autor": "Mirko Divković",
+      "naziv": "Hrvatska sintaksa.",
+      "opis": "Zagreb, 1899."
+    },
+    {
+      "godina": "1899",
+      "autor": "Tomislav Maretić",
+      "naziv": "Gramatika i stilistika hrvatskoga ili srpskoga književnog jezika.",
+      "opis": "Gramatika koja je promijenila lik hrvatskoga jezika na prijelomu stoljeća i unijela vukovske sastavnice u hrvatski jezik. U svoje su ju vrijeme kritzirali V. Jagić i A. Radić, a u naše je doba općepoznata kao gramatika koja je postala na temelju korpusa Karadžićevih tekstova, BEZ IJEDNOGA HRVATSKOGA KNJIŽEVNIKA iz čijega bi se djela uzimali primjeri. Mladogramatičarska je pa je i s te strane zastarjela. Imala je tri izdanja, posljednje još 1963. Zagreb, 1899, 1931, 1963. (bez stilistike)."
+    },
+    {
+      "godina": "1903",
+      "autor": "Mirko Divković",
+      "naziv": "Oblici i sintaksa hrvatskoga jezika za srednje škole.",
+      "opis": "Zagreb, 1903, 1908."
+    },
+    {
+      "godina": "1905",
+      "autor": "Josip Florschütz",
+      "naziv": "Gramatika hrvatskog jezika za ženski licej, preparandije i više pučke škole.",
+      "opis": "Zagreb, 1905, 1907, 1916. (Gramatika hrvatskoga ili srpskoga jezika) 1921, 1940, (prerađena je objavljena pod naslovom Hrvatska slovnica za srednje i slične škole) 1941, 1943, 1950, pretisak 2002."
+    },
+    {
+      "godina": "1916",
+      "autor": "Milan Rešetar",
+      "naziv": "Elementar-Grammatik der kroatischen (serbischen) Sprache",
+      "opis": "Zagreb, 1916. (Elementar-Grammatik der serbischen (kroatischen) Sprache) 1922."
+    },
+    {
+      "godina": "1919",
+      "autor": "",
+      "naziv": "Slovnica hervatskoga jezika za selske škole",
+      "opis": "Jura (Győr), 1919.. U izdanju Naših novina (ur. Mate Meršić Miloradić)."
+    },
+    {
+      "godina": "1920",
+      "autor": "Mihály Munkácsy",
+      "naziv": "Horvát Nyelvtan",
+      "opis": "Budimpešta, 1920."
+    },
+    {
+      "godina": "1944",
+      "autor": "Blaž Jurišić",
+      "naziv": "Nacrt hrvatske slovnice. I. Glasovi i oblici u poviestnom razvoju.",
+      "opis": "Zagreb, 1944."
+    },
+    {
+      "godina": "1899",
+      "autor": "Mirko Divković",
+      "naziv": "Hrvatska sintaksa.",
+      "opis": "Zagreb, 1899."
+    },
+    {
+      "godina": "1952",
+      "autor": "Ivan Brabec - Mate Hraste - Sreten Živković",
+      "naziv": "Gramatika hrvatskoga ili srpskoga jezika.",
+      "opis": "Zagreb, 1952, 1966, 1970."
+    },
+    {
+      "godina": "1966",
+      "autor": "Stjepko Težak - Stjepan Babić",
+      "naziv": "Pregled gramatike hrvatskosrpskog jezika.",
+      "opis": "Zagreb, 1966, (Gramatika hrvatskoga jezika - priručnik za osnovno jezično obrazovanje) 2003."
+    },
+    {
+      "godina": "1967",
+      "autor": "Josip Hamm",
+      "naziv": "Kratka gramatika hrvatskoga književnog jezika za strance.",
+      "opis": "Zagreb, 1967."
+    },
+    {
+      "godina": "1971",
+      "autor": "Slavko Pavešić - Zlatko Vince",
+      "naziv": "Gramatika, u: Jezični savjetnik s gramatikom.",
+      "opis": "Zagreb, 1971."
+    },
+    {
+      "godina": "1975",
+      "autor": "Božidar Vidov",
+      "naziv": "Croatian grammar for upper level secondary schools in emigration = Hrvatska slovnica za više razrede pučkih škola u iseljeništvu",
+      "opis": "Toronto, 1975. (Napomena: U djelu je naznačeno kako se u rukopisu nalazi Slovnica čakavskog govora za Hrvate u zapadnoj Mađarskoj. Na hrvatskom i mađarskom jeziku.) Primjerak na Google knjigama."
+    },
+    {
+      "godina": "1979",
+      "autor": "Eugenija Barić - Mijo Lončarić - Dragica Malić - Slavko Pavešić - Mirko Peti - Vesna Zečević - Marija Znika",
+      "naziv": "Priručna gramatika hrvatskoga književnog jezika.",
+      "opis": "Zagreb, 1979, (Gramatika hrvatskoga književnog jezika) 1990, (Hrvatska gramatika) 1995, 1997."
+    },
+    {
+      "godina": "1986",
+      "autor": "Stjepan Babić",
+      "naziv": "Tvorba riječi u hrvatskom književnom jeziku. Nacrt za gramatiku.",
+      "opis": "Zagreb, 1986, 1991."
+    },
+    {
+      "godina": "1986",
+      "autor": "Radoslav Katičić",
+      "naziv": "Sintaksa hrvatskoga književnog jezika. Nacrt za gramatiku.",
+      "opis": "Zagreb, 1986, ostala izdanja 1991."
+    },
+    {
+      "godina": "1991",
+      "autor": "Stjepan Babić - Dalibor Brozović - Milan Moguš - Slavko Pavešić - Ivo Škarić - Stjepan Težak",
+      "naziv": "Povijesni pregled, glasovi i oblici hrvatskoga književnog jezika. Nacrti za gramatiku.",
+      "opis": "Zagreb, 1991."
+    },
+    {
+      "godina": "1997",
+      "autor": "Dragutin Raguž",
+      "naziv": "Praktična hrvatska gramatika.",
+      "opis": "Zagreb, 1997."
+    },
+    {
+      "godina": "2005",
+      "autor": "Josip Silić, Ivo Pranjković",
+      "naziv": "Gramatika hrvatskoga jezika",
+      "opis": "Zagreb, 2005."
+    },
+    {
+      "godina": "2007",
+      "autor": "Stjepan Vukušić, Ivan Zoričić, Marija Grasselli-Vukušić",
+      "naziv": "Naglasak u hrvatskome književnom jeziku",
+      "opis": "Zagreb 2007."
+    }
+  ],
+  "meta": {
+    "title": "Gramatike hrvatskoga jezika kroz povijest - Free Download",
+    "description": "Popis gramatika hrvatskoga jezika od Kašićevih Institutiones linguae Illyricae (1604.) do suvremenih izdanja, s godinom, autorom, naslovom i kratkim opisom. Izvor: Wikipedija na hrvatskom. Contains 78 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gramatike hrvatskoga jezika kroz povijest | ListBase",
+    "seo_description": "Download Gramatike hrvatskoga jezika kroz povijest — 78 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 78 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Gramatike_hrvatskoga_jezika"
+    ]
+  }
+}
