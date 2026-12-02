@@ -35,11 +35,6 @@
       "type": "date"
     },
     {
-      "key": "pomicanje_unatrag",
-      "label": "Pomicanje Unatrag",
-      "type": "string"
-    },
-    {
       "key": "dana_ljetnog_vremena",
       "label": "Dana Ljetnog Vremena",
       "type": "number"
@@ -52,7 +47,6 @@
       "dan_u_tjednu": "petak",
       "pomicanje_naprijed": "23:00 → 00:00",
       "kraj_ljetnog_vremena": "1942-11-02",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 563
     },
     {
@@ -61,7 +55,6 @@
       "dan_u_tjednu": "ponedjeljak",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1943-10-04",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 189
     },
     {
@@ -70,7 +63,6 @@
       "dan_u_tjednu": "ponedjeljak",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1944-10-02",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -79,7 +71,6 @@
       "dan_u_tjednu": "ponedjeljak",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1945-09-16",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 167
     },
     {
@@ -88,7 +79,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1983-09-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -97,7 +87,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1984-09-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 189
     },
     {
@@ -106,7 +95,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1985-09-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -115,7 +103,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1986-09-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -124,7 +111,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1987-09-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -133,7 +119,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1988-09-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -142,7 +127,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1989-09-24",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -151,7 +135,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1990-09-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 189
     },
     {
@@ -160,7 +143,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1991-09-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -169,7 +151,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1992-09-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -178,7 +159,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1993-09-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -187,7 +167,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1994-09-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -196,7 +175,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1995-09-24",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 182
     },
     {
@@ -205,7 +183,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1996-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -214,7 +191,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1997-10-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -223,7 +199,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1998-10-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -232,7 +207,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "1999-10-31",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -241,7 +215,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2000-10-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -250,7 +223,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2001-10-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -259,7 +231,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2002-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -268,7 +239,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2003-10-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -277,7 +247,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2004-10-31",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -286,7 +255,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2005-10-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -295,7 +263,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2006-10-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -304,7 +271,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2007-10-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -313,7 +279,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2008-10-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -322,7 +287,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2009-10-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -331,7 +295,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2010-10-31",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -340,7 +303,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2011-10-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -349,7 +311,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2012-10-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -358,7 +319,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2013-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -367,7 +327,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2014-10-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -376,7 +335,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2015-10-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -385,7 +343,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2016-10-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -394,7 +351,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2017-10-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -403,7 +359,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2018-10-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -412,7 +367,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2019-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -421,7 +375,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2020-10-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -430,7 +383,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2021-10-31",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -439,7 +391,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2022-10-30",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -448,7 +399,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2023-10-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -457,7 +407,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2024-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -466,7 +415,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2025-10-26",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -475,7 +423,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2026-10-25",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     },
     {
@@ -484,7 +431,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2027-10-31",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -493,7 +439,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2028-10-29",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -502,7 +447,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2029-10-28",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 217
     },
     {
@@ -511,7 +455,6 @@
       "dan_u_tjednu": "nedjelja",
       "pomicanje_naprijed": "02:00 → 03:00",
       "kraj_ljetnog_vremena": "2030-10-27",
-      "pomicanje_unatrag": "03:00 → 02:00",
       "dana_ljetnog_vremena": 210
     }
   ],
@@ -521,7 +464,7 @@
     "seo_title": "Ljetno računanje vremena u Hrvatskoj – datumi pomicanja sata (1941.–2030.) | ListBase",
     "seo_description": "Download Ljetno računanje vremena u Hrvatskoj – datumi pomicanja sata (1941.–2030.) — 52 records. Available in Excel, CSV, PDF formats.",
     "key_takeaways": [
-      "Contains 52 records / 7 fields",
+      "Contains 52 records / 6 fields",
       "Available for free download in Excel, CSV, and PDF formats",
       "Data sourced from: https://github.com/eggert/tz/blob/main/europe"
     ]

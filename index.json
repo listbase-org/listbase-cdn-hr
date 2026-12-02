@@ -1,6 +1,6 @@
 {
   "lang": "hr",
-  "generated": "2026-12-02T02:28:46.802Z",
+  "generated": "2026-12-02T02:29:04.096Z",
   "total_datasets": 540,
   "total_records": 835568,
   "categories": [
@@ -13253,20 +13253,19 @@
         "dan_u_tjednu",
         "pomicanje_naprijed",
         "kraj_ljetnog_vremena",
-        "pomicanje_unatrag",
         "dana_ljetnog_vremena"
       ],
       "source": "https://github.com/eggert/tz/blob/main/europe",
       "updated": "2026-12",
-      "size": 17579,
+      "size": 15081,
       "files": {
         "csv": {
           "name": "hr-ljetno-racunanje-vremena-datumi_HR.csv",
-          "size": 4617
+          "size": 3661
         },
         "xlsx": {
           "name": "hr-ljetno-racunanje-vremena-datumi_HR.xlsx",
-          "size": 8922
+          "size": 8729
         }
       }
     },
