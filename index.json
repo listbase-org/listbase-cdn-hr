@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-02T02:24:27.406Z",
-  "total_datasets": 539,
-  "total_records": 835516,
+  "generated": "2026-12-02T02:28:46.802Z",
+  "total_datasets": 540,
+  "total_records": 835568,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -13239,6 +13239,34 @@
         "xlsx": {
           "name": "hr-drzavni-praznici-blagdani-completos_HR.xlsx",
           "size": 29234
+        }
+      }
+    },
+    {
+      "id": "hr-ljetno-racunanje-vremena-datumi",
+      "name": "Ljetno računanje vremena u Hrvatskoj – datumi pomicanja sata (1941.–2030.)",
+      "category": "time",
+      "record_count": 52,
+      "columns": [
+        "godina",
+        "pocetak_ljetnog_vremena",
+        "dan_u_tjednu",
+        "pomicanje_naprijed",
+        "kraj_ljetnog_vremena",
+        "pomicanje_unatrag",
+        "dana_ljetnog_vremena"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/europe",
+      "updated": "2026-12",
+      "size": 17579,
+      "files": {
+        "csv": {
+          "name": "hr-ljetno-racunanje-vremena-datumi_HR.csv",
+          "size": 4617
+        },
+        "xlsx": {
+          "name": "hr-ljetno-racunanje-vremena-datumi_HR.xlsx",
+          "size": 8922
         }
       }
     },
