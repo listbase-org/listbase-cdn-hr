@@ -1,0 +1,490 @@
+{
+  "id": "hr-zlatna-arena-za-reziju",
+  "name": "Dobitnici Zlatne arene za režiju",
+  "title": "Dobitnici Zlatne arene za režiju",
+  "description": "Redatelji nagrađeni Zlatnom arenom za režiju na Pulskom filmskom festivalu od 1955., s godinom i nagrađenim filmom, u jugoslavenskom i hrvatskom razdoblju festivala. Izvor: Wikipedija na hrvatskom.",
+  "category": "entertainment",
+  "source": "https://hr.wikipedia.org/wiki/Zlatna_arena_za_režiju",
+  "source_url": "https://hr.wikipedia.org/wiki/Zlatna_arena_za_režiju",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "redatelj",
+      "label": "Redatelj",
+      "type": "string"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "razdoblje",
+      "label": "Razdoblje",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 1955,
+      "redatelj": "František Čap",
+      "film": "Trenutki odločitve",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1956,
+      "redatelj": "Branko Bauer",
+      "film": "Ne okreći se, sine",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1957,
+      "redatelj": "Soja Jovanović",
+      "film": "Pop Ćira i pop Spira",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1958,
+      "redatelj": "Nikola Tanhofer",
+      "film": "H-8",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1959,
+      "redatelj": "Jože Babič",
+      "film": "Tri ćetrtine sonca",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1960,
+      "redatelj": "Veljko Bulajić",
+      "film": "Rat",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1961,
+      "redatelj": "",
+      "film": "",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1962,
+      "redatelj": "",
+      "film": "",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1963,
+      "redatelj": "Branko Bauer",
+      "film": "Licem u lice",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1963,
+      "redatelj": "Igor Pretnar",
+      "film": "Samorastniki",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1964,
+      "redatelj": "Žika Mitrović",
+      "film": "Marš na Drinu",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1964,
+      "redatelj": "France Štiglic",
+      "film": "Ne joči, Peter",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1965,
+      "redatelj": "Aleksandar Petrović",
+      "film": "Tri",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1966,
+      "redatelj": "Vatroslav Mimica",
+      "film": "Ponedjeljak ili utorak",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1967,
+      "redatelj": "Aleksandar Petrović",
+      "film": "Skupljači perja",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1967,
+      "redatelj": "Puriša Đorđević",
+      "film": "Jutro",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1968,
+      "redatelj": "Živojin Pavlović",
+      "film": "Kad budem mrtav i beo",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1969,
+      "redatelj": "Fedor Škubonja",
+      "film": "Nizvodno od sunca",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1970,
+      "redatelj": "Krsto Papić",
+      "film": "Lisice",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1971,
+      "redatelj": "Kiril Cenevski",
+      "film": "Crno seme",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1972,
+      "redatelj": "Aleksandar Petrović",
+      "film": "Maestro i Margarita",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1973,
+      "redatelj": "Matjaž Klopčič",
+      "film": "Cvetje v jesen",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1974,
+      "redatelj": "Zdravko Velimirović",
+      "film": "Derviš i smrt",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1975,
+      "redatelj": "Matjaž Klopčič",
+      "film": "Strah",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1976,
+      "redatelj": "Goran Paskaljević",
+      "film": "Čuvar plaže u zimskom periodu",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1977,
+      "redatelj": "Živojin Pavlović",
+      "film": "Hajka",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1978,
+      "redatelj": "Srđan Karanović",
+      "film": "Miris poljskog cveća",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1979,
+      "redatelj": "Fadil Hadžić",
+      "film": "Novinar",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1980,
+      "redatelj": "Goran Paskaljević",
+      "film": "Poseban tretman",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1981,
+      "redatelj": "",
+      "film": "",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1982,
+      "redatelj": "Miloš Radivojević",
+      "film": "Živeti kao sav normalan svet",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1983,
+      "redatelj": "Srđan Karanović",
+      "film": "Nešto između",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1984,
+      "redatelj": "Rajko Grlić",
+      "film": "U raljama života",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1985,
+      "redatelj": "Emir Kusturica",
+      "film": "Otac na službenom putu",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1986,
+      "redatelj": "Lordan Zafranović",
+      "film": "Večernja zvona",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1987,
+      "redatelj": "Vladimir Blaževski",
+      "film": "Hi-Fi",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1988,
+      "redatelj": "Žarko Dragojević",
+      "film": "Kuća pored pruge",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1989,
+      "redatelj": "Jože Pogačnik",
+      "film": "Kavana Astoria",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1990,
+      "redatelj": "Filip Robar Dorin",
+      "film": "Veter v mreži",
+      "razdoblje": "Jugoslavenski filmski festival (1955.–1990.)"
+    },
+    {
+      "godina": 1992,
+      "redatelj": "Krsto Papić",
+      "film": "Priča iz Hrvatske",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1993,
+      "redatelj": "Davor Žmegač",
+      "film": "Zlatne godine",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1995,
+      "redatelj": "Zrinko Ogresta",
+      "film": "Isprani",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1996,
+      "redatelj": "Vinko Brešan",
+      "film": "Kako je počeo rat na mom otoku",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1997,
+      "redatelj": "Goran Rušinović",
+      "film": "Mondo Bobo",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1998,
+      "redatelj": "Krsto Papić",
+      "film": "Kad mrtvi zapjevaju",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 1999,
+      "redatelj": "Zrinko Ogresta",
+      "film": "Crvena prašina",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2000,
+      "redatelj": "Lukas Nola",
+      "film": "Nebo, sateliti",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2001,
+      "redatelj": "Bruno Gamulin",
+      "film": "Polagana predaja",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2002,
+      "redatelj": "Dalibor Matanić",
+      "film": "Fine mrtve djevojke",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2003,
+      "redatelj": "Vinko Brešan",
+      "film": "Svjedoci",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2004,
+      "redatelj": "Antun Vrdoljak",
+      "film": "Duga mračna noć",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2005,
+      "redatelj": "Tomislav Radić",
+      "film": "Što je Iva snimila 21. listopada 2003.",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2006,
+      "redatelj": "Antonio Nuić",
+      "film": "Sve džaba",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2007,
+      "redatelj": "Kristijan Milić",
+      "film": "Živi i mrtvi",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2008,
+      "redatelj": "Arsen Anton Ostojić",
+      "film": "Ničiji sin",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2009,
+      "redatelj": "Goran Dević",
+      "film": "Crnci",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2009,
+      "redatelj": "Zvonimir Jurić",
+      "film": "Crnci",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2010,
+      "redatelj": "Rajko Grlić",
+      "film": "Neka ostane među nama",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2011,
+      "redatelj": "Dalibor Matanić",
+      "film": "Ćaća",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2012,
+      "redatelj": "Branko Schmidt",
+      "film": "Ljudožder vegetarijanac",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2013,
+      "redatelj": "Bobo Jelčić",
+      "film": "Obrana i zaštita",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2014,
+      "redatelj": "Kristijan Milić",
+      "film": "Broj 55",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2015,
+      "redatelj": "Dalibor Matanić",
+      "film": "Zvizdan",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2016,
+      "redatelj": "Zrinko Ogresta",
+      "film": "S druge strane",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2017,
+      "redatelj": "Hana Jušić",
+      "film": "Ne gledaj mi u pijat",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2018,
+      "redatelj": "Nevio Marasović",
+      "film": "Comic sans",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2019,
+      "redatelj": "Dana Budisavljević",
+      "film": "Dnevnik Diane Budisavljević",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2020,
+      "redatelj": "Danilo Šerbedžija",
+      "film": "Tereza37",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2021,
+      "redatelj": "Zrinko Ogresta",
+      "film": "Plavi cvijet",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2022,
+      "redatelj": "Sonja Tarokić",
+      "film": "Zbornica",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2023,
+      "redatelj": "Juraj Lerotić",
+      "film": "Sigurno mjesto",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2024,
+      "redatelj": "Silvestar Kolbas",
+      "film": "Naša djeca",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2025,
+      "redatelj": "Igor Bezinović",
+      "film": "Fiume o morte",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    },
+    {
+      "godina": 2026,
+      "redatelj": "Srđan Kovačević",
+      "film": "Ono što treba činit",
+      "razdoblje": "Festival hrvatskog filma (od 1992.)"
+    }
+  ],
+  "meta": {
+    "title": "Dobitnici Zlatne arene za režiju - Free Download",
+    "description": "Redatelji nagrađeni Zlatnom arenom za režiju na Pulskom filmskom festivalu od 1955., s godinom i nagrađenim filmom, u jugoslavenskom i hrvatskom razdoblju festivala. Izvor: Wikipedija na hrvatskom. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dobitnici Zlatne arene za režiju | ListBase",
+    "seo_description": "Download Dobitnici Zlatne arene za režiju — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Zlatna_arena_za_režiju"
+    ]
+  }
+}
