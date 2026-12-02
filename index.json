@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-02T02:23:51.547Z",
+  "generated": "2026-12-02T02:24:27.406Z",
   "total_datasets": 539,
-  "total_records": 835519,
+  "total_records": 835516,
   "categories": [
     {
       "id": "agriculture",
@@ -2265,7 +2265,7 @@
       "id": "hr-zlatna-arena-za-reziju",
       "name": "Dobitnici Zlatne arene za režiju",
       "category": "entertainment",
-      "record_count": 74,
+      "record_count": 71,
       "columns": [
         "godina",
         "redatelj",
@@ -2274,15 +2274,15 @@
       ],
       "source": "https://hr.wikipedia.org/wiki/Zlatna_arena_za_režiju",
       "updated": "2026-12",
-      "size": 14036,
+      "size": 13607,
       "files": {
         "csv": {
           "name": "hr-zlatna-arena-za-reziju_HR.csv",
-          "size": 6362
+          "size": 6176
         },
         "xlsx": {
           "name": "hr-zlatna-arena-za-reziju_HR.xlsx",
-          "size": 9656
+          "size": 9590
         }
       }
     },
