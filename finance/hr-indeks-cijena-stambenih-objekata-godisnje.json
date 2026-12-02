@@ -1,0 +1,268 @@
+{
+  "id": "hr-indeks-cijena-stambenih-objekata-godisnje",
+  "name": "Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.)",
+  "title": "Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.)",
+  "description": "Prosječne godišnje stope promjene cijena stambenih objekata (%, prethodna godina = 100) ukupno, za nove i postojeće objekte te za Grad Zagreb, Jadran i ostatak Hrvatske. Izvor: Državni zavod za statistiku (ME_PS15).",
+  "category": "finance",
+  "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Cijene&px_language=hr",
+  "source_url": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Cijene&px_language=hr",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "promjena_ukupno_pct",
+      "label": "Promjena Ukupno Pct",
+      "type": "number"
+    },
+    {
+      "key": "promjena_novi_objekti_pct",
+      "label": "Promjena Novi Objekti Pct",
+      "type": "number"
+    },
+    {
+      "key": "promjena_postojeci_objekti_pct",
+      "label": "Promjena Postojeci Objekti Pct",
+      "type": "number"
+    },
+    {
+      "key": "promjena_grad_zagreb_pct",
+      "label": "Promjena Grad Zagreb Pct",
+      "type": "number"
+    },
+    {
+      "key": "promjena_jadran_pct",
+      "label": "Promjena Jadran Pct",
+      "type": "number"
+    },
+    {
+      "key": "promjena_ostalo_pct",
+      "label": "Promjena Ostalo Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 2003,
+      "promjena_ukupno_pct": 17.1,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": 15.2,
+      "promjena_jadran_pct": 22.2,
+      "promjena_ostalo_pct": 12
+    },
+    {
+      "godina": 2004,
+      "promjena_ukupno_pct": 14.8,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": 16,
+      "promjena_jadran_pct": 15.6,
+      "promjena_ostalo_pct": 8.5
+    },
+    {
+      "godina": 2005,
+      "promjena_ukupno_pct": 13,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": 12.4,
+      "promjena_jadran_pct": 14.2,
+      "promjena_ostalo_pct": 12.2
+    },
+    {
+      "godina": 2006,
+      "promjena_ukupno_pct": 14.3,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": 12.6,
+      "promjena_jadran_pct": 16.5,
+      "promjena_ostalo_pct": 13.6
+    },
+    {
+      "godina": 2007,
+      "promjena_ukupno_pct": 13.9,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": 14.7,
+      "promjena_jadran_pct": 15.4,
+      "promjena_ostalo_pct": 8.7
+    },
+    {
+      "godina": 2008,
+      "promjena_ukupno_pct": 1.1,
+      "promjena_novi_objekti_pct": "",
+      "promjena_postojeci_objekti_pct": "",
+      "promjena_grad_zagreb_pct": -0.6,
+      "promjena_jadran_pct": 4.1,
+      "promjena_ostalo_pct": -0.4
+    },
+    {
+      "godina": 2009,
+      "promjena_ukupno_pct": -5.1,
+      "promjena_novi_objekti_pct": -2.2,
+      "promjena_postojeci_objekti_pct": -6.8,
+      "promjena_grad_zagreb_pct": -7.1,
+      "promjena_jadran_pct": -3.5,
+      "promjena_ostalo_pct": -3.5
+    },
+    {
+      "godina": 2010,
+      "promjena_ukupno_pct": -6.3,
+      "promjena_novi_objekti_pct": -7.9,
+      "promjena_postojeci_objekti_pct": -5.3,
+      "promjena_grad_zagreb_pct": -8.9,
+      "promjena_jadran_pct": -4.3,
+      "promjena_ostalo_pct": -3.9
+    },
+    {
+      "godina": 2011,
+      "promjena_ukupno_pct": 0.1,
+      "promjena_novi_objekti_pct": 1.7,
+      "promjena_postojeci_objekti_pct": -1,
+      "promjena_grad_zagreb_pct": -0.5,
+      "promjena_jadran_pct": 1.1,
+      "promjena_ostalo_pct": -0.6
+    },
+    {
+      "godina": 2012,
+      "promjena_ukupno_pct": -1.6,
+      "promjena_novi_objekti_pct": -0.3,
+      "promjena_postojeci_objekti_pct": -2.5,
+      "promjena_grad_zagreb_pct": -1.9,
+      "promjena_jadran_pct": -1.8,
+      "promjena_ostalo_pct": -0.6
+    },
+    {
+      "godina": 2013,
+      "promjena_ukupno_pct": -4,
+      "promjena_novi_objekti_pct": -3.5,
+      "promjena_postojeci_objekti_pct": -4.3,
+      "promjena_grad_zagreb_pct": -5.9,
+      "promjena_jadran_pct": -3,
+      "promjena_ostalo_pct": -3.8
+    },
+    {
+      "godina": 2014,
+      "promjena_ukupno_pct": -1.5,
+      "promjena_novi_objekti_pct": -2,
+      "promjena_postojeci_objekti_pct": -1.3,
+      "promjena_grad_zagreb_pct": -1.4,
+      "promjena_jadran_pct": -1.9,
+      "promjena_ostalo_pct": -0.8
+    },
+    {
+      "godina": 2015,
+      "promjena_ukupno_pct": -2.8,
+      "promjena_novi_objekti_pct": -6.2,
+      "promjena_postojeci_objekti_pct": -1.4,
+      "promjena_grad_zagreb_pct": -2.1,
+      "promjena_jadran_pct": -3.1,
+      "promjena_ostalo_pct": -2.8
+    },
+    {
+      "godina": 2016,
+      "promjena_ukupno_pct": 1,
+      "promjena_novi_objekti_pct": -3.6,
+      "promjena_postojeci_objekti_pct": 1.8,
+      "promjena_grad_zagreb_pct": 0.9,
+      "promjena_jadran_pct": 1.4,
+      "promjena_ostalo_pct": -0.3
+    },
+    {
+      "godina": 2017,
+      "promjena_ukupno_pct": 3.9,
+      "promjena_novi_objekti_pct": -0.2,
+      "promjena_postojeci_objekti_pct": 4.5,
+      "promjena_grad_zagreb_pct": 4.4,
+      "promjena_jadran_pct": 4.5,
+      "promjena_ostalo_pct": 0.8
+    },
+    {
+      "godina": 2018,
+      "promjena_ukupno_pct": 6.5,
+      "promjena_novi_objekti_pct": 3.6,
+      "promjena_postojeci_objekti_pct": 7,
+      "promjena_grad_zagreb_pct": 10.6,
+      "promjena_jadran_pct": 5.4,
+      "promjena_ostalo_pct": 0.5
+    },
+    {
+      "godina": 2019,
+      "promjena_ukupno_pct": 8.8,
+      "promjena_novi_objekti_pct": 8,
+      "promjena_postojeci_objekti_pct": 9,
+      "promjena_grad_zagreb_pct": 13,
+      "promjena_jadran_pct": 7,
+      "promjena_ostalo_pct": 3.8
+    },
+    {
+      "godina": 2020,
+      "promjena_ukupno_pct": 7.3,
+      "promjena_novi_objekti_pct": 1.3,
+      "promjena_postojeci_objekti_pct": 8.5,
+      "promjena_grad_zagreb_pct": 8.1,
+      "promjena_jadran_pct": 6,
+      "promjena_ostalo_pct": 9.7
+    },
+    {
+      "godina": 2021,
+      "promjena_ukupno_pct": 7.5,
+      "promjena_novi_objekti_pct": 8.7,
+      "promjena_postojeci_objekti_pct": 7.2,
+      "promjena_grad_zagreb_pct": 7.4,
+      "promjena_jadran_pct": 8.5,
+      "promjena_ostalo_pct": 5.7
+    },
+    {
+      "godina": 2022,
+      "promjena_ukupno_pct": 14.8,
+      "promjena_novi_objekti_pct": 17,
+      "promjena_postojeci_objekti_pct": 14.4,
+      "promjena_grad_zagreb_pct": 18.2,
+      "promjena_jadran_pct": 12.5,
+      "promjena_ostalo_pct": 14.9
+    },
+    {
+      "godina": 2023,
+      "promjena_ukupno_pct": 12.1,
+      "promjena_novi_objekti_pct": 9.3,
+      "promjena_postojeci_objekti_pct": 12.6,
+      "promjena_grad_zagreb_pct": 11.5,
+      "promjena_jadran_pct": 11.2,
+      "promjena_ostalo_pct": 16.2
+    },
+    {
+      "godina": 2024,
+      "promjena_ukupno_pct": 10.4,
+      "promjena_novi_objekti_pct": 6.6,
+      "promjena_postojeci_objekti_pct": 11.1,
+      "promjena_grad_zagreb_pct": 8.7,
+      "promjena_jadran_pct": 11.1,
+      "promjena_ostalo_pct": 12.3
+    },
+    {
+      "godina": 2025,
+      "promjena_ukupno_pct": 13.9,
+      "promjena_novi_objekti_pct": 12.7,
+      "promjena_postojeci_objekti_pct": 14.2,
+      "promjena_grad_zagreb_pct": 14.1,
+      "promjena_jadran_pct": 11.8,
+      "promjena_ostalo_pct": 19.4
+    }
+  ],
+  "meta": {
+    "title": "Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.) - Free Download",
+    "description": "Prosječne godišnje stope promjene cijena stambenih objekata (%, prethodna godina = 100) ukupno, za nove i postojeće objekte te za Grad Zagreb, Jadran i ostatak Hrvatske. Izvor: Državni zavod za statistiku (ME_PS15). Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.) | ListBase",
+    "seo_description": "Download Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Cijene&px_language=hr"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-01T02:23:19.487Z",
-  "total_datasets": 536,
-  "total_records": 835400,
+  "generated": "2026-12-02T02:23:34.166Z",
+  "total_datasets": 537,
+  "total_records": 835423,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2543,6 +2543,34 @@
         "xlsx": {
           "name": "hr-cijene-nekretnina-jls_HR.xlsx",
           "size": 37110
+        }
+      }
+    },
+    {
+      "id": "hr-indeks-cijena-stambenih-objekata-godisnje",
+      "name": "Indeks cijena stambenih objekata u Hrvatskoj — godišnje stope promjene (2003.–2025.)",
+      "category": "finance",
+      "record_count": 23,
+      "columns": [
+        "godina",
+        "promjena_ukupno_pct",
+        "promjena_novi_objekti_pct",
+        "promjena_postojeci_objekti_pct",
+        "promjena_grad_zagreb_pct",
+        "promjena_jadran_pct",
+        "promjena_ostalo_pct"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Cijene&px_language=hr",
+      "updated": "2026-12",
+      "size": 8548,
+      "files": {
+        "csv": {
+          "name": "hr-indeks-cijena-stambenih-objekata-godisnje_HR.csv",
+          "size": 1173
+        },
+        "xlsx": {
+          "name": "hr-indeks-cijena-stambenih-objekata-godisnje_HR.xlsx",
+          "size": 7637
         }
       }
     },
