@@ -1,0 +1,205 @@
+{
+  "id": "hr-stambeni-fond-po-zupanijama",
+  "name": "Stambeni fond po županijama (2024. i 2025.)",
+  "title": "Stambeni fond po županijama (2024. i 2025.)",
+  "description": "Broj stanova i njihova korisna površina (tis. m²) po županijama Hrvatske, stanje krajem 2024. i 2025. godine. Izvor: Državni zavod za statistiku (Tabela 3.1).",
+  "category": "society",
+  "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Gra%u0111evinarstvo&px_language=hr",
+  "source_url": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Gra%u0111evinarstvo&px_language=hr",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "zupanija",
+      "label": "Zupanija",
+      "type": "string"
+    },
+    {
+      "key": "broj_stanova_2024",
+      "label": "Broj Stanova 2024",
+      "type": "number"
+    },
+    {
+      "key": "korisna_povrsina_tis_m2_2024",
+      "label": "Korisna Povrsina Tis M2 2024",
+      "type": "number"
+    },
+    {
+      "key": "broj_stanova_2025",
+      "label": "Broj Stanova 2025",
+      "type": "number"
+    },
+    {
+      "key": "korisna_povrsina_tis_m2_2025",
+      "label": "Korisna Povrsina Tis M2 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "zupanija": "Republika Hrvatska",
+      "broj_stanova_2024": 2336485,
+      "korisna_povrsina_tis_m2_2024": 195360,
+      "broj_stanova_2025": 2354037,
+      "korisna_povrsina_tis_m2_2025": 196950
+    },
+    {
+      "zupanija": "Zagrebačka županija",
+      "broj_stanova_2024": 147404,
+      "korisna_povrsina_tis_m2_2024": 14526,
+      "broj_stanova_2025": 148930,
+      "korisna_povrsina_tis_m2_2025": 14673
+    },
+    {
+      "zupanija": "Krapinsko-zagorska županija",
+      "broj_stanova_2024": 63876,
+      "korisna_povrsina_tis_m2_2024": 5946,
+      "broj_stanova_2025": 64323,
+      "korisna_povrsina_tis_m2_2025": 5986
+    },
+    {
+      "zupanija": "Sisačko-moslavačka županija",
+      "broj_stanova_2024": 85912,
+      "korisna_povrsina_tis_m2_2024": 7422,
+      "broj_stanova_2025": 86016,
+      "korisna_povrsina_tis_m2_2025": 7433
+    },
+    {
+      "zupanija": "Karlovačka županija",
+      "broj_stanova_2024": 69436,
+      "korisna_povrsina_tis_m2_2024": 5680,
+      "broj_stanova_2025": 69735,
+      "korisna_povrsina_tis_m2_2025": 5703
+    },
+    {
+      "zupanija": "Varaždinska županija",
+      "broj_stanova_2024": 81815,
+      "korisna_povrsina_tis_m2_2024": 7274,
+      "broj_stanova_2025": 82203,
+      "korisna_povrsina_tis_m2_2025": 7322
+    },
+    {
+      "zupanija": "Koprivničko-križevačka županija",
+      "broj_stanova_2024": 58484,
+      "korisna_povrsina_tis_m2_2024": 5132,
+      "broj_stanova_2025": 58712,
+      "korisna_povrsina_tis_m2_2025": 5151
+    },
+    {
+      "zupanija": "Bjelovarsko-bilogorska županija",
+      "broj_stanova_2024": 56579,
+      "korisna_povrsina_tis_m2_2024": 5034,
+      "broj_stanova_2025": 56740,
+      "korisna_povrsina_tis_m2_2025": 5050
+    },
+    {
+      "zupanija": "Primorsko-goranska županija",
+      "broj_stanova_2024": 194173,
+      "korisna_povrsina_tis_m2_2024": 15090,
+      "broj_stanova_2025": 194927,
+      "korisna_povrsina_tis_m2_2025": 15169
+    },
+    {
+      "zupanija": "Ličko-senjska županija",
+      "broj_stanova_2024": 47011,
+      "korisna_povrsina_tis_m2_2024": 3494,
+      "broj_stanova_2025": 47303,
+      "korisna_povrsina_tis_m2_2025": 3517
+    },
+    {
+      "zupanija": "Virovitičko-podravska županija",
+      "broj_stanova_2024": 37819,
+      "korisna_povrsina_tis_m2_2024": 3438,
+      "broj_stanova_2025": 37879,
+      "korisna_povrsina_tis_m2_2025": 3444
+    },
+    {
+      "zupanija": "Požeško-slavonska županija",
+      "broj_stanova_2024": 35396,
+      "korisna_povrsina_tis_m2_2024": 3291,
+      "broj_stanova_2025": 35448,
+      "korisna_povrsina_tis_m2_2025": 3295
+    },
+    {
+      "zupanija": "Brodsko-posavska županija",
+      "broj_stanova_2024": 65984,
+      "korisna_povrsina_tis_m2_2024": 6246,
+      "broj_stanova_2025": 66229,
+      "korisna_povrsina_tis_m2_2025": 6276
+    },
+    {
+      "zupanija": "Zadarska županija",
+      "broj_stanova_2024": 152401,
+      "korisna_povrsina_tis_m2_2024": 12695,
+      "broj_stanova_2025": 155211,
+      "korisna_povrsina_tis_m2_2025": 12950
+    },
+    {
+      "zupanija": "Osječko-baranjska županija",
+      "broj_stanova_2024": 139772,
+      "korisna_povrsina_tis_m2_2024": 12355,
+      "broj_stanova_2025": 140656,
+      "korisna_povrsina_tis_m2_2025": 12435
+    },
+    {
+      "zupanija": "Šibensko-kninska županija",
+      "broj_stanova_2024": 96686,
+      "korisna_povrsina_tis_m2_2024": 7155,
+      "broj_stanova_2025": 96945,
+      "korisna_povrsina_tis_m2_2025": 7180
+    },
+    {
+      "zupanija": "Vukovarsko-srijemska županija",
+      "broj_stanova_2024": 76336,
+      "korisna_povrsina_tis_m2_2024": 7037,
+      "broj_stanova_2025": 76440,
+      "korisna_povrsina_tis_m2_2025": 7050
+    },
+    {
+      "zupanija": "Splitsko-dalmatinska županija",
+      "broj_stanova_2024": 263815,
+      "korisna_povrsina_tis_m2_2024": 20503,
+      "broj_stanova_2025": 266321,
+      "korisna_povrsina_tis_m2_2025": 20718
+    },
+    {
+      "zupanija": "Istarska županija",
+      "broj_stanova_2024": 148649,
+      "korisna_povrsina_tis_m2_2024": 12254,
+      "broj_stanova_2025": 150698,
+      "korisna_povrsina_tis_m2_2025": 12472
+    },
+    {
+      "zupanija": "Dubrovačko-neretvanska županija",
+      "broj_stanova_2024": 67164,
+      "korisna_povrsina_tis_m2_2024": 5687,
+      "broj_stanova_2025": 67626,
+      "korisna_povrsina_tis_m2_2025": 5729
+    },
+    {
+      "zupanija": "Međimurska županija",
+      "broj_stanova_2024": 46229,
+      "korisna_povrsina_tis_m2_2024": 4892,
+      "broj_stanova_2025": 46580,
+      "korisna_povrsina_tis_m2_2025": 4937
+    },
+    {
+      "zupanija": "Grad Zagreb",
+      "broj_stanova_2024": 401544,
+      "korisna_povrsina_tis_m2_2024": 30209,
+      "broj_stanova_2025": 405115,
+      "korisna_povrsina_tis_m2_2025": 30460
+    }
+  ],
+  "meta": {
+    "title": "Stambeni fond po županijama (2024. i 2025.) - Free Download",
+    "description": "Broj stanova i njihova korisna površina (tis. m²) po županijama Hrvatske, stanje krajem 2024. i 2025. godine. Izvor: Državni zavod za statistiku (Tabela 3.1). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stambeni fond po županijama (2024. i 2025.) | ListBase",
+    "seo_description": "Download Stambeni fond po županijama (2024. i 2025.) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Gra%u0111evinarstvo&px_language=hr"
+    ]
+  }
+}

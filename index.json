@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-02T02:23:34.166Z",
-  "total_datasets": 537,
-  "total_records": 835423,
+  "generated": "2026-12-02T02:23:43.138Z",
+  "total_datasets": 538,
+  "total_records": 835445,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -12429,6 +12429,32 @@
         "xlsx": {
           "name": "hr-procjena-stanovnistva-gradovi-opcine-2024_HR.xlsx",
           "size": 31197
+        }
+      }
+    },
+    {
+      "id": "hr-stambeni-fond-po-zupanijama",
+      "name": "Stambeni fond po županijama (2024. i 2025.)",
+      "category": "society",
+      "record_count": 22,
+      "columns": [
+        "zupanija",
+        "broj_stanova_2024",
+        "korisna_povrsina_tis_m2_2024",
+        "broj_stanova_2025",
+        "korisna_povrsina_tis_m2_2025"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Gra%u0111evinarstvo&px_language=hr",
+      "updated": "2026-12",
+      "size": 6757,
+      "files": {
+        "csv": {
+          "name": "hr-stambeni-fond-po-zupanijama_HR.csv",
+          "size": 1439
+        },
+        "xlsx": {
+          "name": "hr-stambeni-fond-po-zupanijama_HR.xlsx",
+          "size": 7744
         }
       }
     },
