@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-03T02:21:53.595Z",
-  "total_datasets": 541,
-  "total_records": 835681,
+  "generated": "2026-12-03T02:22:03.032Z",
+  "total_datasets": 542,
+  "total_records": 835693,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2479,6 +2479,34 @@
         "xlsx": {
           "name": "hr-osjetljive-morske-vrste-slucajni-ulov_HR.xlsx",
           "size": 9193
+        }
+      }
+    },
+    {
+      "id": "hr-prodaja-pesticida-po-skupinama",
+      "name": "Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.)",
+      "category": "environment",
+      "record_count": 12,
+      "columns": [
+        "godina",
+        "fungicidi_i_baktericidi_kg",
+        "herbicidi_kg",
+        "insekticidi_i_akaricidi_kg",
+        "moluskicidi_kg",
+        "regulatori_rasta_kg",
+        "ostala_sredstva_kg"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+      "updated": "2026-12",
+      "size": 5793,
+      "files": {
+        "csv": {
+          "name": "hr-prodaja-pesticida-po-skupinama_HR.csv",
+          "size": 1024
+        },
+        "xlsx": {
+          "name": "hr-prodaja-pesticida-po-skupinama_HR.xlsx",
+          "size": 7531
         }
       }
     },

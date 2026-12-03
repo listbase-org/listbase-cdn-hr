@@ -1,0 +1,169 @@
+{
+  "id": "hr-prodaja-pesticida-po-skupinama",
+  "name": "Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.)",
+  "title": "Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.)",
+  "description": "Godišnja prodaja sredstava za zaštitu bilja u Republici Hrvatskoj u kilogramima po glavnim kemijskim skupinama: fungicidi i baktericidi, herbicidi, insekticidi i akaricidi, moluskicidi, regulatori rasta i ostala sredstva. Izvor: Državni zavod za statistiku, tablica PP1.",
+  "category": "environment",
+  "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+  "source_url": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "fungicidi_i_baktericidi_kg",
+      "label": "Fungicidi I Baktericidi Kg",
+      "type": "number"
+    },
+    {
+      "key": "herbicidi_kg",
+      "label": "Herbicidi Kg",
+      "type": "number"
+    },
+    {
+      "key": "insekticidi_i_akaricidi_kg",
+      "label": "Insekticidi I Akaricidi Kg",
+      "type": "number"
+    },
+    {
+      "key": "moluskicidi_kg",
+      "label": "Moluskicidi Kg",
+      "type": "number"
+    },
+    {
+      "key": "regulatori_rasta_kg",
+      "label": "Regulatori Rasta Kg",
+      "type": "number"
+    },
+    {
+      "key": "ostala_sredstva_kg",
+      "label": "Ostala Sredstva Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 2013,
+      "fungicidi_i_baktericidi_kg": 945125.95,
+      "herbicidi_kg": 829440.36,
+      "insekticidi_i_akaricidi_kg": 135135.35,
+      "moluskicidi_kg": 3159.11,
+      "regulatori_rasta_kg": 66594.9,
+      "ostala_sredstva_kg": 26989.53
+    },
+    {
+      "godina": 2014,
+      "fungicidi_i_baktericidi_kg": 1004778.58,
+      "herbicidi_kg": 889120.51,
+      "insekticidi_i_akaricidi_kg": 143097.59,
+      "moluskicidi_kg": 5410.98,
+      "regulatori_rasta_kg": 72156.56,
+      "ostala_sredstva_kg": 4485.43
+    },
+    {
+      "godina": 2015,
+      "fungicidi_i_baktericidi_kg": 1315185.59,
+      "herbicidi_kg": 820898.56,
+      "insekticidi_i_akaricidi_kg": 139201.78,
+      "moluskicidi_kg": 5847.63,
+      "regulatori_rasta_kg": 25789.62,
+      "ostala_sredstva_kg": 4011.04
+    },
+    {
+      "godina": 2016,
+      "fungicidi_i_baktericidi_kg": 932012.15,
+      "herbicidi_kg": 742556.86,
+      "insekticidi_i_akaricidi_kg": 136036.75,
+      "moluskicidi_kg": 4533.28,
+      "regulatori_rasta_kg": 42756.28,
+      "ostala_sredstva_kg": 4735.54
+    },
+    {
+      "godina": 2017,
+      "fungicidi_i_baktericidi_kg": 727128.65,
+      "herbicidi_kg": 668738.85,
+      "insekticidi_i_akaricidi_kg": 115250.98,
+      "moluskicidi_kg": 1596.21,
+      "regulatori_rasta_kg": 58493.75,
+      "ostala_sredstva_kg": 6201.76
+    },
+    {
+      "godina": 2018,
+      "fungicidi_i_baktericidi_kg": 767226.8,
+      "herbicidi_kg": 717673.02,
+      "insekticidi_i_akaricidi_kg": 126878.3,
+      "moluskicidi_kg": 1959.39,
+      "regulatori_rasta_kg": 79869.35,
+      "ostala_sredstva_kg": 4373.52
+    },
+    {
+      "godina": 2019,
+      "fungicidi_i_baktericidi_kg": 656072.55,
+      "herbicidi_kg": 699637.99,
+      "insekticidi_i_akaricidi_kg": 122411.74,
+      "moluskicidi_kg": 1912.43,
+      "regulatori_rasta_kg": 79725.5,
+      "ostala_sredstva_kg": 4114.93
+    },
+    {
+      "godina": 2020,
+      "fungicidi_i_baktericidi_kg": 700973.42,
+      "herbicidi_kg": 729914.38,
+      "insekticidi_i_akaricidi_kg": 119248.56,
+      "moluskicidi_kg": 3279.81,
+      "regulatori_rasta_kg": 93437.43,
+      "ostala_sredstva_kg": 8300.61
+    },
+    {
+      "godina": 2021,
+      "fungicidi_i_baktericidi_kg": 583197.92,
+      "herbicidi_kg": 713492.99,
+      "insekticidi_i_akaricidi_kg": 76281.57,
+      "moluskicidi_kg": 2796.94,
+      "regulatori_rasta_kg": 88892.5,
+      "ostala_sredstva_kg": 5246.93
+    },
+    {
+      "godina": 2022,
+      "fungicidi_i_baktericidi_kg": 604410.61,
+      "herbicidi_kg": 718383.91,
+      "insekticidi_i_akaricidi_kg": 91335.53,
+      "moluskicidi_kg": 2085.47,
+      "regulatori_rasta_kg": 82228,
+      "ostala_sredstva_kg": 9501.15
+    },
+    {
+      "godina": 2023,
+      "fungicidi_i_baktericidi_kg": 605234.04,
+      "herbicidi_kg": 526251.8,
+      "insekticidi_i_akaricidi_kg": 54268.98,
+      "moluskicidi_kg": 3609.85,
+      "regulatori_rasta_kg": 21629.48,
+      "ostala_sredstva_kg": 13664.74
+    },
+    {
+      "godina": 2024,
+      "fungicidi_i_baktericidi_kg": 754263.03,
+      "herbicidi_kg": 729148.81,
+      "insekticidi_i_akaricidi_kg": 70766.49,
+      "moluskicidi_kg": 5034.54,
+      "regulatori_rasta_kg": 26499.49,
+      "ostala_sredstva_kg": 14320.93
+    }
+  ],
+  "meta": {
+    "title": "Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.) - Free Download",
+    "description": "Godišnja prodaja sredstava za zaštitu bilja u Republici Hrvatskoj u kilogramima po glavnim kemijskim skupinama: fungicidi i baktericidi, herbicidi, insekticidi i akaricidi, moluskicidi, regulatori rasta i ostala sredstva. Izvor: Državni zavod za statistiku, tablica PP1. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.) | ListBase",
+    "seo_description": "Download Prodaja pesticida u Hrvatskoj po skupinama (2013.–2024.) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr"
+    ]
+  }
+}
