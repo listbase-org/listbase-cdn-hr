@@ -1,0 +1,191 @@
+{
+  "id": "hr-proizvodnja-voca-grozda-i-maslina",
+  "name": "Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.)",
+  "title": "Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.)",
+  "description": "Intenzivna površina (ha), proizvodnja (t) i prirod (t/ha) pojedinih vrsta voća, grožđa i maslina u Republici Hrvatskoj u 2025., s usporedbom proizvodnje u 2020. Izvor: Državni zavod za statistiku, tablica BP4.",
+  "category": "agriculture",
+  "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+  "source_url": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "kultura",
+      "label": "Kultura",
+      "type": "string"
+    },
+    {
+      "key": "povrsina_ha_2025",
+      "label": "Povrsina Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "proizvodnja_t_2025",
+      "label": "Proizvodnja T 2025",
+      "type": "number"
+    },
+    {
+      "key": "prirod_t_ha_2025",
+      "label": "Prirod T Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "proizvodnja_t_2020",
+      "label": "Proizvodnja T 2020",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kultura": "Jabuke",
+      "povrsina_ha_2025": 3789,
+      "proizvodnja_t_2025": 59743,
+      "prirod_t_ha_2025": 15.8,
+      "proizvodnja_t_2020": 63614
+    },
+    {
+      "kultura": "Kruške",
+      "povrsina_ha_2025": 657,
+      "proizvodnja_t_2025": 1581,
+      "prirod_t_ha_2025": 2.4,
+      "proizvodnja_t_2020": 3956
+    },
+    {
+      "kultura": "Breskve",
+      "povrsina_ha_2025": 549,
+      "proizvodnja_t_2025": 1665,
+      "prirod_t_ha_2025": 3,
+      "proizvodnja_t_2020": 3009
+    },
+    {
+      "kultura": "Nektarine",
+      "povrsina_ha_2025": 112,
+      "proizvodnja_t_2025": 722,
+      "prirod_t_ha_2025": 6.4,
+      "proizvodnja_t_2020": 1203
+    },
+    {
+      "kultura": "Marelice",
+      "povrsina_ha_2025": 237,
+      "proizvodnja_t_2025": 458,
+      "prirod_t_ha_2025": 1.9,
+      "proizvodnja_t_2020": 802
+    },
+    {
+      "kultura": "Trešnje",
+      "povrsina_ha_2025": 902,
+      "proizvodnja_t_2025": 765,
+      "prirod_t_ha_2025": 0.8,
+      "proizvodnja_t_2020": 1088
+    },
+    {
+      "kultura": "Višnje",
+      "povrsina_ha_2025": 1751,
+      "proizvodnja_t_2025": 2940,
+      "prirod_t_ha_2025": 1.7,
+      "proizvodnja_t_2020": 6215
+    },
+    {
+      "kultura": "Šljive",
+      "povrsina_ha_2025": 4024,
+      "proizvodnja_t_2025": 6266,
+      "prirod_t_ha_2025": 1.6,
+      "proizvodnja_t_2020": 11446
+    },
+    {
+      "kultura": "Orasi",
+      "povrsina_ha_2025": 8271,
+      "proizvodnja_t_2025": 197,
+      "prirod_t_ha_2025": 0,
+      "proizvodnja_t_2020": 382
+    },
+    {
+      "kultura": "Lješnjaci",
+      "povrsina_ha_2025": 8883,
+      "proizvodnja_t_2025": 2530,
+      "prirod_t_ha_2025": 0.3,
+      "proizvodnja_t_2020": 3038
+    },
+    {
+      "kultura": "Bademi",
+      "povrsina_ha_2025": 1060,
+      "proizvodnja_t_2025": 205,
+      "prirod_t_ha_2025": 0.2,
+      "proizvodnja_t_2020": 776
+    },
+    {
+      "kultura": "Smokve",
+      "povrsina_ha_2025": 430,
+      "proizvodnja_t_2025": 687,
+      "prirod_t_ha_2025": 1.6,
+      "proizvodnja_t_2020": 794
+    },
+    {
+      "kultura": "Jagode",
+      "povrsina_ha_2025": 224,
+      "proizvodnja_t_2025": 2219,
+      "prirod_t_ha_2025": 9.9,
+      "proizvodnja_t_2020": 2626
+    },
+    {
+      "kultura": "Bobičasto voće bez jagoda",
+      "povrsina_ha_2025": 2117,
+      "proizvodnja_t_2025": 2609,
+      "prirod_t_ha_2025": 1.2,
+      "proizvodnja_t_2020": 5071
+    },
+    {
+      "kultura": "Naranče",
+      "povrsina_ha_2025": 57,
+      "proizvodnja_t_2025": 708,
+      "prirod_t_ha_2025": 12.4,
+      "proizvodnja_t_2020": 354
+    },
+    {
+      "kultura": "Mandarinke",
+      "povrsina_ha_2025": 1912,
+      "proizvodnja_t_2025": 46541,
+      "prirod_t_ha_2025": 24.3,
+      "proizvodnja_t_2020": 39440
+    },
+    {
+      "kultura": "Limuni",
+      "povrsina_ha_2025": 70,
+      "proizvodnja_t_2025": 813,
+      "prirod_t_ha_2025": 11.6,
+      "proizvodnja_t_2020": 227
+    },
+    {
+      "kultura": "Grožđe",
+      "povrsina_ha_2025": 19100,
+      "proizvodnja_t_2025": 121499,
+      "prirod_t_ha_2025": 6.4,
+      "proizvodnja_t_2020": 123554
+    },
+    {
+      "kultura": "Masline",
+      "povrsina_ha_2025": 20593,
+      "proizvodnja_t_2025": 33731,
+      "prirod_t_ha_2025": 1.6,
+      "proizvodnja_t_2020": 33230
+    },
+    {
+      "kultura": "Svježe voće (kućni vrtovi)",
+      "povrsina_ha_2025": 2563,
+      "proizvodnja_t_2025": 2862,
+      "prirod_t_ha_2025": 1.1,
+      "proizvodnja_t_2020": 9298
+    }
+  ],
+  "meta": {
+    "title": "Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.) - Free Download",
+    "description": "Intenzivna površina (ha), proizvodnja (t) i prirod (t/ha) pojedinih vrsta voća, grožđa i maslina u Republici Hrvatskoj u 2025., s usporedbom proizvodnje u 2020. Izvor: Državni zavod za statistiku, tablica BP4. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.) | ListBase",
+    "seo_description": "Download Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr"
+    ]
+  }
+}

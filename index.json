@@ -1,12 +1,12 @@
 {
   "lang": "hr",
-  "generated": "2026-12-03T02:22:03.032Z",
-  "total_datasets": 542,
-  "total_records": 835693,
+  "generated": "2026-12-03T02:22:11.891Z",
+  "total_datasets": 543,
+  "total_records": 835713,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -222,6 +222,32 @@
         "xlsx": {
           "name": "hr-preporuceni-kultivari-vinove-loze_HR.xlsx",
           "size": 16766
+        }
+      }
+    },
+    {
+      "id": "hr-proizvodnja-voca-grozda-i-maslina",
+      "name": "Proizvodnja voća, grožđa i maslina u Hrvatskoj (2025.)",
+      "category": "agriculture",
+      "record_count": 20,
+      "columns": [
+        "kultura",
+        "povrsina_ha_2025",
+        "proizvodnja_t_2025",
+        "prirod_t_ha_2025",
+        "proizvodnja_t_2020"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/Menu.aspx?px_db=Poljoprivreda%2c+lov%2c+%c5%a1umarstvo+i+ribarstvo&px_language=hr",
+      "updated": "2026-12",
+      "size": 5660,
+      "files": {
+        "csv": {
+          "name": "hr-proizvodnja-voca-grozda-i-maslina_HR.csv",
+          "size": 867
+        },
+        "xlsx": {
+          "name": "hr-proizvodnja-voca-grozda-i-maslina_HR.xlsx",
+          "size": 7560
         }
       }
     },
