@@ -1,0 +1,488 @@
+{
+  "id": "hr-jela-hrvatske-kuhinje",
+  "name": "Jela hrvatske kuhinje",
+  "title": "Jela hrvatske kuhinje",
+  "description": "Popis tradicionalnih jela, sireva, suhomesnatih proizvoda i slastica hrvatske kuhinje razvrstanih po vrsti (juhe, sirevi, mesna i riblja jela, variva, tjestenine, slano tijesto, šunke i kobasice, kolači i dr.). Izvor: Wikipedija na hrvatskom.",
+  "category": "food",
+  "source": "https://hr.wikipedia.org/wiki/Hrvatska_kuhinja",
+  "source_url": "https://hr.wikipedia.org/wiki/Hrvatska_kuhinja",
+  "updated": "2026-12",
+  "record_count": 113,
+  "columns": [
+    {
+      "key": "naziv",
+      "label": "Naziv",
+      "type": "string"
+    },
+    {
+      "key": "vrsta",
+      "label": "Vrsta",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "naziv": "Juha od prokulica",
+      "vrsta": "Juhe"
+    },
+    {
+      "naziv": "Pretepena juha",
+      "vrsta": "Juhe"
+    },
+    {
+      "naziv": "Pretepena grahova juha",
+      "vrsta": "Juhe"
+    },
+    {
+      "naziv": "Zagorska juha",
+      "vrsta": "Juhe"
+    },
+    {
+      "naziv": "Bjelovarac",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Dimsi",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Podravec",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Graničar",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Varaždinec",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Bjelovarski kvargl",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Paški sir",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Lička basa",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Škripavac",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Cetinski sir",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Krčki sir",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Livanjski sir",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Sir i vrhnje",
+      "vrsta": "Sirevi"
+    },
+    {
+      "naziv": "Arambašići",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Odrezak Barun Trenk",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Meso z tiblice",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Pašticada",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Punjena paprika",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Purica s mlincima",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Ražnjići",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Sarma",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Temfanje",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Vinogradski ćevap",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Visovačka begavica",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Zagrebački odrezak",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Zelena menestra",
+      "vrsta": "Jela od mesa i peradi"
+    },
+    {
+      "naziv": "Srdele",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Brodet",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Hlap iz Hrvatskog Jadrana",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Salata od hobotnice",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Šaran na rašljama",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Bakalar na bijelo",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Buzara",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Dagnje",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Lignje",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Crni rižot",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Pastrva",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Pijani šaran",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Škampi",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Tuna",
+      "vrsta": "Jela od ribe i morskih plodova"
+    },
+    {
+      "naziv": "Slavonski čobanac",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Đuveđ",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Grah",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Gulaš",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Istarska jota",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Mahune",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Repa s grahom",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Riblji paprikaš ili fiš-paprikaš",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Riblja čorba",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Sataraš",
+      "vrsta": "Variva"
+    },
+    {
+      "naziv": "Fuži",
+      "vrsta": "Tjestenine"
+    },
+    {
+      "naziv": "Krpice sa zeljem",
+      "vrsta": "Tjestenine"
+    },
+    {
+      "naziv": "Tarana",
+      "vrsta": "Tjestenine"
+    },
+    {
+      "naziv": "Šporki makaruli",
+      "vrsta": "Tjestenine"
+    },
+    {
+      "naziv": "Bučnica",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Čvarkuše",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Husiljevača",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Mlinci",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Pita",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Poderane gaće",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Pogača",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Povitica",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Soparnik",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Viška pogača",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Zagorski štrukli",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Žganci",
+      "vrsta": "Slano tijesto"
+    },
+    {
+      "naziv": "Kulen ili kulin",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Češnjovka",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Kaštradina",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Kobasica",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Krvavice",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Salama",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Šokol",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Špek",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Švargl",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Suđuk",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Panceta",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Pršut",
+      "vrsta": "Šunke i kobasice"
+    },
+    {
+      "naziv": "Blitva",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Čvarci",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Kiseli kupus",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Kupus salata",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Lepinje",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Lički krumpir",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Paški baškotin",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Tartufi",
+      "vrsta": "Prilozi i ostalo"
+    },
+    {
+      "naziv": "Bećar kocke",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Čupavci",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Čupava pita",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Dunavski valovi",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Fritule",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Krempita",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Kroštule",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Makovnjača",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Narancini",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Orahnjača",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Osinjaci",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Palačinke",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Pinca",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Pokladnice",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Rožata",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Tašci",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Salenjaci",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Savijača",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Šampita",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Uštipci",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Torta od skorupa",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Zlevanjka",
+      "vrsta": "Slatkiši, kolači i deserti"
+    },
+    {
+      "naziv": "Samoborska kremšnita",
+      "vrsta": "Slatkiši, kolači i deserti"
+    }
+  ],
+  "meta": {
+    "title": "Jela hrvatske kuhinje - Free Download",
+    "description": "Popis tradicionalnih jela, sireva, suhomesnatih proizvoda i slastica hrvatske kuhinje razvrstanih po vrsti (juhe, sirevi, mesna i riblja jela, variva, tjestenine, slano tijesto, šunke i kobasice, kolači i dr.). Izvor: Wikipedija na hrvatskom. Contains 113 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Jela hrvatske kuhinje | ListBase",
+    "seo_description": "Download Jela hrvatske kuhinje — 113 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 113 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Hrvatska_kuhinja"
+    ]
+  }
+}

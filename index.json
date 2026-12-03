@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-02T02:29:04.096Z",
-  "total_datasets": 540,
-  "total_records": 835568,
+  "generated": "2026-12-03T02:21:53.595Z",
+  "total_datasets": 541,
+  "total_records": 835681,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2834,6 +2834,29 @@
         "xlsx": {
           "name": "hr-bilanca-vina-proizvodnja-i-potrosnja_HR.xlsx",
           "size": 8307
+        }
+      }
+    },
+    {
+      "id": "hr-jela-hrvatske-kuhinje",
+      "name": "Jela hrvatske kuhinje",
+      "category": "food",
+      "record_count": 113,
+      "columns": [
+        "naziv",
+        "vrsta"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Hrvatska_kuhinja",
+      "updated": "2026-12",
+      "size": 10436,
+      "files": {
+        "csv": {
+          "name": "hr-jela-hrvatske-kuhinje_HR.csv",
+          "size": 3938
+        },
+        "xlsx": {
+          "name": "hr-jela-hrvatske-kuhinje_HR.xlsx",
+          "size": 8972
         }
       }
     },
