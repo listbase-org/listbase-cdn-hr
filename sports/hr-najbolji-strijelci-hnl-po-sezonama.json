@@ -1,0 +1,256 @@
+{
+  "id": "hr-najbolji-strijelci-hnl-po-sezonama",
+  "name": "Najbolji strijelci Hrvatske nogometne lige po sezonama",
+  "title": "Najbolji strijelci Hrvatske nogometne lige po sezonama",
+  "description": "Najbolji strijelac svake sezone Prve hrvatske nogometne lige (HNL) od 1992. godine, s klubom i brojem postignutih golova. Izvor: Wikipedija na hrvatskom jeziku.",
+  "category": "sports",
+  "source": "https://hr.wikipedia.org/wiki/Hrvatska_nogometna_liga",
+  "source_url": "https://hr.wikipedia.org/wiki/Hrvatska_nogometna_liga",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "sezona",
+      "label": "Sezona",
+      "type": "string"
+    },
+    {
+      "key": "strijelac",
+      "label": "Strijelac",
+      "type": "string"
+    },
+    {
+      "key": "klub",
+      "label": "Klub",
+      "type": "string"
+    },
+    {
+      "key": "golova",
+      "label": "Golova",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "sezona": "1992.",
+      "strijelac": "Ardian Kozniku",
+      "klub": "Hajduk Split",
+      "golova": 12
+    },
+    {
+      "sezona": "1992./93.",
+      "strijelac": "Goran Vlaović",
+      "klub": "Croatia / HAŠK Građanski Zagreb",
+      "golova": 23
+    },
+    {
+      "sezona": "1993./94.",
+      "strijelac": "Goran Vlaović",
+      "klub": "Croatia Zagreb",
+      "golova": 29
+    },
+    {
+      "sezona": "1994./95.",
+      "strijelac": "Robert Špehar",
+      "klub": "Osijek",
+      "golova": 23
+    },
+    {
+      "sezona": "1995./96.",
+      "strijelac": "Igor Cvitanović",
+      "klub": "Croatia Zagreb",
+      "golova": 19
+    },
+    {
+      "sezona": "1996./97.",
+      "strijelac": "Igor Cvitanović",
+      "klub": "Croatia Zagreb",
+      "golova": 20
+    },
+    {
+      "sezona": "1997./98.",
+      "strijelac": "Mate Baturina",
+      "klub": "Zagreb",
+      "golova": 19
+    },
+    {
+      "sezona": "1998./99.",
+      "strijelac": "Joško Popović",
+      "klub": "Šibenik",
+      "golova": 21
+    },
+    {
+      "sezona": "1999./00.",
+      "strijelac": "Tomo Šokota",
+      "klub": "Dinamo / Croatia Zagreb",
+      "golova": 21
+    },
+    {
+      "sezona": "2000./01.",
+      "strijelac": "Tomo Šokota",
+      "klub": "Dinamo Zagreb",
+      "golova": 20
+    },
+    {
+      "sezona": "2001./02.",
+      "strijelac": "Ivica Olić",
+      "klub": "Zagreb",
+      "golova": 21
+    },
+    {
+      "sezona": "2002./03.",
+      "strijelac": "Ivica Olić",
+      "klub": "Dinamo Zagreb",
+      "golova": 16
+    },
+    {
+      "sezona": "2003./04.",
+      "strijelac": "Robert Špehar",
+      "klub": "Osijek",
+      "golova": 18
+    },
+    {
+      "sezona": "2004./05.",
+      "strijelac": "Tomislav Erceg",
+      "klub": "Rijeka",
+      "golova": 17
+    },
+    {
+      "sezona": "2005./06.",
+      "strijelac": "Ivan Bošnjak",
+      "klub": "Dinamo Zagreb",
+      "golova": 22
+    },
+    {
+      "sezona": "2006./07.",
+      "strijelac": "Eduardo Alves da Silva",
+      "klub": "Dinamo Zagreb",
+      "golova": 34
+    },
+    {
+      "sezona": "2007./08.",
+      "strijelac": "Želimir Terkeš",
+      "klub": "Zadar",
+      "golova": 21
+    },
+    {
+      "sezona": "2008./09.",
+      "strijelac": "Mario Mandžukić",
+      "klub": "Dinamo Zagreb",
+      "golova": 16
+    },
+    {
+      "sezona": "2009./10.",
+      "strijelac": "Davor Vugrinec",
+      "klub": "Zagreb",
+      "golova": 18
+    },
+    {
+      "sezona": "2010./11.",
+      "strijelac": "Ivan Krstanović",
+      "klub": "Zagreb",
+      "golova": 19
+    },
+    {
+      "sezona": "2011./12.",
+      "strijelac": "Fatos Bećiraj",
+      "klub": "Dinamo Zagreb",
+      "golova": 15
+    },
+    {
+      "sezona": "2012./13.",
+      "strijelac": "Leon Benko",
+      "klub": "Rijeka",
+      "golova": 18
+    },
+    {
+      "sezona": "2013./14.",
+      "strijelac": "Duje Čop",
+      "klub": "Dinamo Zagreb",
+      "golova": 22
+    },
+    {
+      "sezona": "2014./15.",
+      "strijelac": "Andrej Kramarić",
+      "klub": "Rijeka",
+      "golova": 21
+    },
+    {
+      "sezona": "2015./16.",
+      "strijelac": "Ilija Nestorovski",
+      "klub": "Inter Zaprešić",
+      "golova": 25
+    },
+    {
+      "sezona": "2016./17.",
+      "strijelac": "Márkó Futács",
+      "klub": "Hajduk Split",
+      "golova": 18
+    },
+    {
+      "sezona": "2017./18.",
+      "strijelac": "El Arabi Hilal Soudani",
+      "klub": "Dinamo Zagreb",
+      "golova": 17
+    },
+    {
+      "sezona": "2018./19.",
+      "strijelac": "Mijo Caktaš",
+      "klub": "Hajduk Split",
+      "golova": 19
+    },
+    {
+      "sezona": "2019./20.",
+      "strijelac": "Antonio Mirko Čolak",
+      "klub": "Rijeka",
+      "golova": 20
+    },
+    {
+      "sezona": "2020./21.",
+      "strijelac": "Ramón Miérez",
+      "klub": "Osijek",
+      "golova": 22
+    },
+    {
+      "sezona": "2021./22.",
+      "strijelac": "Marko Livaja",
+      "klub": "Hajduk Split",
+      "golova": 28
+    },
+    {
+      "sezona": "2022./23.",
+      "strijelac": "Marko Livaja",
+      "klub": "Hajduk Split",
+      "golova": 19
+    },
+    {
+      "sezona": "2023./24.",
+      "strijelac": "Ramón Miérez",
+      "klub": "Osijek",
+      "golova": 19
+    },
+    {
+      "sezona": "2024./25.",
+      "strijelac": "Marko Livaja",
+      "klub": "Hajduk Split",
+      "golova": 19
+    },
+    {
+      "sezona": "2025./26.",
+      "strijelac": "Dion Drena Beljo",
+      "klub": "Dinamo Zagreb",
+      "golova": 31
+    }
+  ],
+  "meta": {
+    "title": "Najbolji strijelci Hrvatske nogometne lige po sezonama - Free Download",
+    "description": "Najbolji strijelac svake sezone Prve hrvatske nogometne lige (HNL) od 1992. godine, s klubom i brojem postignutih golova. Izvor: Wikipedija na hrvatskom jeziku. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Najbolji strijelci Hrvatske nogometne lige po sezonama | ListBase",
+    "seo_description": "Download Najbolji strijelci Hrvatske nogometne lige po sezonama — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Hrvatska_nogometna_liga"
+    ]
+  }
+}

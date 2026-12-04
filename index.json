@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-03T02:22:11.891Z",
-  "total_datasets": 543,
-  "total_records": 835713,
+  "generated": "2026-12-04T02:23:24.450Z",
+  "total_datasets": 544,
+  "total_records": 835748,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -12637,6 +12637,31 @@
         "xlsx": {
           "name": "hr-bocarsi-klubovi_HR.xlsx",
           "size": 12027
+        }
+      }
+    },
+    {
+      "id": "hr-najbolji-strijelci-hnl-po-sezonama",
+      "name": "Najbolji strijelci Hrvatske nogometne lige po sezonama",
+      "category": "sports",
+      "record_count": 35,
+      "columns": [
+        "sezona",
+        "strijelac",
+        "klub",
+        "golova"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Hrvatska_nogometna_liga",
+      "updated": "2026-12",
+      "size": 6204,
+      "files": {
+        "csv": {
+          "name": "hr-najbolji-strijelci-hnl-po-sezonama_HR.csv",
+          "size": 1731
+        },
+        "xlsx": {
+          "name": "hr-najbolji-strijelci-hnl-po-sezonama_HR.xlsx",
+          "size": 8042
         }
       }
     },
