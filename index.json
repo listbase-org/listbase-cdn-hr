@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-04T02:23:24.450Z",
-  "total_datasets": 544,
-  "total_records": 835748,
+  "generated": "2026-12-04T02:23:33.238Z",
+  "total_datasets": 545,
+  "total_records": 835769,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -3859,6 +3859,34 @@
         "xlsx": {
           "name": "hr-stomatoloske-ordinacije_HR.xlsx",
           "size": 14166
+        }
+      }
+    },
+    {
+      "id": "hr-stope-nataliteta-i-mortaliteta-po-zupanijama",
+      "name": "Stope nataliteta, mortaliteta i smrtnosti dojenčadi po županijama (2020. i 2025.)",
+      "category": "health",
+      "record_count": 21,
+      "columns": [
+        "zupanija",
+        "stopa_nataliteta_2025",
+        "stopa_mortaliteta_2025",
+        "stopa_mortaliteta_dojencadi_2025",
+        "stopa_nataliteta_2020",
+        "stopa_mortaliteta_2020",
+        "stopa_mortaliteta_dojencadi_2020"
+      ],
+      "source": "https://podaci.dzs.hr/",
+      "updated": "2026-12",
+      "size": 8832,
+      "files": {
+        "csv": {
+          "name": "hr-stope-nataliteta-i-mortaliteta-po-zupanijama_HR.csv",
+          "size": 1569
+        },
+        "xlsx": {
+          "name": "hr-stope-nataliteta-i-mortaliteta-po-zupanijama_HR.xlsx",
+          "size": 7824
         }
       }
     },
