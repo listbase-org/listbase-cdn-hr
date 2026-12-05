@@ -1,0 +1,751 @@
+{
+  "id": "hr-yu-100-najbolji-albumi",
+  "name": "YU 100: najbolji albumi jugoslavenske rock i pop glazbe",
+  "title": "YU 100: najbolji albumi jugoslavenske rock i pop glazbe",
+  "description": "Popis 100 najboljih albuma jugoslavenske rock i pop glazbe prema izboru glazbenih kritičara i novinara (knjiga YU 100, 1998.), s izvođačem, godinom izdanja i republikom podrijetla. Izvor: Wikipedija na hrvatskom jeziku.",
+  "category": "music",
+  "source": "https://hr.wikipedia.org/wiki/YU_100:_najbolji_albumi_jugoslavenske_rock_i_pop_glazbe",
+  "source_url": "https://hr.wikipedia.org/wiki/YU_100:_najbolji_albumi_jugoslavenske_rock_i_pop_glazbe",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "mjesto",
+      "label": "Mjesto",
+      "type": "number"
+    },
+    {
+      "key": "album",
+      "label": "Album",
+      "type": "string"
+    },
+    {
+      "key": "izvodac",
+      "label": "Izvodac",
+      "type": "string"
+    },
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "republika_podrijetla",
+      "label": "Republika Podrijetla",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mjesto": 1,
+      "album": "Odbrana i poslednji dani",
+      "izvodac": "Idoli",
+      "godina": 1982,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 2,
+      "album": "Paket aranžman",
+      "izvodac": "Idoli, Šarlo akrobata, Električni orgazam",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 3,
+      "album": "Time",
+      "izvodac": "Time",
+      "godina": 1972,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 4,
+      "album": "Korni grupa",
+      "izvodac": "Korni grupa",
+      "godina": 1972,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 5,
+      "album": "Azra",
+      "izvodac": "Azra",
+      "godina": 1980,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 6,
+      "album": "Sunčana strana ulice",
+      "izvodac": "Azra",
+      "godina": 1981,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 7,
+      "album": "Pljuni istini u oči",
+      "izvodac": "Buldožer",
+      "godina": 1975,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 8,
+      "album": "Filigranski pločnici",
+      "izvodac": "Azra",
+      "godina": 1982,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 9,
+      "album": "Dnevnik jedne ljubavi",
+      "izvodac": "Josipa Lisac",
+      "godina": 1973,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 10,
+      "album": "Bitanga i princeza",
+      "izvodac": "Bijelo dugme",
+      "godina": 1979,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 11,
+      "album": "Bistriji ili tuplji čovek biva kad...",
+      "izvodac": "Šarlo akrobata",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 12,
+      "album": "Indexi",
+      "izvodac": "Indexi",
+      "godina": 1974,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 13,
+      "album": "Sa druge strane jastuka",
+      "izvodac": "Bajaga i instruktori",
+      "godina": 1985,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 14,
+      "album": "Kad bi bio bijelo dugme",
+      "izvodac": "Bijelo dugme",
+      "godina": 1974,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 15,
+      "album": "Probaj me",
+      "izvodac": "Oliver Mandić",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 16,
+      "album": "Kost u grlu",
+      "izvodac": "Riblja čorba",
+      "godina": 1979,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 17,
+      "album": "Šta bi dao da si na mom mjestu",
+      "izvodac": "Bijelo dugme",
+      "godina": 1975,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 18,
+      "album": "Partibrejkers I",
+      "izvodac": "Partibrejkers",
+      "godina": 1985,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 19,
+      "album": "Mrtva priroda",
+      "izvodac": "Riblja čorba",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 20,
+      "album": "Treći svijet",
+      "izvodac": "Haustor",
+      "godina": 1984,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 21,
+      "album": "Leb i sol",
+      "izvodac": "Leb i sol",
+      "godina": 1978,
+      "republika_podrijetla": "Makedonija"
+    },
+    {
+      "mjesto": 22,
+      "album": "Još jučer samo na filmu a sada i u vašoj glavi",
+      "izvodac": "Film",
+      "godina": 1981,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 23,
+      "album": "Pokvarena mašta i prljave strasti",
+      "izvodac": "Riblja čorba",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 24,
+      "album": "Distorzija",
+      "izvodac": "Električni orgazam",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 25,
+      "album": "Bezdan",
+      "izvodac": "Đorđe Balašević",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 26,
+      "album": "S' vetrom uz lice",
+      "izvodac": "Ekatarina Velika",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 27,
+      "album": "Sviđa mi se da ti ne bude prijatno",
+      "izvodac": "Disciplina kičme",
+      "godina": 1983,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 28,
+      "album": "Bijelo dugme",
+      "izvodac": "Bijelo dugme",
+      "godina": 1984,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 29,
+      "album": "Haustor",
+      "izvodac": "Haustor",
+      "godina": 1981,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 30,
+      "album": "S vremena na vreme",
+      "izvodac": "S vremena na vreme",
+      "godina": 1975,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 31,
+      "album": "Eto! Baš hoću!",
+      "izvodac": "Bijelo dugme",
+      "godina": 1976,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 32,
+      "album": "Zeleni Zub na Planeti Dosade",
+      "izvodac": "Disciplina kičme",
+      "godina": 1989,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 33,
+      "album": "Kao kakao",
+      "izvodac": "Leb i sol",
+      "godina": 1987,
+      "republika_podrijetla": "Makedonija"
+    },
+    {
+      "mjesto": 34,
+      "album": "Malinkonija",
+      "izvodac": "Oliver Dragojević",
+      "godina": 1977,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 35,
+      "album": "Doživjeti stotu",
+      "izvodac": "Bijelo dugme",
+      "godina": 1980,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 36,
+      "album": "Crno bijeli svijet",
+      "izvodac": "Prljavo kazalište",
+      "godina": 1980,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 37,
+      "album": "Pozitivna geografija",
+      "izvodac": "Bajaga i instruktori pozitivne geografije",
+      "godina": 1984,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 38,
+      "album": "Ako priđeš bliže",
+      "izvodac": "Zdravko Čolić",
+      "godina": 1977,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 39,
+      "album": "Bolero",
+      "izvodac": "Haustor",
+      "godina": 1985,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 40,
+      "album": "Crna dama",
+      "izvodac": "Smak",
+      "godina": 1977,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 41,
+      "album": "Leb i sol II",
+      "izvodac": "Leb i sol",
+      "godina": 1978,
+      "republika_podrijetla": "Makedonija"
+    },
+    {
+      "mjesto": 42,
+      "album": "Čovjek kao ja",
+      "izvodac": "Arsen Dedić",
+      "godina": 1969,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 43,
+      "album": "Istina",
+      "izvodac": "Riblja čorba",
+      "godina": 1985,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 44,
+      "album": "Mojoj mami umesto maturske slike u izlogu",
+      "izvodac": "Rani mraz",
+      "godina": 1979,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 45,
+      "album": "Tajni grad",
+      "izvodac": "Haustor",
+      "godina": 1988,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 46,
+      "album": "Čokolada",
+      "izvodac": "Idoli",
+      "godina": 1984,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 47,
+      "album": "Ne cvikaj generacijo",
+      "izvodac": "Atomsko sklonište",
+      "godina": 1978,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 48,
+      "album": "Hoćemo gusle",
+      "izvodac": "Rambo Amadeus",
+      "godina": 1989,
+      "republika_podrijetla": "Crna Gora"
+    },
+    {
+      "mjesto": 49,
+      "album": "Spavaćeš sam",
+      "izvodac": "Viktorija",
+      "godina": 1988,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 50,
+      "album": "Modra rijeka",
+      "izvodac": "Indexi",
+      "godina": 1978,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 51,
+      "album": "Sve najbolje",
+      "izvodac": "Oliver Mandić",
+      "godina": 1987,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 52,
+      "album": "Time II",
+      "izvodac": "Time",
+      "godina": 1975,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 53,
+      "album": "Pljuni i zapjevaj moja Jugoslavijo",
+      "izvodac": "Bijelo dugme",
+      "godina": 1986,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 54,
+      "album": "Pruži mi ruku ljubavi",
+      "izvodac": "Pro arte",
+      "godina": 1970,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 55,
+      "album": "Izlog jeftinih slatkiša",
+      "izvodac": "Buldožer",
+      "godina": 1980,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 56,
+      "album": "Ručni rad",
+      "izvodac": "Leb i sol",
+      "godina": 1979,
+      "republika_podrijetla": "Makedonija"
+    },
+    {
+      "mjesto": 57,
+      "album": "YU zlato",
+      "izvodac": "YU grupa",
+      "godina": 1973,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 58,
+      "album": "Jahači magle",
+      "izvodac": "Bajaga i instruktori",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 59,
+      "album": "Najjači ostaju",
+      "izvodac": "Neca Falk",
+      "godina": 1980,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 60,
+      "album": "Kiselina",
+      "izvodac": "Pop mašina",
+      "godina": 1973,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 61,
+      "album": "Prljavo kazalište",
+      "izvodac": "Prljavo kazalište",
+      "godina": 1979,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 62,
+      "album": "YU grupa",
+      "izvodac": "YU grupa",
+      "godina": 1973,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 63,
+      "album": "Smak",
+      "izvodac": "Smak",
+      "godina": 1975,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 64,
+      "album": "Buvlja pijaca",
+      "izvodac": "Riblja čorba",
+      "godina": 1982,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 65,
+      "album": "Svi za mnom!",
+      "izvodac": "Disciplina kičme",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 66,
+      "album": "Pub",
+      "izvodac": "Đorđe Balašević",
+      "godina": 1982,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 67,
+      "album": "Signali u noći",
+      "izvodac": "Film",
+      "godina": 1985,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 68,
+      "album": "Katarina II",
+      "izvodac": "Katarina II",
+      "godina": 1984,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 69,
+      "album": "Sva čuda svijeta",
+      "izvodac": "Film",
+      "godina": 1983,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 70,
+      "album": "Film u Kulušiću – Live",
+      "izvodac": "Film",
+      "godina": 1981,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 71,
+      "album": "VIS Idoli",
+      "izvodac": "Idoli",
+      "godina": 1981,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 72,
+      "album": "Nasvojistrani",
+      "izvodac": "Lačni Franz",
+      "godina": 1986,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 73,
+      "album": "Kako bubanj kaže",
+      "izvodac": "Električni orgazam",
+      "godina": 1984,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 74,
+      "album": "Koncert kod hajdučke česme",
+      "izvodac": "Bijelo dugme",
+      "godina": 1977,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 75,
+      "album": "Prisluškivanja",
+      "izvodac": "Eva Braun",
+      "godina": 1992,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 76,
+      "album": "Ravno do dna",
+      "izvodac": "Azra",
+      "godina": 1982,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 77,
+      "album": "Plitka poezija",
+      "izvodac": "Pekinška patka",
+      "godina": 1980,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 78,
+      "album": "Moje bube",
+      "izvodac": "Suncokret",
+      "godina": 1977,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 79,
+      "album": "Prodavnica tajni",
+      "izvodac": "Bajaga i instruktori",
+      "godina": 1988,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 80,
+      "album": "Večeras vas zabavljaju muzičari koji piju",
+      "izvodac": "Riblja čorba",
+      "godina": 1984,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 81,
+      "album": "Adijo pamet",
+      "izvodac": "Lačni Franz",
+      "godina": 1982,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 82,
+      "album": "Anđeli se dosađuju?",
+      "izvodac": "Parni valjak",
+      "godina": 1987,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 83,
+      "album": "Osmi nervni slom",
+      "izvodac": "Riblja čorba",
+      "godina": 1986,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 84,
+      "album": "Samo za zaljubljene",
+      "izvodac": "Drago Diklić",
+      "godina": 1973,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 85,
+      "album": "U ime naroda",
+      "izvodac": "Riblja čorba",
+      "godina": 1982,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 86,
+      "album": "LP-60993",
+      "izvodac": "Kamen na kamen",
+      "godina": 1973,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 87,
+      "album": "Das ist Walter",
+      "izvodac": "Zabranjeno Pušenje",
+      "godina": 1984,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 88,
+      "album": "Drugi način",
+      "izvodac": "Drugi način",
+      "godina": 1975,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 89,
+      "album": "Kad nedjelja prođe",
+      "izvodac": "Xenia",
+      "godina": 1983,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 90,
+      "album": "Od šanka do šanka",
+      "izvodac": "Andrej Šifrer",
+      "godina": 1979,
+      "republika_podrijetla": "Slovenija"
+    },
+    {
+      "mjesto": 91,
+      "album": "Mitovi i legende o kralju Elvisu",
+      "izvodac": "Elvis J. Kurtović & His Meteors",
+      "godina": 1984,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 92,
+      "album": "Pod sjajem zvezda",
+      "izvodac": "Vokalni kvartet Predraga Ivanovića",
+      "godina": 1978,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 93,
+      "album": "Naši dani",
+      "izvodac": "Grupa 220",
+      "godina": 1968,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 94,
+      "album": "1941.",
+      "izvodac": "Korni grupa",
+      "godina": 1979,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 95,
+      "album": "Teška Industrija",
+      "izvodac": "Teška industrija",
+      "godina": 1976,
+      "republika_podrijetla": "BiH"
+    },
+    {
+      "mjesto": 96,
+      "album": "Kad fazani lete",
+      "izvodac": "Azra",
+      "godina": 1983,
+      "republika_podrijetla": "Hrvatska"
+    },
+    {
+      "mjesto": 97,
+      "album": "Napokon ploča",
+      "izvodac": "Poslednja igra leptira",
+      "godina": 1982,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 98,
+      "album": "Kozmetika",
+      "izvodac": "Kozmetika",
+      "godina": 1979,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 99,
+      "album": "9 lakih komada",
+      "izvodac": "Čutura & Laki band",
+      "godina": 1988,
+      "republika_podrijetla": "Srbija"
+    },
+    {
+      "mjesto": 100,
+      "album": "Ventilator 202: Demo Top 10",
+      "izvodac": "Razni izvođači",
+      "godina": 1983,
+      "republika_podrijetla": ""
+    }
+  ],
+  "meta": {
+    "title": "YU 100: najbolji albumi jugoslavenske rock i pop glazbe - Free Download",
+    "description": "Popis 100 najboljih albuma jugoslavenske rock i pop glazbe prema izboru glazbenih kritičara i novinara (knjiga YU 100, 1998.), s izvođačem, godinom izdanja i republikom podrijetla. Izvor: Wikipedija na hrvatskom jeziku. Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "YU 100: najbolji albumi jugoslavenske rock i pop glazbe | ListBase",
+    "seo_description": "Download YU 100: najbolji albumi jugoslavenske rock i pop glazbe — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/YU_100:_najbolji_albumi_jugoslavenske_rock_i_pop_glazbe"
+    ]
+  }
+}

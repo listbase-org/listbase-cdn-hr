@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-05T02:24:58.896Z",
-  "total_datasets": 546,
-  "total_records": 835792,
+  "generated": "2026-12-05T02:25:07.252Z",
+  "total_datasets": 547,
+  "total_records": 835892,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -4906,6 +4906,32 @@
         "xlsx": {
           "name": "hr-skladatelji_HR.xlsx",
           "size": 7349
+        }
+      }
+    },
+    {
+      "id": "hr-yu-100-najbolji-albumi",
+      "name": "YU 100: najbolji albumi jugoslavenske rock i pop glazbe",
+      "category": "music",
+      "record_count": 100,
+      "columns": [
+        "mjesto",
+        "album",
+        "izvodac",
+        "godina",
+        "republika_podrijetla"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/YU_100:_najbolji_albumi_jugoslavenske_rock_i_pop_glazbe",
+      "updated": "2026-12",
+      "size": 18354,
+      "files": {
+        "csv": {
+          "name": "hr-yu-100-najbolji-albumi_HR.csv",
+          "size": 5642
+        },
+        "xlsx": {
+          "name": "hr-yu-100-najbolji-albumi_HR.xlsx",
+          "size": 10941
         }
       }
     },
