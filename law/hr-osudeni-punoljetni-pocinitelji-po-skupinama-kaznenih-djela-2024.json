@@ -1,0 +1,352 @@
+{
+  "id": "hr-osudeni-punoljetni-pocinitelji-po-skupinama-kaznenih-djela-2024",
+  "name": "Osuđeni punoljetni počinitelji prema skupinama kaznenih djela i izrečenim kaznama (2024.)",
+  "title": "Osuđeni punoljetni počinitelji prema skupinama kaznenih djela i izrečenim kaznama (2024.)",
+  "description": "Broj osuđenih punoljetnih počinitelja kaznenih djela u Hrvatskoj u 2024. prema glavama Kaznenog zakona, s brojem žena, osuđenih za pokušaj te izrečenim kaznama zatvora, uvjetnim osudama, i novčanim kaznama. Izvor: Državni zavod za statistiku.",
+  "category": "law",
+  "source": "https://web.dzs.hr/PXWeb/api/v1/hr/Pravosudje/kaznena/punoljetni/2022-2024/T0301_2024.px",
+  "source_url": "https://web.dzs.hr/PXWeb/api/v1/hr/Pravosudje/kaznena/punoljetni/2022-2024/T0301_2024.px",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "skupina_kaznenih_djela",
+      "label": "Skupina Kaznenih Djela",
+      "type": "string"
+    },
+    {
+      "key": "osudeni_ukupno",
+      "label": "Osudeni Ukupno",
+      "type": "number"
+    },
+    {
+      "key": "zene",
+      "label": "Zene",
+      "type": "number"
+    },
+    {
+      "key": "za_pokusaj",
+      "label": "Za Pokusaj",
+      "type": "number"
+    },
+    {
+      "key": "zatvor_ukupno",
+      "label": "Zatvor Ukupno",
+      "type": "number"
+    },
+    {
+      "key": "zatvor_uvjetni",
+      "label": "Zatvor Uvjetni",
+      "type": "number"
+    },
+    {
+      "key": "dugotrajni_zatvor",
+      "label": "Dugotrajni Zatvor",
+      "type": "number"
+    },
+    {
+      "key": "novcana_kazna_ukupno",
+      "label": "Novcana Kazna Ukupno",
+      "type": "number"
+    },
+    {
+      "key": "novcana_kazna_uvjetna",
+      "label": "Novcana Kazna Uvjetna",
+      "type": "number"
+    },
+    {
+      "key": "osudeni_oslobodeni_kazne",
+      "label": "Osudeni Oslobodeni Kazne",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "skupina_kaznenih_djela": "Ukupno",
+      "osudeni_ukupno": 12609,
+      "zene": 1739,
+      "za_pokusaj": 414,
+      "zatvor_ukupno": 12366,
+      "zatvor_uvjetni": 10310,
+      "dugotrajni_zatvor": 3,
+      "novcana_kazna_ukupno": 160,
+      "novcana_kazna_uvjetna": 117,
+      "osudeni_oslobodeni_kazne": 4
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv čovječnosti i ljudskog dostojanstva",
+      "osudeni_ukupno": 10,
+      "zene": 0,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 10,
+      "zatvor_uvjetni": 3,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv života i tijela",
+      "osudeni_ukupno": 821,
+      "zene": 74,
+      "za_pokusaj": 76,
+      "zatvor_ukupno": 804,
+      "zatvor_uvjetni": 681,
+      "dugotrajni_zatvor": 3,
+      "novcana_kazna_ukupno": 5,
+      "novcana_kazna_uvjetna": 4,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv radnih odnosa i socijalnog osiguranja",
+      "osudeni_ukupno": 29,
+      "zene": 8,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 29,
+      "zatvor_uvjetni": 29,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv osobne slobode",
+      "osudeni_ukupno": 1988,
+      "zene": 168,
+      "za_pokusaj": 18,
+      "zatvor_ukupno": 1975,
+      "zatvor_uvjetni": 1749,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 9,
+      "novcana_kazna_uvjetna": 6,
+      "osudeni_oslobodeni_kazne": 1
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv privatnosti",
+      "osudeni_ukupno": 58,
+      "zene": 18,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 56,
+      "zatvor_uvjetni": 54,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 2,
+      "novcana_kazna_uvjetna": 2,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv časti i ugleda",
+      "osudeni_ukupno": 56,
+      "zene": 21,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 0,
+      "zatvor_uvjetni": 0,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 56,
+      "novcana_kazna_uvjetna": 44,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv spolne slobode",
+      "osudeni_ukupno": 101,
+      "zene": 3,
+      "za_pokusaj": 6,
+      "zatvor_ukupno": 100,
+      "zatvor_uvjetni": 62,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv spolnog zlostavljanja i iskorištavanja djeteta",
+      "osudeni_ukupno": 105,
+      "zene": 2,
+      "za_pokusaj": 3,
+      "zatvor_ukupno": 94,
+      "zatvor_uvjetni": 48,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv braka, obitelji i djece",
+      "osudeni_ukupno": 1111,
+      "zene": 196,
+      "za_pokusaj": 12,
+      "zatvor_ukupno": 1109,
+      "zatvor_uvjetni": 1035,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 1,
+      "novcana_kazna_uvjetna": 1,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv zdravlja ljudi",
+      "osudeni_ukupno": 722,
+      "zene": 63,
+      "za_pokusaj": 18,
+      "zatvor_ukupno": 697,
+      "zatvor_uvjetni": 513,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 2,
+      "novcana_kazna_uvjetna": 1,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv okoliša",
+      "osudeni_ukupno": 61,
+      "zene": 6,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 61,
+      "zatvor_uvjetni": 60,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv opće sigurnosti",
+      "osudeni_ukupno": 135,
+      "zene": 15,
+      "za_pokusaj": 1,
+      "zatvor_ukupno": 134,
+      "zatvor_uvjetni": 124,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv sigurnosti prometa",
+      "osudeni_ukupno": 855,
+      "zene": 164,
+      "za_pokusaj": 7,
+      "zatvor_ukupno": 815,
+      "zatvor_uvjetni": 749,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 35,
+      "novcana_kazna_uvjetna": 24,
+      "osudeni_oslobodeni_kazne": 1
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv imovine",
+      "osudeni_ukupno": 3371,
+      "zene": 575,
+      "za_pokusaj": 139,
+      "zatvor_ukupno": 3336,
+      "zatvor_uvjetni": 2648,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 17,
+      "novcana_kazna_uvjetna": 12,
+      "osudeni_oslobodeni_kazne": 2
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv gospodarstva",
+      "osudeni_ukupno": 441,
+      "zene": 62,
+      "za_pokusaj": 8,
+      "zatvor_ukupno": 428,
+      "zatvor_uvjetni": 353,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 13,
+      "novcana_kazna_uvjetna": 7,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv računalnih sustava, programa i podataka",
+      "osudeni_ukupno": 89,
+      "zene": 34,
+      "za_pokusaj": 2,
+      "zatvor_ukupno": 89,
+      "zatvor_uvjetni": 75,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv krivotvorenja",
+      "osudeni_ukupno": 661,
+      "zene": 104,
+      "za_pokusaj": 18,
+      "zatvor_ukupno": 652,
+      "zatvor_uvjetni": 613,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 6,
+      "novcana_kazna_uvjetna": 6,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv intelektualnog vlasništva",
+      "osudeni_ukupno": 3,
+      "zene": 0,
+      "za_pokusaj": 1,
+      "zatvor_ukupno": 3,
+      "zatvor_uvjetni": 3,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 0,
+      "novcana_kazna_uvjetna": 0,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv službene dužnosti",
+      "osudeni_ukupno": 281,
+      "zene": 82,
+      "za_pokusaj": 12,
+      "zatvor_ukupno": 278,
+      "zatvor_uvjetni": 234,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 3,
+      "novcana_kazna_uvjetna": 3,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv pravosuđa",
+      "osudeni_ukupno": 185,
+      "zene": 58,
+      "za_pokusaj": 1,
+      "zatvor_ukupno": 181,
+      "zatvor_uvjetni": 154,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 4,
+      "novcana_kazna_uvjetna": 2,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Kaznena djela protiv javnog reda",
+      "osudeni_ukupno": 1520,
+      "zene": 85,
+      "za_pokusaj": 92,
+      "zatvor_ukupno": 1512,
+      "zatvor_uvjetni": 1120,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 4,
+      "novcana_kazna_uvjetna": 2,
+      "osudeni_oslobodeni_kazne": 0
+    },
+    {
+      "skupina_kaznenih_djela": "Sporedno kazneno zakonodavstvo (izvan KZ-a)",
+      "osudeni_ukupno": 6,
+      "zene": 1,
+      "za_pokusaj": 0,
+      "zatvor_ukupno": 3,
+      "zatvor_uvjetni": 3,
+      "dugotrajni_zatvor": 0,
+      "novcana_kazna_ukupno": 3,
+      "novcana_kazna_uvjetna": 3,
+      "osudeni_oslobodeni_kazne": 0
+    }
+  ],
+  "meta": {
+    "title": "Osuđeni punoljetni počinitelji prema skupinama kaznenih djela i izrečenim kaznama (2024.) - Free Download",
+    "description": "Broj osuđenih punoljetnih počinitelja kaznenih djela u Hrvatskoj u 2024. prema glavama Kaznenog zakona, s brojem žena, osuđenih za pokušaj te izrečenim kaznama zatvora, uvjetnim osudama, i novčanim kaznama. Izvor: Državni zavod za statistiku. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Osuđeni punoljetni počinitelji prema skupinama kaznenih djela i izrečenim kaznama (2024.) | ListBase",
+    "seo_description": "Download Osuđeni punoljetni počinitelji prema skupinama kaznenih djela i izrečenim kaznama (2024.) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/api/v1/hr/Pravosudje/kaznena/punoljetni/2022-2024/T0301_2024.px"
+    ]
+  }
+}
