@@ -1,12 +1,12 @@
 {
   "lang": "hr",
-  "generated": "2026-12-06T02:27:54.944Z",
-  "total_datasets": 548,
-  "total_records": 835913,
+  "generated": "2026-12-06T02:28:03.936Z",
+  "total_datasets": 549,
+  "total_records": 835948,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -202,6 +202,32 @@
         "xlsx": {
           "name": "hr-odstrel-i-brojno-stanje-divljaci_HR.xlsx",
           "size": 9883
+        }
+      }
+    },
+    {
+      "id": "hr-oranicni-usjevi-povrsina-proizvodnja-prirod-2025",
+      "name": "Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.)",
+      "category": "agriculture",
+      "record_count": 35,
+      "columns": [
+        "usjev",
+        "povrsina_ha_2025",
+        "proizvodnja_t_2025",
+        "prirod_t_ha_2025",
+        "proizvodnja_t_2024"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo__Biljna%20proizvodnja/BP2_NUTS2021.px/",
+      "updated": "2026-12",
+      "size": 9022,
+      "files": {
+        "csv": {
+          "name": "hr-oranicni-usjevi-povrsina-proizvodnja-prirod-2025_HR.csv",
+          "size": 1944
+        },
+        "xlsx": {
+          "name": "hr-oranicni-usjevi-povrsina-proizvodnja-prirod-2025_HR.xlsx",
+          "size": 8348
         }
       }
     },

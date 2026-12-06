@@ -1,0 +1,296 @@
+{
+  "id": "hr-oranicni-usjevi-povrsina-proizvodnja-prirod-2025",
+  "name": "Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.)",
+  "title": "Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.)",
+  "description": "Žetvena površina (ha), proizvodnja (t) i prirod (t/ha) oraničnih usjeva u Republici Hrvatskoj u 2025. godini, uz proizvodnju u 2024. radi usporedbe. Zbirne kategorije su izostavljene. Izvor: Državni zavod za statistiku, tablica BP2.",
+  "category": "agriculture",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo__Biljna%20proizvodnja/BP2_NUTS2021.px/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo__Biljna%20proizvodnja/BP2_NUTS2021.px/",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "usjev",
+      "label": "Usjev",
+      "type": "string"
+    },
+    {
+      "key": "povrsina_ha_2025",
+      "label": "Povrsina Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "proizvodnja_t_2025",
+      "label": "Proizvodnja T 2025",
+      "type": "number"
+    },
+    {
+      "key": "prirod_t_ha_2025",
+      "label": "Prirod T Ha 2025",
+      "type": "number"
+    },
+    {
+      "key": "proizvodnja_t_2024",
+      "label": "Proizvodnja T 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "usjev": "Meka pšenica, ozima",
+      "povrsina_ha_2025": 153052,
+      "proizvodnja_t_2025": 1021667,
+      "prirod_t_ha_2025": 6.7,
+      "proizvodnja_t_2024": 806211
+    },
+    {
+      "usjev": "Meka pšenica, jara",
+      "povrsina_ha_2025": 400,
+      "proizvodnja_t_2025": 1808,
+      "prirod_t_ha_2025": 4.5,
+      "proizvodnja_t_2024": 2276
+    },
+    {
+      "usjev": "Tvrda pšenica (durum)",
+      "povrsina_ha_2025": 2450,
+      "proizvodnja_t_2025": 14273,
+      "prirod_t_ha_2025": 5.8,
+      "proizvodnja_t_2024": 6564
+    },
+    {
+      "usjev": "Raž, ozima i jara",
+      "povrsina_ha_2025": 967,
+      "proizvodnja_t_2025": 3455,
+      "prirod_t_ha_2025": 3.6,
+      "proizvodnja_t_2024": 2123
+    },
+    {
+      "usjev": "Ječam, ozimi",
+      "povrsina_ha_2025": 57567,
+      "proizvodnja_t_2025": 316571,
+      "prirod_t_ha_2025": 5.5,
+      "proizvodnja_t_2024": 263041
+    },
+    {
+      "usjev": "Ječam, jari",
+      "povrsina_ha_2025": 6559,
+      "proizvodnja_t_2025": 35282,
+      "prirod_t_ha_2025": 5.4,
+      "proizvodnja_t_2024": 34887
+    },
+    {
+      "usjev": "Zob",
+      "povrsina_ha_2025": 14683,
+      "proizvodnja_t_2025": 48645,
+      "prirod_t_ha_2025": 3.3,
+      "proizvodnja_t_2024": 54305
+    },
+    {
+      "usjev": "Kukuruz, suho zrno",
+      "povrsina_ha_2025": 263228,
+      "proizvodnja_t_2025": 1679034,
+      "prirod_t_ha_2025": 6.4,
+      "proizvodnja_t_2024": 2067098
+    },
+    {
+      "usjev": "Tritikale",
+      "povrsina_ha_2025": 9051,
+      "proizvodnja_t_2025": 41047,
+      "prirod_t_ha_2025": 4.5,
+      "proizvodnja_t_2024": 30565
+    },
+    {
+      "usjev": "Ostale žitarice (sirak, proso, heljda, pir i dr.)",
+      "povrsina_ha_2025": 3222,
+      "proizvodnja_t_2025": 8476,
+      "prirod_t_ha_2025": 2.6,
+      "proizvodnja_t_2024": 4502
+    },
+    {
+      "usjev": "Grašak za suho zrno",
+      "povrsina_ha_2025": 170,
+      "proizvodnja_t_2025": 601,
+      "prirod_t_ha_2025": 3.5,
+      "proizvodnja_t_2024": 502
+    },
+    {
+      "usjev": "Stočni grašak za suho zrno",
+      "povrsina_ha_2025": 641,
+      "proizvodnja_t_2025": 1266,
+      "prirod_t_ha_2025": 2,
+      "proizvodnja_t_2024": 989
+    },
+    {
+      "usjev": "Grah za suho zrno",
+      "povrsina_ha_2025": 697,
+      "proizvodnja_t_2025": 489,
+      "prirod_t_ha_2025": 0.7,
+      "proizvodnja_t_2024": 821
+    },
+    {
+      "usjev": "Ostale suhe mahunarke",
+      "povrsina_ha_2025": 6546,
+      "proizvodnja_t_2025": 12365,
+      "prirod_t_ha_2025": 1.9,
+      "proizvodnja_t_2024": 16923
+    },
+    {
+      "usjev": "Krumpir, rani",
+      "povrsina_ha_2025": 700,
+      "proizvodnja_t_2025": 13171,
+      "prirod_t_ha_2025": 18.8,
+      "proizvodnja_t_2024": 12931
+    },
+    {
+      "usjev": "Krumpir, kasni i sjemenski",
+      "povrsina_ha_2025": 5967,
+      "proizvodnja_t_2025": 98520,
+      "prirod_t_ha_2025": 16.5,
+      "proizvodnja_t_2024": 120931
+    },
+    {
+      "usjev": "Šećerna repa (isključujući sjemensku)",
+      "povrsina_ha_2025": 7135,
+      "proizvodnja_t_2025": 406350,
+      "prirod_t_ha_2025": 57,
+      "proizvodnja_t_2024": 471448
+    },
+    {
+      "usjev": "Stočna repa",
+      "povrsina_ha_2025": 74,
+      "proizvodnja_t_2025": 735,
+      "prirod_t_ha_2025": 9.9,
+      "proizvodnja_t_2024": 384
+    },
+    {
+      "usjev": "Ostali korjenasti usjevi",
+      "povrsina_ha_2025": 283,
+      "proizvodnja_t_2025": 2350,
+      "prirod_t_ha_2025": 8.3,
+      "proizvodnja_t_2024": 3056
+    },
+    {
+      "usjev": "Uljana repica",
+      "povrsina_ha_2025": 19307,
+      "proizvodnja_t_2025": 60734,
+      "prirod_t_ha_2025": 3.1,
+      "proizvodnja_t_2024": 53091
+    },
+    {
+      "usjev": "Suncokret",
+      "povrsina_ha_2025": 68127,
+      "proizvodnja_t_2025": 202404,
+      "prirod_t_ha_2025": 3,
+      "proizvodnja_t_2024": 180589
+    },
+    {
+      "usjev": "Soja",
+      "povrsina_ha_2025": 85044,
+      "proizvodnja_t_2025": 197525,
+      "prirod_t_ha_2025": 2.3,
+      "proizvodnja_t_2024": 255076
+    },
+    {
+      "usjev": "Ostalo uljano sjemenje",
+      "povrsina_ha_2025": 2764,
+      "proizvodnja_t_2025": 2538,
+      "prirod_t_ha_2025": 0.9,
+      "proizvodnja_t_2024": 2285
+    },
+    {
+      "usjev": "Duhan",
+      "povrsina_ha_2025": 2914,
+      "proizvodnja_t_2025": 6862,
+      "prirod_t_ha_2025": 2.4,
+      "proizvodnja_t_2024": 6182
+    },
+    {
+      "usjev": "Aromatsko, začinsko i ljekovito bilje",
+      "povrsina_ha_2025": 9041,
+      "proizvodnja_t_2025": 6421,
+      "prirod_t_ha_2025": 0.7,
+      "proizvodnja_t_2024": 6967
+    },
+    {
+      "usjev": "Kukuruz za zelenu krmu - glavni usjev",
+      "povrsina_ha_2025": 32763,
+      "proizvodnja_t_2025": 901783,
+      "prirod_t_ha_2025": 27.5,
+      "proizvodnja_t_2024": 820401
+    },
+    {
+      "usjev": "Kukuruz za zelenu krmu - naknadni usjev",
+      "povrsina_ha_2025": 3100,
+      "proizvodnja_t_2025": 62159,
+      "prirod_t_ha_2025": 20.1,
+      "proizvodnja_t_2024": 81713
+    },
+    {
+      "usjev": "Ostala jednogodišnja zelena krma",
+      "povrsina_ha_2025": 10051,
+      "proizvodnja_t_2025": 130547,
+      "prirod_t_ha_2025": 13,
+      "proizvodnja_t_2024": 123309
+    },
+    {
+      "usjev": "Djeteline i mješavine",
+      "povrsina_ha_2025": 5887,
+      "proizvodnja_t_2025": 31062,
+      "prirod_t_ha_2025": 5.3,
+      "proizvodnja_t_2024": 40782
+    },
+    {
+      "usjev": "Lucerna",
+      "povrsina_ha_2025": 21911,
+      "proizvodnja_t_2025": 143851,
+      "prirod_t_ha_2025": 6.6,
+      "proizvodnja_t_2024": 166179
+    },
+    {
+      "usjev": "Ostale mahunarke požnjevene u zelenom stanju",
+      "povrsina_ha_2025": 14033,
+      "proizvodnja_t_2025": 101671,
+      "prirod_t_ha_2025": 7.2,
+      "proizvodnja_t_2024": 98590
+    },
+    {
+      "usjev": "Privremene trave i ispaša",
+      "povrsina_ha_2025": 18968,
+      "proizvodnja_t_2025": 75703,
+      "prirod_t_ha_2025": 4,
+      "proizvodnja_t_2024": 99627
+    },
+    {
+      "usjev": "Livade",
+      "povrsina_ha_2025": 100378,
+      "proizvodnja_t_2025": 295552,
+      "prirod_t_ha_2025": 2.9,
+      "proizvodnja_t_2024": 384701
+    },
+    {
+      "usjev": "Intenzivni pašnjaci",
+      "povrsina_ha_2025": 26197,
+      "proizvodnja_t_2025": 25653,
+      "prirod_t_ha_2025": 1,
+      "proizvodnja_t_2024": 36527
+    },
+    {
+      "usjev": "Ekstenzivni pašnjaci",
+      "povrsina_ha_2025": 370989,
+      "proizvodnja_t_2025": 140177,
+      "prirod_t_ha_2025": 0.4,
+      "proizvodnja_t_2024": 142047
+    }
+  ],
+  "meta": {
+    "title": "Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.) - Free Download",
+    "description": "Žetvena površina (ha), proizvodnja (t) i prirod (t/ha) oraničnih usjeva u Republici Hrvatskoj u 2025. godini, uz proizvodnju u 2024. radi usporedbe. Zbirne kategorije su izostavljene. Izvor: Državni zavod za statistiku, tablica BP2. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.) | ListBase",
+    "seo_description": "Download Oranični usjevi – žetvena površina, proizvodnja i prirod (2025.) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo__Biljna%20proizvodnja/BP2_NUTS2021.px/"
+    ]
+  }
+}
