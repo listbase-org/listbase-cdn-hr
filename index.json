@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-06T02:28:03.936Z",
-  "total_datasets": 549,
-  "total_records": 835948,
+  "generated": "2026-12-06T02:28:13.399Z",
+  "total_datasets": 550,
+  "total_records": 835970,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -4244,6 +4244,43 @@
         "xlsx": {
           "name": "hr-operacije-domovinski-rat_HR.xlsx",
           "size": 8879
+        }
+      }
+    },
+    {
+      "id": "hr-stanovnistvo-po-zupanijama-popisi-1857-2001",
+      "name": "Broj stanovnika po županijama prema popisima 1857.–2001.",
+      "category": "history",
+      "record_count": 22,
+      "columns": [
+        "županija",
+        "popis_1857",
+        "popis_1869",
+        "popis_1880",
+        "popis_1890",
+        "popis_1900",
+        "popis_1910",
+        "popis_1921",
+        "popis_1931",
+        "popis_1948",
+        "popis_1953",
+        "popis_1961",
+        "popis_1971",
+        "popis_1981",
+        "popis_1991",
+        "popis_2001"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Naselja%20i%20stanovni%C5%A1tvo%20Republike%20Hrvatske/",
+      "updated": "2026-12",
+      "size": 13694,
+      "files": {
+        "csv": {
+          "name": "hr-stanovnistvo-po-zupanijama-popisi-1857-2001_HR.csv",
+          "size": 3758
+        },
+        "xlsx": {
+          "name": "hr-stanovnistvo-po-zupanijama-popisi-1857-2001_HR.xlsx",
+          "size": 9415
         }
       }
     },
