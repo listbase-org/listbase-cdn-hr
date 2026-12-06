@@ -1,12 +1,12 @@
 {
   "lang": "hr",
-  "generated": "2026-12-05T02:25:07.252Z",
-  "total_datasets": 547,
-  "total_records": 835892,
+  "generated": "2026-12-06T02:27:54.944Z",
+  "total_datasets": 548,
+  "total_records": 835913,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -102,6 +102,34 @@
     }
   ],
   "datasets": [
+    {
+      "id": "hr-ekoloska-poljoprivredna-povrsina-po-zupanijama-2025",
+      "name": "Površina ekološkog poljoprivrednog zemljišta po županijama (2025.)",
+      "category": "agriculture",
+      "record_count": 21,
+      "columns": [
+        "županija",
+        "ekoloska_povrsina_ha_ukupno",
+        "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno",
+        "ekoloska_povrsina_ha_ukupno_prijelazno",
+        "ekoloska_povrsina_ha_oranice_i_vrtovi",
+        "ekoloska_povrsina_ha_trajni_travnjaci",
+        "ekoloska_povrsina_ha_trajni_nasadi"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/",
+      "updated": "2026-12",
+      "size": 10652,
+      "files": {
+        "csv": {
+          "name": "hr-ekoloska-poljoprivredna-povrsina-po-zupanijama-2025_HR.csv",
+          "size": 1685
+        },
+        "xlsx": {
+          "name": "hr-ekoloska-poljoprivredna-povrsina-po-zupanijama-2025_HR.xlsx",
+          "size": 7937
+        }
+      }
+    },
     {
       "id": "hr-ministri-poljoprivrede",
       "name": "Ministri poljoprivrede Republike Hrvatske",

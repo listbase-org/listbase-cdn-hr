@@ -1,0 +1,250 @@
+{
+  "id": "hr-ekoloska-poljoprivredna-povrsina-po-zupanijama-2025",
+  "name": "Površina ekološkog poljoprivrednog zemljišta po županijama (2025.)",
+  "title": "Površina ekološkog poljoprivrednog zemljišta po županijama (2025.)",
+  "description": "Površina ekološki korištenoga poljoprivrednog zemljišta u hektarima po županijama u 2025.: ukupno, s završenim i u prijelaznom razdoblju, te po kategorijama (oranice i vrtovi, trajni travnjaci, trajni nasadi). Izvor: Državni zavod za statistiku, tablica EP22.",
+  "category": "agriculture",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "županija",
+      "label": "žUpanija",
+      "type": "string"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_ukupno",
+      "label": "Ekoloska Povrsina Ha Ukupno",
+      "type": "number"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno",
+      "label": "Ekoloska Povrsina Ha Ukupno Zavrseno Prijelazno",
+      "type": "number"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_ukupno_prijelazno",
+      "label": "Ekoloska Povrsina Ha Ukupno Prijelazno",
+      "type": "number"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_oranice_i_vrtovi",
+      "label": "Ekoloska Povrsina Ha Oranice I Vrtovi",
+      "type": "number"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_trajni_travnjaci",
+      "label": "Ekoloska Povrsina Ha Trajni Travnjaci",
+      "type": "number"
+    },
+    {
+      "key": "ekoloska_povrsina_ha_trajni_nasadi",
+      "label": "Ekoloska Povrsina Ha Trajni Nasadi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "županija": "Zagrebačka županija",
+      "ekoloska_povrsina_ha_ukupno": 2677,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 2054,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 623,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1731,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 236,
+      "ekoloska_povrsina_ha_trajni_nasadi": 709
+    },
+    {
+      "županija": "Krapinsko-zagorska županija",
+      "ekoloska_povrsina_ha_ukupno": 457,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 270,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 186,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 99,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 215,
+      "ekoloska_povrsina_ha_trajni_nasadi": 143
+    },
+    {
+      "županija": "Sisačko-moslavačka županija",
+      "ekoloska_povrsina_ha_ukupno": 10222,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 8511,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 1711,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 3567,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 5069,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1585
+    },
+    {
+      "županija": "Karlovačka županija",
+      "ekoloska_povrsina_ha_ukupno": 4373,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 3572,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 801,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1032,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 1644,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1697
+    },
+    {
+      "županija": "Varaždinska županija",
+      "ekoloska_povrsina_ha_ukupno": 656,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 609,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 48,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 313,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 158,
+      "ekoloska_povrsina_ha_trajni_nasadi": 184
+    },
+    {
+      "županija": "Koprivničko-križevačka županija",
+      "ekoloska_povrsina_ha_ukupno": 795,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 636,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 159,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 332,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 37,
+      "ekoloska_povrsina_ha_trajni_nasadi": 426
+    },
+    {
+      "županija": "Bjelovarsko-bilogorska županija",
+      "ekoloska_povrsina_ha_ukupno": 6247,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 5621,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 626,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 2532,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 1693,
+      "ekoloska_povrsina_ha_trajni_nasadi": 2023
+    },
+    {
+      "županija": "Primorsko-goranska županija",
+      "ekoloska_povrsina_ha_ukupno": 6485,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 5293,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 1192,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 309,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 6090,
+      "ekoloska_povrsina_ha_trajni_nasadi": 85
+    },
+    {
+      "županija": "Ličko-senjska županija",
+      "ekoloska_povrsina_ha_ukupno": 26843,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 24648,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 2195,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1647,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 25075,
+      "ekoloska_povrsina_ha_trajni_nasadi": 121
+    },
+    {
+      "županija": "Virovitičko-podravska županija",
+      "ekoloska_povrsina_ha_ukupno": 9571,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 8632,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 940,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 7797,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 968,
+      "ekoloska_povrsina_ha_trajni_nasadi": 806
+    },
+    {
+      "županija": "Požeško-slavonska županija",
+      "ekoloska_povrsina_ha_ukupno": 3395,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 2963,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 433,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1332,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 854,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1209
+    },
+    {
+      "županija": "Brodsko-posavska županija",
+      "ekoloska_povrsina_ha_ukupno": 7063,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 6390,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 673,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 4410,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 1006,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1647
+    },
+    {
+      "županija": "Zadarska županija",
+      "ekoloska_povrsina_ha_ukupno": 12572,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 10820,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 1752,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 228,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 10912,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1433
+    },
+    {
+      "županija": "Osječko-baranjska županija",
+      "ekoloska_povrsina_ha_ukupno": 17101,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 15519,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 1582,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 13762,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 1056,
+      "ekoloska_povrsina_ha_trajni_nasadi": 2283
+    },
+    {
+      "županija": "Šibensko-kninska županija",
+      "ekoloska_povrsina_ha_ukupno": 10136,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 7828,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 2308,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 183,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 9481,
+      "ekoloska_povrsina_ha_trajni_nasadi": 473
+    },
+    {
+      "županija": "Vukovarsko-srijemska županija",
+      "ekoloska_povrsina_ha_ukupno": 3749,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 3141,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 608,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 2825,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 300,
+      "ekoloska_povrsina_ha_trajni_nasadi": 625
+    },
+    {
+      "županija": "Splitsko-dalmatinska županija",
+      "ekoloska_povrsina_ha_ukupno": 7253,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 3817,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 3436,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 70,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 6484,
+      "ekoloska_povrsina_ha_trajni_nasadi": 699
+    },
+    {
+      "županija": "Istarska županija",
+      "ekoloska_povrsina_ha_ukupno": 2713,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 2290,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 423,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1017,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 638,
+      "ekoloska_povrsina_ha_trajni_nasadi": 1059
+    },
+    {
+      "županija": "Dubrovačko-neretvanska županija",
+      "ekoloska_povrsina_ha_ukupno": 1476,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 1456,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 19,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 22,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 1196,
+      "ekoloska_povrsina_ha_trajni_nasadi": 258
+    },
+    {
+      "županija": "Međimurska županija",
+      "ekoloska_povrsina_ha_ukupno": 1539,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 1189,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 350,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 1158,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 87,
+      "ekoloska_povrsina_ha_trajni_nasadi": 294
+    },
+    {
+      "županija": "Grad Zagreb",
+      "ekoloska_povrsina_ha_ukupno": 123,
+      "ekoloska_povrsina_ha_ukupno_zavrseno_prijelazno": 99,
+      "ekoloska_povrsina_ha_ukupno_prijelazno": 24,
+      "ekoloska_povrsina_ha_oranice_i_vrtovi": 53,
+      "ekoloska_povrsina_ha_trajni_travnjaci": 41,
+      "ekoloska_povrsina_ha_trajni_nasadi": 30
+    }
+  ],
+  "meta": {
+    "title": "Površina ekološkog poljoprivrednog zemljišta po županijama (2025.) - Free Download",
+    "description": "Površina ekološki korištenoga poljoprivrednog zemljišta u hektarima po županijama u 2025.: ukupno, s završenim i u prijelaznom razdoblju, te po kategorijama (oranice i vrtovi, trajni travnjaci, trajni nasadi). Izvor: Državni zavod za statistiku, tablica EP22. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Površina ekološkog poljoprivrednog zemljišta po županijama (2025.) | ListBase",
+    "seo_description": "Download Površina ekološkog poljoprivrednog zemljišta po županijama (2025.) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/Poljoprivreda,%20lov,%20%C5%A1umarstvo%20i%20ribarstvo/"
+    ]
+  }
+}
