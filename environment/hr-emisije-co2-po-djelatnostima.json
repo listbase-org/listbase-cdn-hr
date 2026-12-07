@@ -1,0 +1,336 @@
+{
+  "id": "hr-emisije-co2-po-djelatnostima",
+  "name": "Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.)",
+  "title": "Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.)",
+  "description": "Emisije ugljikova dioksida (bez emisija iz biomase) u tisućama tona prema područjima djelatnosti NKD-a 2007. i kućanstvima (prijevoz, grijanje/hlađenje, ostalo), s ukupnim zbrojevima, za razdoblje 2019.–2024. Izvor: Državni zavod za statistiku, računi emisija u zrak.",
+  "category": "environment",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Okolis/Okolis__Ekonomski%20racuni%20za%20okolis__Racuni%20emisija%20u%20zrak/RE01N.px/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/Okolis/Okolis__Ekonomski%20racuni%20za%20okolis__Racuni%20emisija%20u%20zrak/RE01N.px/",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "oznaka",
+      "label": "Oznaka",
+      "type": "number"
+    },
+    {
+      "key": "djelatnost_ili_izvor",
+      "label": "Djelatnost Ili Izvor",
+      "type": "string"
+    },
+    {
+      "key": "emisije_co2_tis_t_2019",
+      "label": "Emisije Co2 Tis T 2019",
+      "type": "number"
+    },
+    {
+      "key": "emisije_co2_tis_t_2020",
+      "label": "Emisije Co2 Tis T 2020",
+      "type": "number"
+    },
+    {
+      "key": "emisije_co2_tis_t_2021",
+      "label": "Emisije Co2 Tis T 2021",
+      "type": "number"
+    },
+    {
+      "key": "emisije_co2_tis_t_2022",
+      "label": "Emisije Co2 Tis T 2022",
+      "type": "number"
+    },
+    {
+      "key": "emisije_co2_tis_t_2023",
+      "label": "Emisije Co2 Tis T 2023",
+      "type": "number"
+    },
+    {
+      "key": "emisije_co2_tis_t_2024",
+      "label": "Emisije Co2 Tis T 2024",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "oznaka": "1",
+      "djelatnost_ili_izvor": "Emisije u zrak iz industrije, ukupno",
+      "emisije_co2_tis_t_2019": 12873.91,
+      "emisije_co2_tis_t_2020": 12165.05,
+      "emisije_co2_tis_t_2021": 12381.25,
+      "emisije_co2_tis_t_2022": 12445.83,
+      "emisije_co2_tis_t_2023": 12948.39,
+      "emisije_co2_tis_t_2024": 12210.2
+    },
+    {
+      "oznaka": "A",
+      "djelatnost_ili_izvor": "Poljoprivreda, šumarstvo i ribarstvo",
+      "emisije_co2_tis_t_2019": 806.15,
+      "emisije_co2_tis_t_2020": 849.4,
+      "emisije_co2_tis_t_2021": 862.48,
+      "emisije_co2_tis_t_2022": 833.99,
+      "emisije_co2_tis_t_2023": 821.7,
+      "emisije_co2_tis_t_2024": 890.09
+    },
+    {
+      "oznaka": "B",
+      "djelatnost_ili_izvor": "Rudarstvo i vađenje",
+      "emisije_co2_tis_t_2019": 536.38,
+      "emisije_co2_tis_t_2020": 494.9,
+      "emisije_co2_tis_t_2021": 526.04,
+      "emisije_co2_tis_t_2022": 668.22,
+      "emisije_co2_tis_t_2023": 624.67,
+      "emisije_co2_tis_t_2024": 548.94
+    },
+    {
+      "oznaka": "C",
+      "djelatnost_ili_izvor": "Prerađivačka industrija",
+      "emisije_co2_tis_t_2019": 4881.16,
+      "emisije_co2_tis_t_2020": 4643.18,
+      "emisije_co2_tis_t_2021": 4546.11,
+      "emisije_co2_tis_t_2022": 4122.45,
+      "emisije_co2_tis_t_2023": 4383.43,
+      "emisije_co2_tis_t_2024": 4265.36
+    },
+    {
+      "oznaka": "D",
+      "djelatnost_ili_izvor": "Opskrba električnom energijom, plinom, parom i klimatizacija",
+      "emisije_co2_tis_t_2019": 3291.44,
+      "emisije_co2_tis_t_2020": 3292.06,
+      "emisije_co2_tis_t_2021": 3311.65,
+      "emisije_co2_tis_t_2022": 3505.71,
+      "emisije_co2_tis_t_2023": 3503.46,
+      "emisije_co2_tis_t_2024": 2612.94
+    },
+    {
+      "oznaka": "E",
+      "djelatnost_ili_izvor": "Opskrba vodom; uklanjanje otpadnih voda, gospodarenje otpadom te djelatnosti sanacije okoliša",
+      "emisije_co2_tis_t_2019": 1.25,
+      "emisije_co2_tis_t_2020": 1.1,
+      "emisije_co2_tis_t_2021": 1.2,
+      "emisije_co2_tis_t_2022": 1.33,
+      "emisije_co2_tis_t_2023": 1.53,
+      "emisije_co2_tis_t_2024": 1.7
+    },
+    {
+      "oznaka": "F",
+      "djelatnost_ili_izvor": "Građevinarstvo",
+      "emisije_co2_tis_t_2019": 353.75,
+      "emisije_co2_tis_t_2020": 324.82,
+      "emisije_co2_tis_t_2021": 367.49,
+      "emisije_co2_tis_t_2022": 405.35,
+      "emisije_co2_tis_t_2023": 465.2,
+      "emisije_co2_tis_t_2024": 526.38
+    },
+    {
+      "oznaka": "G",
+      "djelatnost_ili_izvor": "Trgovina na veliko i na malo; popravak motornih vozila i motocikala",
+      "emisije_co2_tis_t_2019": 469.07,
+      "emisije_co2_tis_t_2020": 418.78,
+      "emisije_co2_tis_t_2021": 460.44,
+      "emisije_co2_tis_t_2022": 481.67,
+      "emisije_co2_tis_t_2023": 527.58,
+      "emisije_co2_tis_t_2024": 578.09
+    },
+    {
+      "oznaka": "H",
+      "djelatnost_ili_izvor": "Prijevoz i skladištenje",
+      "emisije_co2_tis_t_2019": 1579.84,
+      "emisije_co2_tis_t_2020": 1270.02,
+      "emisije_co2_tis_t_2021": 1332.51,
+      "emisije_co2_tis_t_2022": 1489.68,
+      "emisije_co2_tis_t_2023": 1674.27,
+      "emisije_co2_tis_t_2024": 1778.2
+    },
+    {
+      "oznaka": "I",
+      "djelatnost_ili_izvor": "Djelatnosti pružanja smještaja te pripreme i usluživanja hrane",
+      "emisije_co2_tis_t_2019": 46.11,
+      "emisije_co2_tis_t_2020": 42.28,
+      "emisije_co2_tis_t_2021": 47.95,
+      "emisije_co2_tis_t_2022": 45.64,
+      "emisije_co2_tis_t_2023": 45.36,
+      "emisije_co2_tis_t_2024": 48.09
+    },
+    {
+      "oznaka": "J",
+      "djelatnost_ili_izvor": "Informacije i komunikacije",
+      "emisije_co2_tis_t_2019": 82.26,
+      "emisije_co2_tis_t_2020": 74.87,
+      "emisije_co2_tis_t_2021": 84.1,
+      "emisije_co2_tis_t_2022": 82.3,
+      "emisije_co2_tis_t_2023": 84.45,
+      "emisije_co2_tis_t_2024": 90.52
+    },
+    {
+      "oznaka": "K",
+      "djelatnost_ili_izvor": "Financijske djelatnosti i djelatnosti osiguranja",
+      "emisije_co2_tis_t_2019": 63.48,
+      "emisije_co2_tis_t_2020": 58.6,
+      "emisije_co2_tis_t_2021": 66.38,
+      "emisije_co2_tis_t_2022": 59.37,
+      "emisije_co2_tis_t_2023": 54.96,
+      "emisije_co2_tis_t_2024": 56.72
+    },
+    {
+      "oznaka": "L",
+      "djelatnost_ili_izvor": "Poslovanje nekretninama",
+      "emisije_co2_tis_t_2019": 134.73,
+      "emisije_co2_tis_t_2020": 124.8,
+      "emisije_co2_tis_t_2021": 142.43,
+      "emisije_co2_tis_t_2022": 128.23,
+      "emisije_co2_tis_t_2023": 119.55,
+      "emisije_co2_tis_t_2024": 123.7
+    },
+    {
+      "oznaka": "M",
+      "djelatnost_ili_izvor": "Stručne, znanstvene i tehničke djelatnosti",
+      "emisije_co2_tis_t_2019": 145.09,
+      "emisije_co2_tis_t_2020": 132.43,
+      "emisije_co2_tis_t_2021": 149.47,
+      "emisije_co2_tis_t_2022": 145.92,
+      "emisije_co2_tis_t_2023": 149.27,
+      "emisije_co2_tis_t_2024": 159.81
+    },
+    {
+      "oznaka": "N",
+      "djelatnost_ili_izvor": "Administrativne i pomoćne uslužne djelatnosti",
+      "emisije_co2_tis_t_2019": 114.96,
+      "emisije_co2_tis_t_2020": 103.38,
+      "emisije_co2_tis_t_2021": 114.14,
+      "emisije_co2_tis_t_2022": 113.57,
+      "emisije_co2_tis_t_2023": 118.48,
+      "emisije_co2_tis_t_2024": 127.83
+    },
+    {
+      "oznaka": "O",
+      "djelatnost_ili_izvor": "Javna uprava i obrana; obvezno socijalno osiguranje",
+      "emisije_co2_tis_t_2019": 65.09,
+      "emisije_co2_tis_t_2020": 57.19,
+      "emisije_co2_tis_t_2021": 61.46,
+      "emisije_co2_tis_t_2022": 66.92,
+      "emisije_co2_tis_t_2023": 76.07,
+      "emisije_co2_tis_t_2024": 84.34
+    },
+    {
+      "oznaka": "P",
+      "djelatnost_ili_izvor": "Obrazovanje",
+      "emisije_co2_tis_t_2019": 78.11,
+      "emisije_co2_tis_t_2020": 70.84,
+      "emisije_co2_tis_t_2021": 78.53,
+      "emisije_co2_tis_t_2022": 73.57,
+      "emisije_co2_tis_t_2023": 72.05,
+      "emisije_co2_tis_t_2024": 76.04
+    },
+    {
+      "oznaka": "Q",
+      "djelatnost_ili_izvor": "Djelatnosti zdravstvene zaštite i socijalne skrbi",
+      "emisije_co2_tis_t_2019": 87.25,
+      "emisije_co2_tis_t_2020": 79.49,
+      "emisije_co2_tis_t_2021": 89,
+      "emisije_co2_tis_t_2022": 84.45,
+      "emisije_co2_tis_t_2023": 83.83,
+      "emisije_co2_tis_t_2024": 88.85
+    },
+    {
+      "oznaka": "R",
+      "djelatnost_ili_izvor": "Umjetnost, zabava i rekreacija",
+      "emisije_co2_tis_t_2019": 26.86,
+      "emisije_co2_tis_t_2020": 24.09,
+      "emisije_co2_tis_t_2021": 26.38,
+      "emisije_co2_tis_t_2022": 25.73,
+      "emisije_co2_tis_t_2023": 26.32,
+      "emisije_co2_tis_t_2024": 28.22
+    },
+    {
+      "oznaka": "S",
+      "djelatnost_ili_izvor": "Ostale uslužne djelatnosti",
+      "emisije_co2_tis_t_2019": 82.05,
+      "emisije_co2_tis_t_2020": 74.55,
+      "emisije_co2_tis_t_2021": 83.94,
+      "emisije_co2_tis_t_2022": 83.83,
+      "emisije_co2_tis_t_2023": 87.64,
+      "emisije_co2_tis_t_2024": 94.55
+    },
+    {
+      "oznaka": "T",
+      "djelatnost_ili_izvor": "Djelatnosti kućanstava kao poslodavaca; djelatnosti kućanstava koja proizvode različitu robu i obavljaju različite usluge za vlastite potrebe",
+      "emisije_co2_tis_t_2019": 28.9,
+      "emisije_co2_tis_t_2020": 28.25,
+      "emisije_co2_tis_t_2021": 29.56,
+      "emisije_co2_tis_t_2022": 27.88,
+      "emisije_co2_tis_t_2023": 28.55,
+      "emisije_co2_tis_t_2024": 29.83
+    },
+    {
+      "oznaka": "U",
+      "djelatnost_ili_izvor": "Djelatnosti izvanteritorijalnih organizacija i tijela",
+      "emisije_co2_tis_t_2019": 0,
+      "emisije_co2_tis_t_2020": 0,
+      "emisije_co2_tis_t_2021": 0,
+      "emisije_co2_tis_t_2022": 0,
+      "emisije_co2_tis_t_2023": 0,
+      "emisije_co2_tis_t_2024": 0
+    },
+    {
+      "oznaka": "2",
+      "djelatnost_ili_izvor": "Emisije u zrak iz kućanstava, ukupno",
+      "emisije_co2_tis_t_2019": 5207.33,
+      "emisije_co2_tis_t_2020": 4875.59,
+      "emisije_co2_tis_t_2021": 5240.93,
+      "emisije_co2_tis_t_2022": 5432.64,
+      "emisije_co2_tis_t_2023": 5883.44,
+      "emisije_co2_tis_t_2024": 6378.31
+    },
+    {
+      "oznaka": "2.1",
+      "djelatnost_ili_izvor": "Kućanstva - Transport",
+      "emisije_co2_tis_t_2019": 3959.47,
+      "emisije_co2_tis_t_2020": 3559.57,
+      "emisije_co2_tis_t_2021": 3889.26,
+      "emisije_co2_tis_t_2022": 4128.58,
+      "emisije_co2_tis_t_2023": 4625.57,
+      "emisije_co2_tis_t_2024": 5087.48
+    },
+    {
+      "oznaka": "2.2",
+      "djelatnost_ili_izvor": "Kućanstva - Grijanje/hlađenje",
+      "emisije_co2_tis_t_2019": 963.92,
+      "emisije_co2_tis_t_2020": 1017.65,
+      "emisije_co2_tis_t_2021": 1045.67,
+      "emisije_co2_tis_t_2022": 1010.13,
+      "emisije_co2_tis_t_2023": 974.44,
+      "emisije_co2_tis_t_2024": 1000.24
+    },
+    {
+      "oznaka": "2.3",
+      "djelatnost_ili_izvor": "Kućanstva - Ostalo",
+      "emisije_co2_tis_t_2019": 283.94,
+      "emisije_co2_tis_t_2020": 298.37,
+      "emisije_co2_tis_t_2021": 305.99,
+      "emisije_co2_tis_t_2022": 293.93,
+      "emisije_co2_tis_t_2023": 283.43,
+      "emisije_co2_tis_t_2024": 290.59
+    },
+    {
+      "oznaka": "3",
+      "djelatnost_ili_izvor": "RAČUNI EMISIJA U ZRAK (1 + 2) ili (7+4-5-6)",
+      "emisije_co2_tis_t_2019": 18081.24,
+      "emisije_co2_tis_t_2020": 17040.64,
+      "emisije_co2_tis_t_2021": 17622.18,
+      "emisije_co2_tis_t_2022": 17878.47,
+      "emisije_co2_tis_t_2023": 18831.83,
+      "emisije_co2_tis_t_2024": 18588.51
+    }
+  ],
+  "meta": {
+    "title": "Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.) - Free Download",
+    "description": "Emisije ugljikova dioksida (bez emisija iz biomase) u tisućama tona prema područjima djelatnosti NKD-a 2007. i kućanstvima (prijevoz, grijanje/hlađenje, ostalo), s ukupnim zbrojevima, za razdoblje 2019.–2024. Izvor: Državni zavod za statistiku, računi emisija u zrak. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.) | ListBase",
+    "seo_description": "Download Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/Okolis/Okolis__Ekonomski%20racuni%20za%20okolis__Racuni%20emisija%20u%20zrak/RE01N.px/"
+    ]
+  }
+}

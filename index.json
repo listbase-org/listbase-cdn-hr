@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-07T02:25:50.939Z",
-  "total_datasets": 551,
-  "total_records": 836001,
+  "generated": "2026-12-07T02:25:59.393Z",
+  "total_datasets": 552,
+  "total_records": 836028,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2450,6 +2450,35 @@
         "xlsx": {
           "name": "hr-elektrane_HR.xlsx",
           "size": 17933
+        }
+      }
+    },
+    {
+      "id": "hr-emisije-co2-po-djelatnostima",
+      "name": "Emisije CO2 po djelatnostima i kućanstvima (2019.–2024.)",
+      "category": "environment",
+      "record_count": 27,
+      "columns": [
+        "oznaka",
+        "djelatnost_ili_izvor",
+        "emisije_co2_tis_t_2019",
+        "emisije_co2_tis_t_2020",
+        "emisije_co2_tis_t_2021",
+        "emisije_co2_tis_t_2022",
+        "emisije_co2_tis_t_2023",
+        "emisije_co2_tis_t_2024"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Okolis/Okolis__Ekonomski%20racuni%20za%20okolis__Racuni%20emisija%20u%20zrak/RE01N.px/",
+      "updated": "2026-12",
+      "size": 12147,
+      "files": {
+        "csv": {
+          "name": "hr-emisije-co2-po-djelatnostima_HR.csv",
+          "size": 2933
+        },
+        "xlsx": {
+          "name": "hr-emisije-co2-po-djelatnostima_HR.xlsx",
+          "size": 8888
         }
       }
     },
