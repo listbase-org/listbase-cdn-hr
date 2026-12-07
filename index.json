@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-07T02:25:59.393Z",
-  "total_datasets": 552,
-  "total_records": 836028,
+  "generated": "2026-12-07T02:26:07.994Z",
+  "total_datasets": 553,
+  "total_records": 836167,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -2363,6 +2363,33 @@
         "xlsx": {
           "name": "hr-velika-zlatna-arena_HR.xlsx",
           "size": 11144
+        }
+      }
+    },
+    {
+      "id": "hr-zlatna-arena-glavna-uloga",
+      "name": "Dobitnici Zlatne arene za glavnu mušku i žensku ulogu",
+      "category": "entertainment",
+      "record_count": 139,
+      "columns": [
+        "godina",
+        "kategorija",
+        "dobitnik",
+        "film",
+        "podijeljena_nagrada",
+        "razdoblje"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Zlatna_arena_za_najbolju_glavnu_mušku_ulogu",
+      "updated": "2026-12",
+      "size": 36665,
+      "files": {
+        "csv": {
+          "name": "hr-zlatna-arena-glavna-uloga_HR.csv",
+          "size": 16324
+        },
+        "xlsx": {
+          "name": "hr-zlatna-arena-glavna-uloga_HR.xlsx",
+          "size": 12901
         }
       }
     },
