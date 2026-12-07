@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-06T02:28:13.399Z",
-  "total_datasets": 550,
-  "total_records": 835970,
+  "generated": "2026-12-07T02:25:50.939Z",
+  "total_datasets": 551,
+  "total_records": 836001,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1005,6 +1005,31 @@
         "xlsx": {
           "name": "hr-vjerski-uredi_HR.xlsx",
           "size": 10549
+        }
+      }
+    },
+    {
+      "id": "hr-bdp-po-stanovniku-godisnje",
+      "name": "Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.)",
+      "category": "economy",
+      "record_count": 31,
+      "columns": [
+        "godina",
+        "bdp_po_stanovniku_eur",
+        "bdp_po_stanovniku_usd",
+        "broj_stanovnika_tis"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Nacionalni%20racuni/Nacionalni%20racuni__BDP__Godi%C5%A1nji%20nacionalni%20ra%C4%8Duni/T07_BDPST_EUR_A.px/",
+      "updated": "2026-12",
+      "size": 7046,
+      "files": {
+        "csv": {
+          "name": "hr-bdp-po-stanovniku-godisnje_HR.csv",
+          "size": 1249
+        },
+        "xlsx": {
+          "name": "hr-bdp-po-stanovniku-godisnje_HR.xlsx",
+          "size": 7728
         }
       }
     },

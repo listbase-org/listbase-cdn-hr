@@ -1,0 +1,232 @@
+{
+  "id": "hr-bdp-po-stanovniku-godisnje",
+  "name": "Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.)",
+  "title": "Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.)",
+  "description": "Godišnji BDP po stanovniku Republike Hrvatske u eurima (preračunato fiksnim tečajem konverzije) i američkim dolarima te prosječan broj stanovnika (u tisućama) od 1995. do 2025. Izvor: Državni zavod za statistiku, godišnji nacionalni računi.",
+  "category": "economy",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/Nacionalni%20racuni/Nacionalni%20racuni__BDP__Godi%C5%A1nji%20nacionalni%20ra%C4%8Duni/T07_BDPST_EUR_A.px/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/Nacionalni%20racuni/Nacionalni%20racuni__BDP__Godi%C5%A1nji%20nacionalni%20ra%C4%8Duni/T07_BDPST_EUR_A.px/",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "bdp_po_stanovniku_eur",
+      "label": "Bdp Po Stanovniku Eur",
+      "type": "number"
+    },
+    {
+      "key": "bdp_po_stanovniku_usd",
+      "label": "Bdp Po Stanovniku Usd",
+      "type": "number"
+    },
+    {
+      "key": "broj_stanovnika_tis",
+      "label": "Broj Stanovnika Tis",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 1995,
+      "bdp_po_stanovniku_eur": 3401.73,
+      "bdp_po_stanovniku_usd": 4900.79,
+      "broj_stanovnika_tis": 4620.03
+    },
+    {
+      "godina": 1996,
+      "bdp_po_stanovniku_eur": 3799.71,
+      "bdp_po_stanovniku_usd": 5268.5,
+      "broj_stanovnika_tis": 4557.1
+    },
+    {
+      "godina": 1997,
+      "bdp_po_stanovniku_eur": 4333.13,
+      "bdp_po_stanovniku_usd": 5298.41,
+      "broj_stanovnika_tis": 4534.92
+    },
+    {
+      "godina": 1998,
+      "bdp_po_stanovniku_eur": 4796.05,
+      "bdp_po_stanovniku_usd": 5679.7,
+      "broj_stanovnika_tis": 4532.14
+    },
+    {
+      "godina": 1999,
+      "bdp_po_stanovniku_eur": 4943.73,
+      "bdp_po_stanovniku_usd": 5230.05,
+      "broj_stanovnika_tis": 4512.6
+    },
+    {
+      "godina": 2000,
+      "bdp_po_stanovniku_eur": 5363.42,
+      "bdp_po_stanovniku_usd": 4876.18,
+      "broj_stanovnika_tis": 4468.3
+    },
+    {
+      "godina": 2001,
+      "bdp_po_stanovniku_eur": 5989.09,
+      "bdp_po_stanovniku_usd": 5411.2,
+      "broj_stanovnika_tis": 4300.45
+    },
+    {
+      "godina": 2002,
+      "bdp_po_stanovniku_eur": 6572.41,
+      "bdp_po_stanovniku_usd": 6290.23,
+      "broj_stanovnika_tis": 4305.44
+    },
+    {
+      "godina": 2003,
+      "bdp_po_stanovniku_eur": 7236.57,
+      "bdp_po_stanovniku_usd": 8132.5,
+      "broj_stanovnika_tis": 4305.56
+    },
+    {
+      "godina": 2004,
+      "bdp_po_stanovniku_eur": 7806.61,
+      "bdp_po_stanovniku_usd": 9752.41,
+      "broj_stanovnika_tis": 4308.29
+    },
+    {
+      "godina": 2005,
+      "bdp_po_stanovniku_eur": 8391.47,
+      "bdp_po_stanovniku_usd": 10626.21,
+      "broj_stanovnika_tis": 4311.67
+    },
+    {
+      "godina": 2006,
+      "bdp_po_stanovniku_eur": 9156,
+      "bdp_po_stanovniku_usd": 11814.33,
+      "broj_stanovnika_tis": 4313.01
+    },
+    {
+      "godina": 2007,
+      "bdp_po_stanovniku_eur": 10031.2,
+      "bdp_po_stanovniku_usd": 14085.01,
+      "broj_stanovnika_tis": 4312.75
+    },
+    {
+      "godina": 2008,
+      "bdp_po_stanovniku_eur": 10799.37,
+      "bdp_po_stanovniku_usd": 16489.87,
+      "broj_stanovnika_tis": 4310.88
+    },
+    {
+      "godina": 2009,
+      "bdp_po_stanovniku_eur": 10374.84,
+      "bdp_po_stanovniku_usd": 14803.74,
+      "broj_stanovnika_tis": 4306.32
+    },
+    {
+      "godina": 2010,
+      "bdp_po_stanovniku_eur": 10354.38,
+      "bdp_po_stanovniku_usd": 14184.52,
+      "broj_stanovnika_tis": 4296.35
+    },
+    {
+      "godina": 2011,
+      "bdp_po_stanovniku_eur": 10548.62,
+      "bdp_po_stanovniku_usd": 14873.85,
+      "broj_stanovnika_tis": 4282.92
+    },
+    {
+      "godina": 2012,
+      "bdp_po_stanovniku_eur": 10518.46,
+      "bdp_po_stanovniku_usd": 13545.24,
+      "broj_stanovnika_tis": 4258.37
+    },
+    {
+      "godina": 2013,
+      "bdp_po_stanovniku_eur": 10653.24,
+      "bdp_po_stanovniku_usd": 14067.39,
+      "broj_stanovnika_tis": 4228.95
+    },
+    {
+      "godina": 2014,
+      "bdp_po_stanovniku_eur": 10665.8,
+      "bdp_po_stanovniku_usd": 13977.56,
+      "broj_stanovnika_tis": 4194.68
+    },
+    {
+      "godina": 2015,
+      "bdp_po_stanovniku_eur": 11050.33,
+      "bdp_po_stanovniku_usd": 12132.84,
+      "broj_stanovnika_tis": 4149.79
+    },
+    {
+      "godina": 2016,
+      "bdp_po_stanovniku_eur": 11598.36,
+      "bdp_po_stanovniku_usd": 12844.13,
+      "broj_stanovnika_tis": 4098.4
+    },
+    {
+      "godina": 2017,
+      "bdp_po_stanovniku_eur": 12307.61,
+      "bdp_po_stanovniku_usd": 14002.74,
+      "broj_stanovnika_tis": 4038.5
+    },
+    {
+      "godina": 2018,
+      "bdp_po_stanovniku_eur": 13142.31,
+      "bdp_po_stanovniku_usd": 15771.63,
+      "broj_stanovnika_tis": 3985.8
+    },
+    {
+      "godina": 2019,
+      "bdp_po_stanovniku_eur": 13973.6,
+      "bdp_po_stanovniku_usd": 15898.31,
+      "broj_stanovnika_tis": 3946.7
+    },
+    {
+      "godina": 2020,
+      "bdp_po_stanovniku_eur": 12995.34,
+      "bdp_po_stanovniku_usd": 14811.23,
+      "broj_stanovnika_tis": 3908.21
+    },
+    {
+      "godina": 2021,
+      "bdp_po_stanovniku_eur": 15169.34,
+      "bdp_po_stanovniku_usd": 17960.6,
+      "broj_stanovnika_tis": 3873.83
+    },
+    {
+      "godina": 2022,
+      "bdp_po_stanovniku_eur": 17677.38,
+      "bdp_po_stanovniku_usd": 18593.43,
+      "broj_stanovnika_tis": 3855.17
+    },
+    {
+      "godina": 2023,
+      "bdp_po_stanovniku_eur": 20695.76,
+      "bdp_po_stanovniku_usd": 22378.33,
+      "broj_stanovnika_tis": 3857.81
+    },
+    {
+      "godina": 2024,
+      "bdp_po_stanovniku_eur": 22550.59,
+      "bdp_po_stanovniku_usd": 24408.76,
+      "broj_stanovnika_tis": 3869.48
+    },
+    {
+      "godina": 2025,
+      "bdp_po_stanovniku_eur": 24216.66,
+      "bdp_po_stanovniku_usd": 27364.82,
+      "broj_stanovnika_tis": 3882.7
+    }
+  ],
+  "meta": {
+    "title": "Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.) - Free Download",
+    "description": "Godišnji BDP po stanovniku Republike Hrvatske u eurima (preračunato fiksnim tečajem konverzije) i američkim dolarima te prosječan broj stanovnika (u tisućama) od 1995. do 2025. Izvor: Državni zavod za statistiku, godišnji nacionalni računi. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.) | ListBase",
+    "seo_description": "Download Bruto domaći proizvod po stanovniku u Hrvatskoj (1995.–2025.) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/Nacionalni%20racuni/Nacionalni%20racuni__BDP__Godi%C5%A1nji%20nacionalni%20ra%C4%8Duni/T07_BDPST_EUR_A.px/"
+    ]
+  }
+}
