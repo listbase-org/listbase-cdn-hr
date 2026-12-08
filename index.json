@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-08T02:28:55.849Z",
-  "total_datasets": 555,
-  "total_records": 836298,
+  "generated": "2026-12-08T02:29:05.687Z",
+  "total_datasets": 556,
+  "total_records": 836333,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3240,6 +3240,37 @@
         "xlsx": {
           "name": "hr-slasticarnice_HR.xlsx",
           "size": 10200
+        }
+      }
+    },
+    {
+      "id": "hr-ulov-i-uzgoj-morske-ribe-i-plodova-mora",
+      "name": "Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022.",
+      "category": "food",
+      "record_count": 35,
+      "columns": [
+        "kategorija",
+        "razina",
+        "nadredena_skupina",
+        "ukupno_2018_t",
+        "ukupno_2019_t",
+        "ukupno_2020_t",
+        "ukupno_2021_t",
+        "ukupno_2022_t",
+        "ulov_2022_t",
+        "uzgoj_2022_t"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+      "updated": "2026-12",
+      "size": 13221,
+      "files": {
+        "csv": {
+          "name": "hr-ulov-i-uzgoj-morske-ribe-i-plodova-mora_HR.csv",
+          "size": 2856
+        },
+        "xlsx": {
+          "name": "hr-ulov-i-uzgoj-morske-ribe-i-plodova-mora_HR.xlsx",
+          "size": 8860
         }
       }
     },

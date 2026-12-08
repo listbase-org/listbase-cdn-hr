@@ -1,0 +1,496 @@
+{
+  "id": "hr-ulov-i-uzgoj-morske-ribe-i-plodova-mora",
+  "name": "Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022.",
+  "title": "Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022.",
+  "description": "Proizvodnja (ulov i uzgoj) morske ribe, rakova, školjkaša i glavonožaca u Republici Hrvatskoj po vrstama, u tonama, 2018.–2022., s podjelom na ulov i uzgoj za 2022. Izvor: Državni zavod za statistiku (tablica AG_MR1.2).",
+  "category": "food",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "kategorija",
+      "label": "Kategorija",
+      "type": "string"
+    },
+    {
+      "key": "razina",
+      "label": "Razina",
+      "type": "string"
+    },
+    {
+      "key": "nadredena_skupina",
+      "label": "Nadredena Skupina",
+      "type": "string"
+    },
+    {
+      "key": "ukupno_2018_t",
+      "label": "Ukupno 2018 T",
+      "type": "number"
+    },
+    {
+      "key": "ukupno_2019_t",
+      "label": "Ukupno 2019 T",
+      "type": "number"
+    },
+    {
+      "key": "ukupno_2020_t",
+      "label": "Ukupno 2020 T",
+      "type": "number"
+    },
+    {
+      "key": "ukupno_2021_t",
+      "label": "Ukupno 2021 T",
+      "type": "number"
+    },
+    {
+      "key": "ukupno_2022_t",
+      "label": "Ukupno 2022 T",
+      "type": "number"
+    },
+    {
+      "key": "ulov_2022_t",
+      "label": "Ulov 2022 T",
+      "type": "number"
+    },
+    {
+      "key": "uzgoj_2022_t",
+      "label": "Uzgoj 2022 T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "kategorija": "UKUPNO",
+      "razina": "ukupno",
+      "nadredena_skupina": "—",
+      "ukupno_2018_t": 86613,
+      "ukupno_2019_t": 81226,
+      "ukupno_2020_t": 89965,
+      "ukupno_2021_t": 85341,
+      "ukupno_2022_t": 86013,
+      "ulov_2022_t": 62912,
+      "uzgoj_2022_t": 23101
+    },
+    {
+      "kategorija": "Ribe",
+      "razina": "skupina",
+      "nadredena_skupina": "Ukupno",
+      "ukupno_2018_t": 83359,
+      "ukupno_2019_t": 78159,
+      "ukupno_2020_t": 87415,
+      "ukupno_2021_t": 82543,
+      "ukupno_2022_t": 82983,
+      "ulov_2022_t": 60978,
+      "uzgoj_2022_t": 22005
+    },
+    {
+      "kategorija": "Plava riba",
+      "razina": "skupina",
+      "nadredena_skupina": "Ribe",
+      "ukupno_2018_t": 67041,
+      "ukupno_2019_t": 60757,
+      "ukupno_2020_t": 68380,
+      "ukupno_2021_t": 61046,
+      "ukupno_2022_t": 60573,
+      "ulov_2022_t": 57302,
+      "uzgoj_2022_t": 3271
+    },
+    {
+      "kategorija": "Srdela",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 46267,
+      "ukupno_2019_t": 45134,
+      "ukupno_2020_t": 50134,
+      "ukupno_2021_t": 40485,
+      "ukupno_2022_t": 39242,
+      "ulov_2022_t": 39242,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Inćun",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 13251,
+      "ukupno_2019_t": 7995,
+      "ukupno_2020_t": 9781,
+      "ukupno_2021_t": 11621,
+      "ukupno_2022_t": 13912,
+      "ulov_2022_t": 13912,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Tuna",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 3906,
+      "ukupno_2019_t": 3569,
+      "ukupno_2020_t": 4223,
+      "ukupno_2021_t": 6002,
+      "ukupno_2022_t": 4073,
+      "ulov_2022_t": 802,
+      "uzgoj_2022_t": 3271
+    },
+    {
+      "kategorija": "Plavica",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 1807,
+      "ukupno_2019_t": 2116,
+      "ukupno_2020_t": 1966,
+      "ukupno_2021_t": 1144,
+      "ukupno_2022_t": 1667,
+      "ulov_2022_t": 1667,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Šarun",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 1464,
+      "ukupno_2019_t": 1585,
+      "ukupno_2020_t": 1755,
+      "ukupno_2021_t": 1212,
+      "ukupno_2022_t": 1058,
+      "ulov_2022_t": 1058,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Ostale vrste",
+      "razina": "vrsta",
+      "nadredena_skupina": "Plava riba",
+      "ukupno_2018_t": 346,
+      "ukupno_2019_t": 358,
+      "ukupno_2020_t": 521,
+      "ukupno_2021_t": 582,
+      "ukupno_2022_t": 621,
+      "ulov_2022_t": 621,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Ostala riba",
+      "razina": "skupina",
+      "nadredena_skupina": "Ribe",
+      "ukupno_2018_t": 16318,
+      "ukupno_2019_t": 17402,
+      "ukupno_2020_t": 19035,
+      "ukupno_2021_t": 21497,
+      "ukupno_2022_t": 22410,
+      "ulov_2022_t": 3676,
+      "uzgoj_2022_t": 18734
+    },
+    {
+      "kategorija": "Oslić",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 992,
+      "ukupno_2019_t": 1145,
+      "ukupno_2020_t": 1202,
+      "ukupno_2021_t": 1062,
+      "ukupno_2022_t": 1178,
+      "ulov_2022_t": 1178,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Trlja",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 871,
+      "ukupno_2019_t": 772,
+      "ukupno_2020_t": 788,
+      "ukupno_2021_t": 793,
+      "ukupno_2022_t": 647,
+      "ulov_2022_t": 647,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Cipal",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 105,
+      "ukupno_2019_t": 119,
+      "ukupno_2020_t": 91,
+      "ukupno_2021_t": 99,
+      "ukupno_2022_t": 100,
+      "ulov_2022_t": 100,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Ugor",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 38,
+      "ukupno_2019_t": 39,
+      "ukupno_2020_t": 35,
+      "ukupno_2021_t": 36,
+      "ukupno_2022_t": 35,
+      "ulov_2022_t": 35,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Lubin",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 6229,
+      "ukupno_2019_t": 6102,
+      "ukupno_2020_t": 6769,
+      "ukupno_2021_t": 9094,
+      "ukupno_2022_t": 10047,
+      "ulov_2022_t": 13,
+      "uzgoj_2022_t": 10034
+    },
+    {
+      "kategorija": "Komarča",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 5726,
+      "ukupno_2019_t": 6901,
+      "ukupno_2020_t": 7911,
+      "ukupno_2021_t": 7783,
+      "ukupno_2022_t": 7736,
+      "ulov_2022_t": 230,
+      "uzgoj_2022_t": 7506
+    },
+    {
+      "kategorija": "Gira",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 90,
+      "ukupno_2019_t": 77,
+      "ukupno_2020_t": 93,
+      "ukupno_2021_t": 102,
+      "ukupno_2022_t": 95,
+      "ulov_2022_t": 95,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Bukva",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 110,
+      "ukupno_2019_t": 96,
+      "ukupno_2020_t": 82,
+      "ukupno_2021_t": 81,
+      "ukupno_2022_t": 68,
+      "ulov_2022_t": 68,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "List",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 218,
+      "ukupno_2019_t": 198,
+      "ukupno_2020_t": 214,
+      "ukupno_2021_t": 159,
+      "ukupno_2022_t": 140,
+      "ulov_2022_t": 140,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Ostale vrste",
+      "razina": "vrsta",
+      "nadredena_skupina": "Ostala riba",
+      "ukupno_2018_t": 1939,
+      "ukupno_2019_t": 1953,
+      "ukupno_2020_t": 1850,
+      "ukupno_2021_t": 2288,
+      "ukupno_2022_t": 2364,
+      "ulov_2022_t": 1170,
+      "uzgoj_2022_t": 1194
+    },
+    {
+      "kategorija": "Rakovi (jestiva i nejestiva težina ulova)",
+      "razina": "skupina",
+      "nadredena_skupina": "Ukupno",
+      "ukupno_2018_t": 1179,
+      "ukupno_2019_t": 1017,
+      "ukupno_2020_t": 925,
+      "ukupno_2021_t": 1021,
+      "ukupno_2022_t": 1074,
+      "ulov_2022_t": 1074,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Jastog",
+      "razina": "vrsta",
+      "nadredena_skupina": "Rakovi",
+      "ukupno_2018_t": 7,
+      "ukupno_2019_t": 8,
+      "ukupno_2020_t": 6,
+      "ukupno_2021_t": 9,
+      "ukupno_2022_t": 12,
+      "ulov_2022_t": 12,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Škamp",
+      "razina": "vrsta",
+      "nadredena_skupina": "Rakovi",
+      "ukupno_2018_t": 232,
+      "ukupno_2019_t": 266,
+      "ukupno_2020_t": 238,
+      "ukupno_2021_t": 251,
+      "ukupno_2022_t": 279,
+      "ulov_2022_t": 279,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Kozice i ostali rakovi",
+      "razina": "vrsta",
+      "nadredena_skupina": "Rakovi",
+      "ukupno_2018_t": 940,
+      "ukupno_2019_t": 743,
+      "ukupno_2020_t": 681,
+      "ukupno_2021_t": 761,
+      "ukupno_2022_t": 783,
+      "ulov_2022_t": 783,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Školjkaši (jestiva i nejestiva težina ulova)",
+      "razina": "skupina",
+      "nadredena_skupina": "Ukupno",
+      "ukupno_2018_t": 1329,
+      "ukupno_2019_t": 1262,
+      "ukupno_2020_t": 693,
+      "ukupno_2021_t": 1121,
+      "ukupno_2022_t": 1290,
+      "ulov_2022_t": 194,
+      "uzgoj_2022_t": 1096
+    },
+    {
+      "kategorija": "Kamenica",
+      "razina": "vrsta",
+      "nadredena_skupina": "Školjkaši",
+      "ukupno_2018_t": 154,
+      "ukupno_2019_t": 106,
+      "ukupno_2020_t": 29,
+      "ukupno_2021_t": 74,
+      "ukupno_2022_t": 118,
+      "ulov_2022_t": 28,
+      "uzgoj_2022_t": 90
+    },
+    {
+      "kategorija": "Jakovljeva kapica",
+      "razina": "vrsta",
+      "nadredena_skupina": "Školjkaši",
+      "ukupno_2018_t": 49,
+      "ukupno_2019_t": 37,
+      "ukupno_2020_t": 40,
+      "ukupno_2021_t": 52,
+      "ukupno_2022_t": 38,
+      "ulov_2022_t": 38,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Prnjavica",
+      "razina": "vrsta",
+      "nadredena_skupina": "Školjkaši",
+      "ukupno_2018_t": 93,
+      "ukupno_2019_t": 78,
+      "ukupno_2020_t": 58,
+      "ukupno_2021_t": 67,
+      "ukupno_2022_t": 59,
+      "ulov_2022_t": 59,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Dagnja",
+      "razina": "vrsta",
+      "nadredena_skupina": "Školjkaši",
+      "ukupno_2018_t": 927,
+      "ukupno_2019_t": 976,
+      "ukupno_2020_t": 529,
+      "ukupno_2021_t": 886,
+      "ukupno_2022_t": 1019,
+      "ulov_2022_t": 13,
+      "uzgoj_2022_t": 1006
+    },
+    {
+      "kategorija": "Ostali školjkaši",
+      "razina": "vrsta",
+      "nadredena_skupina": "Školjkaši",
+      "ukupno_2018_t": 106,
+      "ukupno_2019_t": 65,
+      "ukupno_2020_t": 37,
+      "ukupno_2021_t": 42,
+      "ukupno_2022_t": 56,
+      "ulov_2022_t": 56,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Glavonošci",
+      "razina": "skupina",
+      "nadredena_skupina": "Ukupno",
+      "ukupno_2018_t": 746,
+      "ukupno_2019_t": 788,
+      "ukupno_2020_t": 932,
+      "ukupno_2021_t": 656,
+      "ukupno_2022_t": 666,
+      "ulov_2022_t": 666,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Lignja i lignjun",
+      "razina": "vrsta",
+      "nadredena_skupina": "Glavonošci",
+      "ukupno_2018_t": 215,
+      "ukupno_2019_t": 287,
+      "ukupno_2020_t": 331,
+      "ukupno_2021_t": 228,
+      "ukupno_2022_t": 244,
+      "ulov_2022_t": 244,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Sipa",
+      "razina": "vrsta",
+      "nadredena_skupina": "Glavonošci",
+      "ukupno_2018_t": 92,
+      "ukupno_2019_t": 162,
+      "ukupno_2020_t": 168,
+      "ukupno_2021_t": 130,
+      "ukupno_2022_t": 137,
+      "ulov_2022_t": 137,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Hobotnica",
+      "razina": "vrsta",
+      "nadredena_skupina": "Glavonošci",
+      "ukupno_2018_t": 108,
+      "ukupno_2019_t": 91,
+      "ukupno_2020_t": 103,
+      "ukupno_2021_t": 91,
+      "ukupno_2022_t": 98,
+      "ulov_2022_t": 98,
+      "uzgoj_2022_t": 0
+    },
+    {
+      "kategorija": "Muzgavci i ostali glavonošci",
+      "razina": "vrsta",
+      "nadredena_skupina": "Glavonošci",
+      "ukupno_2018_t": 331,
+      "ukupno_2019_t": 248,
+      "ukupno_2020_t": 330,
+      "ukupno_2021_t": 207,
+      "ukupno_2022_t": 187,
+      "ulov_2022_t": 187,
+      "uzgoj_2022_t": 0
+    }
+  ],
+  "meta": {
+    "title": "Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022. - Free Download",
+    "description": "Proizvodnja (ulov i uzgoj) morske ribe, rakova, školjkaša i glavonožaca u Republici Hrvatskoj po vrstama, u tonama, 2018.–2022., s podjelom na ulov i uzgoj za 2022. Izvor: Državni zavod za statistiku (tablica AG_MR1.2). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022. | ListBase",
+    "seo_description": "Download Ulov i uzgoj morske ribe i plodova mora u Hrvatskoj 2018.–2022. — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/"
+    ]
+  }
+}
