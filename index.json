@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-07T02:26:07.994Z",
-  "total_datasets": 553,
-  "total_records": 836167,
+  "generated": "2026-12-08T02:28:45.880Z",
+  "total_datasets": 554,
+  "total_records": 836274,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -12364,6 +12364,32 @@
         "xlsx": {
           "name": "hr-biolozi_HR.xlsx",
           "size": 7330
+        }
+      }
+    },
+    {
+      "id": "hr-dobitnici-drzavne-nagrade-za-znanost",
+      "name": "Dobitnici Državne nagrade za znanost",
+      "category": "science",
+      "record_count": 107,
+      "columns": [
+        "godina",
+        "vrsta_nagrade",
+        "znanstveno_podrucje",
+        "dobitnik",
+        "titula"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak:Dobitnici_Državne_nagrade_za_znanost",
+      "updated": "2026-12",
+      "size": 24925,
+      "files": {
+        "csv": {
+          "name": "hr-dobitnici-drzavne-nagrade-za-znanost_HR.csv",
+          "size": 10414
+        },
+        "xlsx": {
+          "name": "hr-dobitnici-drzavne-nagrade-za-znanost_HR.xlsx",
+          "size": 10244
         }
       }
     },

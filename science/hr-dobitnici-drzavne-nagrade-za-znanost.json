@@ -1,0 +1,800 @@
+{
+  "id": "hr-dobitnici-drzavne-nagrade-za-znanost",
+  "name": "Dobitnici Državne nagrade za znanost",
+  "title": "Dobitnici Državne nagrade za znanost",
+  "description": "Dobitnici Državne nagrade za znanost Republike Hrvatske (nagrada za životno djelo, godišnja nagrada, nagrada za popularizaciju i nagrada znanstvenim novacima) po godini i znanstvenom području, prema popisu na hrvatskoj Wikipediji (pretežno 1996.–2011.).",
+  "category": "science",
+  "source": "https://hr.wikipedia.org/wiki/Dodatak:Dobitnici_Državne_nagrade_za_znanost",
+  "source_url": "https://hr.wikipedia.org/wiki/Dodatak:Dobitnici_Državne_nagrade_za_znanost",
+  "updated": "2026-12",
+  "record_count": 107,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "vrsta_nagrade",
+      "label": "Vrsta Nagrade",
+      "type": "string"
+    },
+    {
+      "key": "znanstveno_podrucje",
+      "label": "Znanstveno Podrucje",
+      "type": "string"
+    },
+    {
+      "key": "dobitnik",
+      "label": "Dobitnik",
+      "type": "string"
+    },
+    {
+      "key": "titula",
+      "label": "Titula",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 1996,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Marko Branica",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 1997,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Dina Keglević",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 1998,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Jakob Pamić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 1999,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Boris Kamenar",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2000,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Boran Leontić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2001,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Vladimir Devide",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2002,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Nenad Trinajstić",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2004,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Željko Kućan",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2005,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Svetozar Kurepa",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2006,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Leo Klasinc",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2007,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Ivo Šlaus",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2008,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Zvonimir Maksić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Stjepan Gamulin",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Biserka Kojić-Prodić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Vitomir Šunjić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Ivica Kostović",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Predrag Keros",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Filip Čulo",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Ivo Senjanović",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Ognjen Bonacci",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Elso Kuljanić",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Ferdo Bašić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Branimir Prpić",
+      "titula": "prof. dr. sc. dr. h. c."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Bogdan Cvjetković",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Ratko Zelenika",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Davorin Rudolf",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2023,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Nada Zgrabljić Rotar",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "August Kovačec",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Duško Kečkemet",
+      "titula": "prof. dr. sc. dr. h. c."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Nagrada za životno djelo",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Anica Nazor",
+      "titula": "akademkinja"
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Dražen Adamović",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Adam Benović",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Hrvoje Buljan",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Nevenko Bilić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Kristian Vlahoviček",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Zoran Vondraček",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Tomislav Domazet-Lošo",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Hrvoje Šikić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Bruno Baršić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Siniša Volarević",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Asja Čelebić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Marijan Klarica",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Nives Pećina-Šlaus",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Miloš Judaš",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Ivona Mladineo",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Zrinka Tarle",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Hrvoje Ivanković",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Andrej Uchytil",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Zrinka Barišić Marenić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Emir Kahrović",
+      "titula": ""
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Vilko Žiljak",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Klaudio Pap",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Ivana Žiljak Stanimirović",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Jana Žiljak Vujić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Hrvoje Kušić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Ivan Petrović",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Duška Ćurić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Gordana Kralik",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Jagoda Šušković",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Draženka Komes",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Kata Galić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Daslav Hranueli",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2005,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Mirjana Kasapović",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Marija Geiger",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Neven Hrvatić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Mirjana Kasapović",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Goran Marković",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Josip Mikulić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Darko Prebežac",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Jasna Galjer",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Petar Šimunović",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Tamara Tvrtković",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Amir Kapetanović",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Dragica Malić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Kristina Štrkalj Despot",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Mario Šlaus",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Hrvoje Gračanin",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Milena Žic-Fuchs",
+      "titula": "akademkinja"
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za znanost",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Predrag Marković",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Franka Miriam Brueckler",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Željka Fuchs",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Goran Šimić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Saša Ostojić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Veljko Đorđević",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Josip Marušić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Zlatko Karač",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Đuro Senčić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Drago Šubarić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Verica Dragović-Uzelac",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Nives Opačić",
+      "titula": "mr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Josip Bratulić",
+      "titula": "akademik"
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada za popularizaciju i promidžbu znanosti",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Damir Agičić",
+      "titula": "prof. dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Jadranka Šepić",
+      "titula": ""
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Filip Najman",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "prirodnih znanosti",
+      "dobitnik": "Marija Brgles",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Morana Jaganjac",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Toni Brešković",
+      "titula": ""
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biomedicinskih znanosti",
+      "dobitnik": "Marina Babić Čač",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Tomaž Beriša",
+      "titula": ""
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Vedran Podobnik",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "tehničkih znanosti",
+      "dobitnik": "Dino Lovrić",
+      "titula": ""
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Ivana Novak",
+      "titula": ""
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Tanja Šegvić Bubić",
+      "titula": ""
+    },
+    {
+      "godina": 2011,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "biotehničkih znanosti",
+      "dobitnik": "Stela Jokić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Željko Pedišić",
+      "titula": ""
+    },
+    {
+      "godina": 2010,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "društvenih znanosti",
+      "dobitnik": "Emilia Mišćenić",
+      "titula": "dr. sc."
+    },
+    {
+      "godina": 2009,
+      "vrsta_nagrade": "Godišnja nagrada znanstvenim novacima",
+      "znanstveno_podrucje": "humanističkih znanosti",
+      "dobitnik": "Maša Kolanović",
+      "titula": "dr. sc."
+    }
+  ],
+  "meta": {
+    "title": "Dobitnici Državne nagrade za znanost - Free Download",
+    "description": "Dobitnici Državne nagrade za znanost Republike Hrvatske (nagrada za životno djelo, godišnja nagrada, nagrada za popularizaciju i nagrada znanstvenim novacima) po godini i znanstvenom području, prema popisu na hrvatskoj Wikipediji (pretežno 1996.–2011.). Contains 107 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dobitnici Državne nagrade za znanost | ListBase",
+    "seo_description": "Download Dobitnici Državne nagrade za znanost — 107 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 107 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Dodatak:Dobitnici_Državne_nagrade_za_znanost"
+    ]
+  }
+}
