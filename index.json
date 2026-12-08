@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-08T02:28:45.880Z",
-  "total_datasets": 554,
-  "total_records": 836274,
+  "generated": "2026-12-08T02:28:55.849Z",
+  "total_datasets": 555,
+  "total_records": 836298,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -2838,6 +2838,36 @@
         "xlsx": {
           "name": "hr-novcanice-kune_HR.xlsx",
           "size": 7779
+        }
+      }
+    },
+    {
+      "id": "hr-porezni-prihodi-opce-drzave-godisnje",
+      "name": "Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025.",
+      "category": "finance",
+      "record_count": 24,
+      "columns": [
+        "godina",
+        "ukupno_porezni_prihodi",
+        "pdv",
+        "trosarine_i_porez_na_potrosnju",
+        "porez_na_dohodak",
+        "porez_na_dobit",
+        "ostali_porezi_na_proizvodnju",
+        "porezi_na_kapital",
+        "neto_socijalni_doprinosi"
+      ],
+      "source": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+      "updated": "2026-12",
+      "size": 10675,
+      "files": {
+        "csv": {
+          "name": "hr-porezni-prihodi-opce-drzave-godisnje_HR.csv",
+          "size": 2176
+        },
+        "xlsx": {
+          "name": "hr-porezni-prihodi-opce-drzave-godisnje_HR.xlsx",
+          "size": 8465
         }
       }
     },

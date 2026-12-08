@@ -1,0 +1,335 @@
+{
+  "id": "hr-porezni-prihodi-opce-drzave-godisnje",
+  "name": "Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025.",
+  "title": "Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025.",
+  "description": "Godišnji porezni prihodi opće države Republike Hrvatske (uključujući institucije EU) po glavnim vrstama poreza – PDV, trošarine, porez na dohodak, porez na dobit – te neto socijalni doprinosi, u milijunima eura. Izvor: DZS, tablica ME_T09.",
+  "category": "finance",
+  "source": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+  "source_url": "https://web.dzs.hr/PXWeb/pxweb/hr/",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "ukupno_porezni_prihodi",
+      "label": "Ukupno Porezni Prihodi",
+      "type": "number"
+    },
+    {
+      "key": "pdv",
+      "label": "Pdv",
+      "type": "number"
+    },
+    {
+      "key": "trosarine_i_porez_na_potrosnju",
+      "label": "Trosarine I Porez Na Potrosnju",
+      "type": "number"
+    },
+    {
+      "key": "porez_na_dohodak",
+      "label": "Porez Na Dohodak",
+      "type": "number"
+    },
+    {
+      "key": "porez_na_dobit",
+      "label": "Porez Na Dobit",
+      "type": "number"
+    },
+    {
+      "key": "ostali_porezi_na_proizvodnju",
+      "label": "Ostali Porezi Na Proizvodnju",
+      "type": "number"
+    },
+    {
+      "key": "porezi_na_kapital",
+      "label": "Porezi Na Kapital",
+      "type": "number"
+    },
+    {
+      "key": "neto_socijalni_doprinosi",
+      "label": "Neto Socijalni Doprinosi",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 2002,
+      "ukupno_porezni_prihodi": 7402.12,
+      "pdv": 3444.1,
+      "trosarine_i_porez_na_potrosnju": 1309.22,
+      "porez_na_dohodak": 1065.79,
+      "porez_na_dobit": 510.11,
+      "ostali_porezi_na_proizvodnju": 372.31,
+      "porezi_na_kapital": 0.26,
+      "neto_socijalni_doprinosi": 3344.62
+    },
+    {
+      "godina": 2003,
+      "ukupno_porezni_prihodi": 8005.66,
+      "pdv": 3759.34,
+      "trosarine_i_porez_na_potrosnju": 1403.52,
+      "porez_na_dohodak": 1120.18,
+      "porez_na_dobit": 596.18,
+      "ostali_porezi_na_proizvodnju": 402.99,
+      "porezi_na_kapital": 0.25,
+      "neto_socijalni_doprinosi": 3639.87
+    },
+    {
+      "godina": 2004,
+      "ukupno_porezni_prihodi": 8413.69,
+      "pdv": 3957.03,
+      "trosarine_i_porez_na_potrosnju": 1421.07,
+      "porez_na_dohodak": 1228.83,
+      "porez_na_dobit": 608.9,
+      "ostali_porezi_na_proizvodnju": 432.97,
+      "porezi_na_kapital": 0.3,
+      "neto_socijalni_doprinosi": 3912.35
+    },
+    {
+      "godina": 2005,
+      "ukupno_porezni_prihodi": 9048.5,
+      "pdv": 4285.45,
+      "trosarine_i_porez_na_potrosnju": 1464.02,
+      "porez_na_dohodak": 1231.74,
+      "porez_na_dobit": 818.01,
+      "ostali_porezi_na_proizvodnju": 451.74,
+      "porezi_na_kapital": 0.36,
+      "neto_socijalni_doprinosi": 4172.56
+    },
+    {
+      "godina": 2006,
+      "ukupno_porezni_prihodi": 10201.64,
+      "pdv": 4691.17,
+      "trosarine_i_porez_na_potrosnju": 1612.84,
+      "porez_na_dohodak": 1396.68,
+      "porez_na_dobit": 1084.84,
+      "ostali_porezi_na_proizvodnju": 510.95,
+      "porezi_na_kapital": 0.36,
+      "neto_socijalni_doprinosi": 4527.94
+    },
+    {
+      "godina": 2007,
+      "ukupno_porezni_prihodi": 11283.27,
+      "pdv": 5015.55,
+      "trosarine_i_porez_na_potrosnju": 1731.72,
+      "porez_na_dohodak": 1652.46,
+      "porez_na_dobit": 1287.27,
+      "ostali_porezi_na_proizvodnju": 589.02,
+      "porezi_na_kapital": 0.38,
+      "neto_socijalni_doprinosi": 5059.43
+    },
+    {
+      "godina": 2008,
+      "ukupno_porezni_prihodi": 12057.86,
+      "pdv": 5471.89,
+      "trosarine_i_porez_na_potrosnju": 1759.39,
+      "porez_na_dohodak": 1745.88,
+      "porez_na_dobit": 1335.48,
+      "ostali_porezi_na_proizvodnju": 637.06,
+      "porezi_na_kapital": 0.53,
+      "neto_socijalni_doprinosi": 5456.47
+    },
+    {
+      "godina": 2009,
+      "ukupno_porezni_prihodi": 11151.63,
+      "pdv": 4935.7,
+      "trosarine_i_porez_na_potrosnju": 1589.55,
+      "porez_na_dohodak": 1685.34,
+      "porez_na_dobit": 1122.7,
+      "ostali_porezi_na_proizvodnju": 633.79,
+      "porezi_na_kapital": 0.68,
+      "neto_socijalni_doprinosi": 5325.57
+    },
+    {
+      "godina": 2010,
+      "ukupno_porezni_prihodi": 10952.01,
+      "pdv": 4993.48,
+      "trosarine_i_porez_na_potrosnju": 1711.46,
+      "porez_na_dohodak": 1516.59,
+      "porez_na_dobit": 842.36,
+      "ostali_porezi_na_proizvodnju": 610.77,
+      "porezi_na_kapital": 0.53,
+      "neto_socijalni_doprinosi": 5215.17
+    },
+    {
+      "godina": 2011,
+      "ukupno_porezni_prihodi": 10920.7,
+      "pdv": 5008.07,
+      "trosarine_i_porez_na_potrosnju": 1602.5,
+      "porez_na_dohodak": 1507.46,
+      "porez_na_dobit": 1027.38,
+      "ostali_porezi_na_proizvodnju": 656.68,
+      "porezi_na_kapital": 1.08,
+      "neto_socijalni_doprinosi": 5253.93
+    },
+    {
+      "godina": 2012,
+      "ukupno_porezni_prihodi": 11171.91,
+      "pdv": 5397.48,
+      "trosarine_i_porez_na_potrosnju": 1584.11,
+      "porez_na_dohodak": 1599.14,
+      "porez_na_dobit": 877.36,
+      "ostali_porezi_na_proizvodnju": 651.43,
+      "porezi_na_kapital": 1.06,
+      "neto_socijalni_doprinosi": 5098.5
+    },
+    {
+      "godina": 2013,
+      "ukupno_porezni_prihodi": 11600.61,
+      "pdv": 5540.08,
+      "trosarine_i_porez_na_potrosnju": 1749.59,
+      "porez_na_dohodak": 1753.28,
+      "porez_na_dobit": 894.31,
+      "ostali_porezi_na_proizvodnju": 663.95,
+      "porezi_na_kapital": 1.12,
+      "neto_socijalni_doprinosi": 5017.76
+    },
+    {
+      "godina": 2014,
+      "ukupno_porezni_prihodi": 11468.88,
+      "pdv": 5529.69,
+      "trosarine_i_porez_na_potrosnju": 1857.33,
+      "porez_na_dohodak": 1698.7,
+      "porez_na_dobit": 774.99,
+      "ostali_porezi_na_proizvodnju": 678.75,
+      "porezi_na_kapital": 1.57,
+      "neto_socijalni_doprinosi": 5215.13
+    },
+    {
+      "godina": 2015,
+      "ukupno_porezni_prihodi": 12023.44,
+      "pdv": 5758.44,
+      "trosarine_i_porez_na_potrosnju": 2049.72,
+      "porez_na_dohodak": 1597.8,
+      "porez_na_dobit": 844.46,
+      "ostali_porezi_na_proizvodnju": 794.42,
+      "porezi_na_kapital": 1.38,
+      "neto_socijalni_doprinosi": 5350.63
+    },
+    {
+      "godina": 2016,
+      "ukupno_porezni_prihodi": 12695.41,
+      "pdv": 5991.47,
+      "trosarine_i_porez_na_potrosnju": 2159.72,
+      "porez_na_dohodak": 1694.25,
+      "porez_na_dobit": 1027.96,
+      "ostali_porezi_na_proizvodnju": 818.94,
+      "porezi_na_kapital": 1.88,
+      "neto_socijalni_doprinosi": 5459.69
+    },
+    {
+      "godina": 2017,
+      "ukupno_porezni_prihodi": 13212.86,
+      "pdv": 6404,
+      "trosarine_i_porez_na_potrosnju": 2264.78,
+      "porez_na_dohodak": 1605.66,
+      "porez_na_dobit": 1123.11,
+      "ostali_porezi_na_proizvodnju": 806.04,
+      "porezi_na_kapital": 1.1,
+      "neto_socijalni_doprinosi": 5694.89
+    },
+    {
+      "godina": 2018,
+      "ukupno_porezni_prihodi": 14149.65,
+      "pdv": 6841.29,
+      "trosarine_i_porez_na_potrosnju": 2458.46,
+      "porez_na_dohodak": 1803.15,
+      "porez_na_dobit": 1161.06,
+      "ostali_porezi_na_proizvodnju": 843.5,
+      "porezi_na_kapital": 1.12,
+      "neto_socijalni_doprinosi": 5958.8
+    },
+    {
+      "godina": 2019,
+      "ukupno_porezni_prihodi": 15022.27,
+      "pdv": 7304.48,
+      "trosarine_i_porez_na_potrosnju": 2517.66,
+      "porez_na_dohodak": 1942.39,
+      "porez_na_dobit": 1260.97,
+      "ostali_porezi_na_proizvodnju": 931.69,
+      "porezi_na_kapital": 1.65,
+      "neto_socijalni_doprinosi": 6193.44
+    },
+    {
+      "godina": 2020,
+      "ukupno_porezni_prihodi": 13320.71,
+      "pdv": 6322.18,
+      "trosarine_i_porez_na_potrosnju": 2238.43,
+      "porez_na_dohodak": 1809.15,
+      "porez_na_dobit": 1141.76,
+      "ostali_porezi_na_proizvodnju": 880.3,
+      "porezi_na_kapital": 1.17,
+      "neto_socijalni_doprinosi": 5860.85
+    },
+    {
+      "godina": 2021,
+      "ukupno_porezni_prihodi": 15067.94,
+      "pdv": 7647.34,
+      "trosarine_i_porez_na_potrosnju": 2555.29,
+      "porez_na_dohodak": 1725.36,
+      "porez_na_dobit": 1258.96,
+      "ostali_porezi_na_proizvodnju": 845.03,
+      "porezi_na_kapital": 1.44,
+      "neto_socijalni_doprinosi": 6485.87
+    },
+    {
+      "godina": 2022,
+      "ukupno_porezni_prihodi": 17994.94,
+      "pdv": 8895.28,
+      "trosarine_i_porez_na_potrosnju": 2607.99,
+      "porez_na_dohodak": 2136.05,
+      "porez_na_dobit": 2190.83,
+      "ostali_porezi_na_proizvodnju": 940.87,
+      "porezi_na_kapital": 1.74,
+      "neto_socijalni_doprinosi": 7314.82
+    },
+    {
+      "godina": 2023,
+      "ukupno_porezni_prihodi": 20820.17,
+      "pdv": 10491.73,
+      "trosarine_i_porez_na_potrosnju": 2865.12,
+      "porez_na_dohodak": 2766,
+      "porez_na_dobit": 2297.61,
+      "ostali_porezi_na_proizvodnju": 1064.72,
+      "porezi_na_kapital": 1.76,
+      "neto_socijalni_doprinosi": 8371.13
+    },
+    {
+      "godina": 2024,
+      "ukupno_porezni_prihodi": 23325.85,
+      "pdv": 11454.32,
+      "trosarine_i_porez_na_potrosnju": 3239.01,
+      "porez_na_dohodak": 3388.33,
+      "porez_na_dobit": 2677.53,
+      "ostali_porezi_na_proizvodnju": 1093.62,
+      "porezi_na_kapital": 2.76,
+      "neto_socijalni_doprinosi": 9835.1
+    },
+    {
+      "godina": 2025,
+      "ukupno_porezni_prihodi": 25204.04,
+      "pdv": 12458.87,
+      "trosarine_i_porez_na_potrosnju": 3536.21,
+      "porez_na_dohodak": 3864.48,
+      "porez_na_dobit": 2712.44,
+      "ostali_porezi_na_proizvodnju": 1102.87,
+      "porezi_na_kapital": 1.9,
+      "neto_socijalni_doprinosi": 11354.57
+    }
+  ],
+  "meta": {
+    "title": "Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025. - Free Download",
+    "description": "Godišnji porezni prihodi opće države Republike Hrvatske (uključujući institucije EU) po glavnim vrstama poreza – PDV, trošarine, porez na dohodak, porez na dobit – te neto socijalni doprinosi, u milijunima eura. Izvor: DZS, tablica ME_T09. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025. | ListBase",
+    "seo_description": "Download Porezni prihodi i socijalni doprinosi opće države u Hrvatskoj 2002.–2025. — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/PXWeb/pxweb/hr/"
+    ]
+  }
+}
