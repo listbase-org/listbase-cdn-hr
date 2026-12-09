@@ -1,0 +1,1328 @@
+{
+  "id": "hr-okrivljeni-za-prekrsaje-po-vrsti-2025",
+  "name": "Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025.",
+  "title": "Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025.",
+  "description": "Broj okrivljenih punoljetnih osoba u prekršajnim postupcima u Republici Hrvatskoj u 2025. prema klasifikaciji prekršaja (javni red i mir, promet, carine itd.), s brojem žena, osoba proglašenih krivima i osoba koje nisu proglašene krivima. Izvor: Državni zavod za statistiku, tablica T.07.01.",
+  "category": "law",
+  "source": "https://podaci.dzs.hr/",
+  "source_url": "https://podaci.dzs.hr/",
+  "updated": "2026-12",
+  "record_count": 159,
+  "columns": [
+    {
+      "key": "podrucje",
+      "label": "Podrucje",
+      "type": "string"
+    },
+    {
+      "key": "prekrsaj",
+      "label": "Prekrsaj",
+      "type": "string"
+    },
+    {
+      "key": "okrivljeni_ukupno",
+      "label": "Okrivljeni Ukupno",
+      "type": "number"
+    },
+    {
+      "key": "okrivljene_zene",
+      "label": "Okrivljene Zene",
+      "type": "number"
+    },
+    {
+      "key": "proglaseni_krivima",
+      "label": "Proglaseni Krivima",
+      "type": "number"
+    },
+    {
+      "key": "nisu_proglaseni_krivima",
+      "label": "Nisu Proglaseni Krivima",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Vrijeđanje ili omalovažavanje moralnih osjećaja građana",
+      "okrivljeni_ukupno": 114,
+      "okrivljene_zene": 14,
+      "proglaseni_krivima": 91,
+      "nisu_proglaseni_krivima": 23
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Vrijeđanje državnih tijela ili službene osobe",
+      "okrivljeni_ukupno": 1394,
+      "okrivljene_zene": 193,
+      "proglaseni_krivima": 1261,
+      "nisu_proglaseni_krivima": 133
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Izmišljanje ili širenje vijesti kojima se remeti mir i spokojnost građana",
+      "okrivljeni_ukupno": 9,
+      "okrivljene_zene": 3,
+      "proglaseni_krivima": 6,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Naročito drsko ili nepristojno ponašanje",
+      "okrivljeni_ukupno": 2281,
+      "okrivljene_zene": 227,
+      "proglaseni_krivima": 1768,
+      "nisu_proglaseni_krivima": 513
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Svađa, vika ili nepristojno ponašanje",
+      "okrivljeni_ukupno": 7085,
+      "okrivljene_zene": 1365,
+      "proglaseni_krivima": 4983,
+      "nisu_proglaseni_krivima": 2102
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Narušavanje kućnog reda i mira",
+      "okrivljeni_ukupno": 7,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 6,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Tučnjave",
+      "okrivljeni_ukupno": 19,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 6,
+      "nisu_proglaseni_krivima": 13
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Izvođenje ili reproduciranje pjesama, skladbi, tekstova ili nošenje i isticanje simbola i sl.",
+      "okrivljeni_ukupno": 39,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 35,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Neovlašteno pucanje iz vatrenog oružja, paljenje raketa, petardi i sl.",
+      "okrivljeni_ukupno": 123,
+      "okrivljene_zene": 11,
+      "proglaseni_krivima": 113,
+      "nisu_proglaseni_krivima": 10
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Skitnja ili prosjačenje",
+      "okrivljeni_ukupno": 369,
+      "okrivljene_zene": 99,
+      "proglaseni_krivima": 342,
+      "nisu_proglaseni_krivima": 27
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Davanje alkoholnih pića pijanoj osobi ili maloljetniku",
+      "okrivljeni_ukupno": 43,
+      "okrivljene_zene": 31,
+      "proglaseni_krivima": 27,
+      "nisu_proglaseni_krivima": 16
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Prostitucija, podvođenje ili ustupanje prostorija radi obavljanja prostitucije",
+      "okrivljeni_ukupno": 24,
+      "okrivljene_zene": 23,
+      "proglaseni_krivima": 20,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Odavanje pijančevanju na javnom mjestu",
+      "okrivljeni_ukupno": 57,
+      "okrivljene_zene": 7,
+      "proglaseni_krivima": 31,
+      "nisu_proglaseni_krivima": 26
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Nasilničko ponašanje u obitelji",
+      "okrivljeni_ukupno": 7087,
+      "okrivljene_zene": 1675,
+      "proglaseni_krivima": 5317,
+      "nisu_proglaseni_krivima": 1770
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Poticanje djeteta ili štićenika na vršenje prekršaja",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Nepostupanje po zaštitnoj mjeri udaljenja s područja grada, općine ili županije",
+      "okrivljeni_ukupno": 47,
+      "okrivljene_zene": 10,
+      "proglaseni_krivima": 46,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Lažno predstavljanje",
+      "okrivljeni_ukupno": 30,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 27,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Zlouporaba opojnih droga",
+      "okrivljeni_ukupno": 3913,
+      "okrivljene_zene": 371,
+      "proglaseni_krivima": 3622,
+      "nisu_proglaseni_krivima": 291
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o sprječavanju nereda na športskim natjecanjima",
+      "okrivljeni_ukupno": 663,
+      "okrivljene_zene": 5,
+      "proglaseni_krivima": 572,
+      "nisu_proglaseni_krivima": 91
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o suzbijanju diskriminacije",
+      "okrivljeni_ukupno": 102,
+      "okrivljene_zene": 16,
+      "proglaseni_krivima": 55,
+      "nisu_proglaseni_krivima": 47
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o nadzoru i držanju životinja te zlostavljanja životinja na javnom mjestu",
+      "okrivljeni_ukupno": 478,
+      "okrivljene_zene": 184,
+      "proglaseni_krivima": 348,
+      "nisu_proglaseni_krivima": 130
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o zaštiti od požara",
+      "okrivljeni_ukupno": 143,
+      "okrivljene_zene": 37,
+      "proglaseni_krivima": 127,
+      "nisu_proglaseni_krivima": 16
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o prometu, smještaju i prijevozu opasnih materijala",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o oružju",
+      "okrivljeni_ukupno": 1065,
+      "okrivljene_zene": 51,
+      "proglaseni_krivima": 830,
+      "nisu_proglaseni_krivima": 235
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o javnom okupljanju",
+      "okrivljeni_ukupno": 30,
+      "okrivljene_zene": 3,
+      "proglaseni_krivima": 22,
+      "nisu_proglaseni_krivima": 8
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o prelaženju preko državne granice i kretanju u graničnom pojasu",
+      "okrivljeni_ukupno": 62,
+      "okrivljene_zene": 9,
+      "proglaseni_krivima": 49,
+      "nisu_proglaseni_krivima": 13
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o prebivalištu, boravištu i osobnim iskaznicama",
+      "okrivljeni_ukupno": 161,
+      "okrivljene_zene": 53,
+      "proglaseni_krivima": 80,
+      "nisu_proglaseni_krivima": 81
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o putnim ispravama hrvatskih državljana",
+      "okrivljeni_ukupno": 9,
+      "okrivljene_zene": 8,
+      "proglaseni_krivima": 9,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o kretanju i boravku stranaca",
+      "okrivljeni_ukupno": 130,
+      "okrivljene_zene": 20,
+      "proglaseni_krivima": 77,
+      "nisu_proglaseni_krivima": 53
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa iz Zakona o eksplozivnim tvarima",
+      "okrivljeni_ukupno": 8,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 4,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o obrani",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o ravnopravnosti spolova",
+      "okrivljeni_ukupno": 28,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 20,
+      "nisu_proglaseni_krivima": 8
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o strancima",
+      "okrivljeni_ukupno": 324,
+      "okrivljene_zene": 30,
+      "proglaseni_krivima": 170,
+      "nisu_proglaseni_krivima": 154
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Povreda propisa o nadzoru državne granice",
+      "okrivljeni_ukupno": 9,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 8,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Javni red i mir i javna sigurnost",
+      "prekrsaj": "Ostale povrede propisa s područja javnog reda i mira i javne sigurnosti",
+      "okrivljeni_ukupno": 217,
+      "okrivljene_zene": 51,
+      "proglaseni_krivima": 83,
+      "nisu_proglaseni_krivima": 134
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o korištenju registarskih, odnosno pokusnih pločica",
+      "okrivljeni_ukupno": 39,
+      "okrivljene_zene": 5,
+      "proglaseni_krivima": 32,
+      "nisu_proglaseni_krivima": 7
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisna brzina",
+      "okrivljeni_ukupno": 8452,
+      "okrivljene_zene": 1805,
+      "proglaseni_krivima": 7379,
+      "nisu_proglaseni_krivima": 1073
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisno pretjecanje",
+      "okrivljeni_ukupno": 485,
+      "okrivljene_zene": 57,
+      "proglaseni_krivima": 411,
+      "nisu_proglaseni_krivima": 74
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepoštivanje prednosti prolaska",
+      "okrivljeni_ukupno": 1319,
+      "okrivljene_zene": 427,
+      "proglaseni_krivima": 1200,
+      "nisu_proglaseni_krivima": 119
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisno uključivanje u promet",
+      "okrivljeni_ukupno": 136,
+      "okrivljene_zene": 38,
+      "proglaseni_krivima": 95,
+      "nisu_proglaseni_krivima": 41
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisne radnje u prometu",
+      "okrivljeni_ukupno": 2948,
+      "okrivljene_zene": 623,
+      "proglaseni_krivima": 2430,
+      "nisu_proglaseni_krivima": 518
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisno zaustavljanje ili parkiranje",
+      "okrivljeni_ukupno": 1517,
+      "okrivljene_zene": 387,
+      "proglaseni_krivima": 656,
+      "nisu_proglaseni_krivima": 861
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Neupotreba ili nepropisna upotreba svjetla",
+      "okrivljeni_ukupno": 26,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 20,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Upravljanje vozilom pod djelovanjem alkohola ili drugih omamljujućih sredstava",
+      "okrivljeni_ukupno": 14539,
+      "okrivljene_zene": 1123,
+      "proglaseni_krivima": 14225,
+      "nisu_proglaseni_krivima": 314
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Odbijanje osobe da se podvrgne ispitivanju postojanja djelovanja alkohola, droge ili lijeka",
+      "okrivljeni_ukupno": 2212,
+      "okrivljene_zene": 134,
+      "proglaseni_krivima": 2109,
+      "nisu_proglaseni_krivima": 103
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Upravljenje vozilom dok je vozačka dozvola oduzeta ili zadržana, odnosno dok je vozač isključen iz prometa",
+      "okrivljeni_ukupno": 3000,
+      "okrivljene_zene": 157,
+      "proglaseni_krivima": 2659,
+      "nisu_proglaseni_krivima": 341
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Vožnja bez izdane vozačke dozvole",
+      "okrivljeni_ukupno": 3021,
+      "okrivljene_zene": 206,
+      "proglaseni_krivima": 2861,
+      "nisu_proglaseni_krivima": 160
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nenošenje vozačkih isprava u tijeku vožnje",
+      "okrivljeni_ukupno": 482,
+      "okrivljene_zene": 111,
+      "proglaseni_krivima": 279,
+      "nisu_proglaseni_krivima": 203
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Vožnja tehnički neispravnim vozilom",
+      "okrivljeni_ukupno": 333,
+      "okrivljene_zene": 27,
+      "proglaseni_krivima": 231,
+      "nisu_proglaseni_krivima": 102
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Vožnja neregistriranim vozilom",
+      "okrivljeni_ukupno": 820,
+      "okrivljene_zene": 117,
+      "proglaseni_krivima": 703,
+      "nisu_proglaseni_krivima": 117
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepostupanje prema nalogu službene osobe koja obavlja kontrolu i reguliranje prometa",
+      "okrivljeni_ukupno": 307,
+      "okrivljene_zene": 24,
+      "proglaseni_krivima": 231,
+      "nisu_proglaseni_krivima": 76
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nezaustavljanje na znak crvenog svjetla",
+      "okrivljeni_ukupno": 2151,
+      "okrivljene_zene": 508,
+      "proglaseni_krivima": 1777,
+      "nisu_proglaseni_krivima": 374
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisna vuča vozila",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisno smještanje tereta i nepropisno opterećenje vozila",
+      "okrivljeni_ukupno": 153,
+      "okrivljene_zene": 6,
+      "proglaseni_krivima": 105,
+      "nisu_proglaseni_krivima": 48
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nepropisno gonjenje stoke na cesti ili upravljanje zaprežnim vozilom",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o postavljanju, održavanju i uklanjanju prometnih znakova",
+      "okrivljeni_ukupno": 24,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 10,
+      "nisu_proglaseni_krivima": 14
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o obuci vozača",
+      "okrivljeni_ukupno": 22,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 16,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o trajanju i uvjetima rada vozača",
+      "okrivljeni_ukupno": 108,
+      "okrivljene_zene": 6,
+      "proglaseni_krivima": 66,
+      "nisu_proglaseni_krivima": 42
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Propust dužnosti skrbi nad maloljetnikom koji ima za posljedicu činjenje prekršaja iz propisa sigurnosti prometa na cestama",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Nenošenje kacige u tijeku vožnje",
+      "okrivljeni_ukupno": 137,
+      "okrivljene_zene": 6,
+      "proglaseni_krivima": 92,
+      "nisu_proglaseni_krivima": 45
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o obveznom osiguranju u prometu",
+      "okrivljeni_ukupno": 821,
+      "okrivljene_zene": 187,
+      "proglaseni_krivima": 564,
+      "nisu_proglaseni_krivima": 257
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o kretanju pješaka u prometu",
+      "okrivljeni_ukupno": 32,
+      "okrivljene_zene": 17,
+      "proglaseni_krivima": 22,
+      "nisu_proglaseni_krivima": 10
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o korištenju mobitela u tijeku vožnje",
+      "okrivljeni_ukupno": 588,
+      "okrivljene_zene": 101,
+      "proglaseni_krivima": 416,
+      "nisu_proglaseni_krivima": 172
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o korištenju pojasa u tijeku vožnje",
+      "okrivljeni_ukupno": 854,
+      "okrivljene_zene": 122,
+      "proglaseni_krivima": 639,
+      "nisu_proglaseni_krivima": 215
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o pridržavanju ograničenja, zabrana ili obveza izraženih postavljenim prometnim znacima",
+      "okrivljeni_ukupno": 869,
+      "okrivljene_zene": 152,
+      "proglaseni_krivima": 537,
+      "nisu_proglaseni_krivima": 332
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o napuštanju mjesta prometne nezgode s materijalnom štetom",
+      "okrivljeni_ukupno": 1803,
+      "okrivljene_zene": 422,
+      "proglaseni_krivima": 1623,
+      "nisu_proglaseni_krivima": 180
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o napuštanju mjesta prometne nezgode s ozlijeđenim osobama",
+      "okrivljeni_ukupno": 93,
+      "okrivljene_zene": 22,
+      "proglaseni_krivima": 73,
+      "nisu_proglaseni_krivima": 20
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o ne dostavljanju podataka o osobi koja je upravljala vozilom",
+      "okrivljeni_ukupno": 6725,
+      "okrivljene_zene": 2047,
+      "proglaseni_krivima": 3500,
+      "nisu_proglaseni_krivima": 3225
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Povreda propisa o obvezi držanja razmaka",
+      "okrivljeni_ukupno": 156,
+      "okrivljene_zene": 40,
+      "proglaseni_krivima": 117,
+      "nisu_proglaseni_krivima": 39
+    },
+    {
+      "podrucje": "Sigurnost prometa na cestama",
+      "prekrsaj": "Druge povrede propisa s područja sigurnosti prometa na cestama",
+      "okrivljeni_ukupno": 947,
+      "okrivljene_zene": 191,
+      "proglaseni_krivima": 512,
+      "nisu_proglaseni_krivima": 435
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o iskorištavanju poljoprivrednog zemljišta",
+      "okrivljeni_ukupno": 78,
+      "okrivljene_zene": 17,
+      "proglaseni_krivima": 55,
+      "nisu_proglaseni_krivima": 23
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o agrotehničkim mjerama",
+      "okrivljeni_ukupno": 42,
+      "okrivljene_zene": 15,
+      "proglaseni_krivima": 12,
+      "nisu_proglaseni_krivima": 30
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zaštiti bilja od bolesti i štetočina",
+      "okrivljeni_ukupno": 20,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 10,
+      "nisu_proglaseni_krivima": 10
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o alkoholnim i bezalkoholnim pićima",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o stočarstvu",
+      "okrivljeni_ukupno": 6,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 5
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o veterinarstvu (zdravstvena zaštita životinja)",
+      "okrivljeni_ukupno": 178,
+      "okrivljene_zene": 45,
+      "proglaseni_krivima": 101,
+      "nisu_proglaseni_krivima": 77
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o slatkovodnom ribarstvu",
+      "okrivljeni_ukupno": 46,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 39,
+      "nisu_proglaseni_krivima": 7
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o morskom ribarstvu",
+      "okrivljeni_ukupno": 284,
+      "okrivljene_zene": 7,
+      "proglaseni_krivima": 202,
+      "nisu_proglaseni_krivima": 82
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o lovstvu",
+      "okrivljeni_ukupno": 58,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 47,
+      "nisu_proglaseni_krivima": 11
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o šumarstvu",
+      "okrivljeni_ukupno": 323,
+      "okrivljene_zene": 32,
+      "proglaseni_krivima": 245,
+      "nisu_proglaseni_krivima": 78
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o vodoprivredi",
+      "okrivljeni_ukupno": 34,
+      "okrivljene_zene": 8,
+      "proglaseni_krivima": 20,
+      "nisu_proglaseni_krivima": 14
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o gradnji",
+      "okrivljeni_ukupno": 135,
+      "okrivljene_zene": 31,
+      "proglaseni_krivima": 81,
+      "nisu_proglaseni_krivima": 54
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o urbanizmu",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o pomorskom prometu",
+      "okrivljeni_ukupno": 60,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 32,
+      "nisu_proglaseni_krivima": 28
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o riječnome i jezerskom prometu",
+      "okrivljeni_ukupno": 25,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 25,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o cestovnom prometu",
+      "okrivljeni_ukupno": 156,
+      "okrivljene_zene": 12,
+      "proglaseni_krivima": 101,
+      "nisu_proglaseni_krivima": 55
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o gradskom prometu",
+      "okrivljeni_ukupno": 42,
+      "okrivljene_zene": 22,
+      "proglaseni_krivima": 29,
+      "nisu_proglaseni_krivima": 13
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o cestama",
+      "okrivljeni_ukupno": 6,
+      "okrivljene_zene": 3,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o trgovačkim društvima",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o prijavljivanju upisa u sudski registar i uporabi tvrtke ili naziva",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o unutarnjoj trgovini",
+      "okrivljeni_ukupno": 246,
+      "okrivljene_zene": 96,
+      "proglaseni_krivima": 201,
+      "nisu_proglaseni_krivima": 45
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o vanjskoj trgovini",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o ugostiteljstvu i turizmu",
+      "okrivljeni_ukupno": 311,
+      "okrivljene_zene": 119,
+      "proglaseni_krivima": 127,
+      "nisu_proglaseni_krivima": 184
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o obrtu",
+      "okrivljeni_ukupno": 18,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 14,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o komunalnoj djelatnosti",
+      "okrivljeni_ukupno": 637,
+      "okrivljene_zene": 203,
+      "proglaseni_krivima": 307,
+      "nisu_proglaseni_krivima": 330
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o samostalnom obavljanju gospodarskih djelatnosti",
+      "okrivljeni_ukupno": 5,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 5,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o standardima, kakvoći proizvoda, žigovima i zaštitnim znakovima",
+      "okrivljeni_ukupno": 172,
+      "okrivljene_zene": 54,
+      "proglaseni_krivima": 164,
+      "nisu_proglaseni_krivima": 8
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o mjernim jedinicama",
+      "okrivljeni_ukupno": 9,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 4,
+      "nisu_proglaseni_krivima": 5
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o hrvatskim braniteljima",
+      "okrivljeni_ukupno": 4,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 3,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o autorskom pravu",
+      "okrivljeni_ukupno": 577,
+      "okrivljene_zene": 196,
+      "proglaseni_krivima": 312,
+      "nisu_proglaseni_krivima": 265
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o vinu",
+      "okrivljeni_ukupno": 11,
+      "okrivljene_zene": 3,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 10
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zaštiti potrošača",
+      "okrivljeni_ukupno": 113,
+      "okrivljene_zene": 50,
+      "proglaseni_krivima": 31,
+      "nisu_proglaseni_krivima": 82
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o HRT",
+      "okrivljeni_ukupno": 73,
+      "okrivljene_zene": 16,
+      "proglaseni_krivima": 4,
+      "nisu_proglaseni_krivima": 69
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o ograničavanju uporabe duhanskih proizvoda i srodnih proizvoda",
+      "okrivljeni_ukupno": 25,
+      "okrivljene_zene": 9,
+      "proglaseni_krivima": 19,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o hrani",
+      "okrivljeni_ukupno": 61,
+      "okrivljene_zene": 22,
+      "proglaseni_krivima": 41,
+      "nisu_proglaseni_krivima": 20
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o sanitarnoj inspekciji",
+      "okrivljeni_ukupno": 7,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o državnom inspektoratu",
+      "okrivljeni_ukupno": 174,
+      "okrivljene_zene": 46,
+      "proglaseni_krivima": 118,
+      "nisu_proglaseni_krivima": 56
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o rudarstvu",
+      "okrivljeni_ukupno": 25,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 19,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zabrani i sprječavanju neregistrirane djelatnosti",
+      "okrivljeni_ukupno": 293,
+      "okrivljene_zene": 112,
+      "proglaseni_krivima": 236,
+      "nisu_proglaseni_krivima": 57
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o šumskom reprodukcijskom materijalu",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o koncesijama",
+      "okrivljeni_ukupno": 12,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 6,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o elektroničkoj trgovini",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o prekograničnom prometu i trgovini divljim vrstama",
+      "okrivljeni_ukupno": 7,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 7,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o boravišnoj pristojbi",
+      "okrivljeni_ukupno": 22,
+      "okrivljene_zene": 10,
+      "proglaseni_krivima": 11,
+      "nisu_proglaseni_krivima": 11
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o posredovanju u prometu nekretnina",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o radnim odnosima",
+      "okrivljeni_ukupno": 95,
+      "okrivljene_zene": 28,
+      "proglaseni_krivima": 65,
+      "nisu_proglaseni_krivima": 30
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o obavještavanju, davanju podataka i dostavi odluka radniku",
+      "okrivljeni_ukupno": 10,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 9,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o plaćama",
+      "okrivljeni_ukupno": 36,
+      "okrivljene_zene": 8,
+      "proglaseni_krivima": 31,
+      "nisu_proglaseni_krivima": 5
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o natječaju, zasnivanju i prestanku radnog odnosa i vraćanju na rad",
+      "okrivljeni_ukupno": 4,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 2
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o osiguranju prava radnika na odmor i dopust, te o radnom vremenu",
+      "okrivljeni_ukupno": 132,
+      "okrivljene_zene": 37,
+      "proglaseni_krivima": 94,
+      "nisu_proglaseni_krivima": 38
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zaštiti trudnica, materinstva, mladeži i invalida",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o pravima radnika u radnom odnosu na određeno vrijeme",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zapošljavanju stranaca",
+      "okrivljeni_ukupno": 15,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 12,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o mjerama higijensko - tehničke zaštite",
+      "okrivljeni_ukupno": 7,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 5,
+      "nisu_proglaseni_krivima": 2
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda drugih propisa o zaštiti na radu",
+      "okrivljeni_ukupno": 17,
+      "okrivljene_zene": 3,
+      "proglaseni_krivima": 4,
+      "nisu_proglaseni_krivima": 13
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o obveznom školovanju",
+      "okrivljeni_ukupno": 6,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 5,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o znanosti i kulturi",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o javnom informiranju",
+      "okrivljeni_ukupno": 6,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 6
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o sprečavanju i suzbijanju zaraznih bolesti",
+      "okrivljeni_ukupno": 292,
+      "okrivljene_zene": 75,
+      "proglaseni_krivima": 115,
+      "nisu_proglaseni_krivima": 177
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zdravstvenoj zaštiti, zdravstvenom osiguranju, mirovinskom i invalidskom osiguranju",
+      "okrivljeni_ukupno": 229,
+      "okrivljene_zene": 69,
+      "proglaseni_krivima": 195,
+      "nisu_proglaseni_krivima": 34
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o socijalnoj skrbi",
+      "okrivljeni_ukupno": 49,
+      "okrivljene_zene": 33,
+      "proglaseni_krivima": 40,
+      "nisu_proglaseni_krivima": 9
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o zaštiti čovjekova okoliša (zaštita od zagađivanja vode, zraka, zemljišta i šuma, zaštita od buke)",
+      "okrivljeni_ukupno": 63,
+      "okrivljene_zene": 13,
+      "proglaseni_krivima": 40,
+      "nisu_proglaseni_krivima": 23
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o održivom gospodarenju otpadom",
+      "okrivljeni_ukupno": 158,
+      "okrivljene_zene": 20,
+      "proglaseni_krivima": 129,
+      "nisu_proglaseni_krivima": 29
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Povreda propisa o energiji",
+      "okrivljeni_ukupno": 64,
+      "okrivljene_zene": 34,
+      "proglaseni_krivima": 49,
+      "nisu_proglaseni_krivima": 15
+    },
+    {
+      "podrucje": "Gospodarstvo",
+      "prekrsaj": "Druge povrede propisa s područja gospodarstva",
+      "okrivljeni_ukupno": 386,
+      "okrivljene_zene": 98,
+      "proglaseni_krivima": 229,
+      "nisu_proglaseni_krivima": 157
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o Poreznoj upravi",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda deviznih propisa",
+      "okrivljeni_ukupno": 116,
+      "okrivljene_zene": 18,
+      "proglaseni_krivima": 114,
+      "nisu_proglaseni_krivima": 2
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda odredbi iz Carinskog zakona",
+      "okrivljeni_ukupno": 79,
+      "okrivljene_zene": 8,
+      "proglaseni_krivima": 70,
+      "nisu_proglaseni_krivima": 9
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda odredbi o Općem poreznom zakonu",
+      "okrivljeni_ukupno": 1849,
+      "okrivljene_zene": 639,
+      "proglaseni_krivima": 1826,
+      "nisu_proglaseni_krivima": 23
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o porezu na dohodak",
+      "okrivljeni_ukupno": 13,
+      "okrivljene_zene": 5,
+      "proglaseni_krivima": 13,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o porezu na dobit",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o posebnom porezu na kavu i bezalkoholna pića",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o posebnom porezu na motorna vozila",
+      "okrivljeni_ukupno": 794,
+      "okrivljene_zene": 203,
+      "proglaseni_krivima": 775,
+      "nisu_proglaseni_krivima": 19
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o igrama na sreću i zabavnim igrama",
+      "okrivljeni_ukupno": 2,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o računovodstvu",
+      "okrivljeni_ukupno": 443,
+      "okrivljene_zene": 139,
+      "proglaseni_krivima": 326,
+      "nisu_proglaseni_krivima": 117
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o porezu na dodanu vrijednost",
+      "okrivljeni_ukupno": 228,
+      "okrivljene_zene": 31,
+      "proglaseni_krivima": 228,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o platnom prometu",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o sprečavanju pranja novca i financiranju terorizma",
+      "okrivljeni_ukupno": 9,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 7,
+      "nisu_proglaseni_krivima": 2
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o trošarinama",
+      "okrivljeni_ukupno": 6456,
+      "okrivljene_zene": 883,
+      "proglaseni_krivima": 6423,
+      "nisu_proglaseni_krivima": 33
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o fiskalizaciji u prometu gotovinom",
+      "okrivljeni_ukupno": 125,
+      "okrivljene_zene": 38,
+      "proglaseni_krivima": 121,
+      "nisu_proglaseni_krivima": 4
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o fiskalnoj odgovornosti",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 1,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o financijskom poslovanju i računovodstvu neprofitnih organizacija",
+      "okrivljeni_ukupno": 11,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 11,
+      "nisu_proglaseni_krivima": 0
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o provedbi carinskog zakonodavstva Europske unije",
+      "okrivljeni_ukupno": 5049,
+      "okrivljene_zene": 444,
+      "proglaseni_krivima": 5008,
+      "nisu_proglaseni_krivima": 41
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o financiranju političkih aktivnosti i izborne promidžbe",
+      "okrivljeni_ukupno": 262,
+      "okrivljene_zene": 72,
+      "proglaseni_krivima": 246,
+      "nisu_proglaseni_krivima": 16
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o provedbi ovrhe na novčanim sredstvima",
+      "okrivljeni_ukupno": 4,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 3,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o lokalnim porezima",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 2,
+      "proglaseni_krivima": 2,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o proračunu",
+      "okrivljeni_ukupno": 3,
+      "okrivljene_zene": 1,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 3
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Povreda propisa o administrativnoj suradnji iz područja poreza",
+      "okrivljeni_ukupno": 1,
+      "okrivljene_zene": 0,
+      "proglaseni_krivima": 0,
+      "nisu_proglaseni_krivima": 1
+    },
+    {
+      "podrucje": "Financije",
+      "prekrsaj": "Druge povrede propisa s područja financija",
+      "okrivljeni_ukupno": 17,
+      "okrivljene_zene": 4,
+      "proglaseni_krivima": 11,
+      "nisu_proglaseni_krivima": 6
+    }
+  ],
+  "meta": {
+    "title": "Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025. - Free Download",
+    "description": "Broj okrivljenih punoljetnih osoba u prekršajnim postupcima u Republici Hrvatskoj u 2025. prema klasifikaciji prekršaja (javni red i mir, promet, carine itd.), s brojem žena, osoba proglašenih krivima i osoba koje nisu proglašene krivima. Izvor: Državni zavod za statistiku, tablica T.07.01. Contains 159 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025. | ListBase",
+    "seo_description": "Download Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025. — 159 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 159 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://podaci.dzs.hr/"
+    ]
+  }
+}

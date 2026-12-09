@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-09T02:27:39.526Z",
-  "total_datasets": 557,
-  "total_records": 836408,
+  "generated": "2026-12-09T02:27:48.495Z",
+  "total_datasets": 558,
+  "total_records": 836567,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -4834,6 +4834,33 @@
         "xlsx": {
           "name": "hr-ministri-unutarnjih-poslova_HR.xlsx",
           "size": 7458
+        }
+      }
+    },
+    {
+      "id": "hr-okrivljeni-za-prekrsaje-po-vrsti-2025",
+      "name": "Okrivljene punoljetne osobe za prekršaje prema vrsti prekršaja 2025.",
+      "category": "law",
+      "record_count": 159,
+      "columns": [
+        "podrucje",
+        "prekrsaj",
+        "okrivljeni_ukupno",
+        "okrivljene_zene",
+        "proglaseni_krivima",
+        "nisu_proglaseni_krivima"
+      ],
+      "source": "https://podaci.dzs.hr/",
+      "updated": "2026-12",
+      "size": 42652,
+      "files": {
+        "csv": {
+          "name": "hr-okrivljeni-za-prekrsaje-po-vrsti-2025_HR.csv",
+          "size": 15196
+        },
+        "xlsx": {
+          "name": "hr-okrivljeni-za-prekrsaje-po-vrsti-2025_HR.xlsx",
+          "size": 14270
         }
       }
     },
