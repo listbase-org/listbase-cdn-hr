@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-08T02:29:05.687Z",
-  "total_datasets": 556,
-  "total_records": 836333,
+  "generated": "2026-12-09T02:27:39.526Z",
+  "total_datasets": 557,
+  "total_records": 836408,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -3959,6 +3959,35 @@
         "xlsx": {
           "name": "hr-lijecnicke-ordinacije_HR.xlsx",
           "size": 22284
+        }
+      }
+    },
+    {
+      "id": "hr-ocekivano-trajanje-zivota-nuts2-regije",
+      "name": "Očekivano trajanje života po NUTS 2 regijama 2011.–2025.",
+      "category": "health",
+      "record_count": 75,
+      "columns": [
+        "godina",
+        "prostorna_jedinica",
+        "e0_ukupno",
+        "e0_muskarci",
+        "e0_zene",
+        "e65_ukupno",
+        "e65_muskarci",
+        "e65_zene"
+      ],
+      "source": "https://podaci.dzs.hr/",
+      "updated": "2026-12",
+      "size": 19778,
+      "files": {
+        "csv": {
+          "name": "hr-ocekivano-trajanje-zivota-nuts2-regije_HR.csv",
+          "size": 5140
+        },
+        "xlsx": {
+          "name": "hr-ocekivano-trajanje-zivota-nuts2-regije_HR.xlsx",
+          "size": 9716
         }
       }
     },
