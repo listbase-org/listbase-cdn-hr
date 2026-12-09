@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-09T02:27:48.495Z",
-  "total_datasets": 558,
-  "total_records": 836567,
+  "generated": "2026-12-09T02:27:57.186Z",
+  "total_datasets": 559,
+  "total_records": 836760,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -4645,6 +4645,29 @@
         "xlsx": {
           "name": "hr-pravopisi_HR.xlsx",
           "size": 9674
+        }
+      }
+    },
+    {
+      "id": "hr-pridjevski-oblici-drzava",
+      "name": "Pridjevski oblici naziva država",
+      "category": "language",
+      "record_count": 193,
+      "columns": [
+        "drzava",
+        "pridjev"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Pravopis_hrvatskoga_jezika/Popis_pridjevskih_oblika_država",
+      "updated": "2026-12",
+      "size": 16213,
+      "files": {
+        "csv": {
+          "name": "hr-pridjevski-oblici-drzava_HR.csv",
+          "size": 5556
+        },
+        "xlsx": {
+          "name": "hr-pridjevski-oblici-drzava_HR.xlsx",
+          "size": 11167
         }
       }
     },

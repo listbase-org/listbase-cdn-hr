@@ -1,0 +1,808 @@
+{
+  "id": "hr-pridjevski-oblici-drzava",
+  "name": "Pridjevski oblici naziva država",
+  "title": "Pridjevski oblici naziva država",
+  "description": "Nazivi država na hrvatskom jeziku i njihovi pravopisno ispravni pridjevski oblici (npr. Afganistan – afganistanski), prema popisu uz pravopis hrvatskoga jezika na Wikipediji.",
+  "category": "language",
+  "source": "https://hr.wikipedia.org/wiki/Pravopis_hrvatskoga_jezika/Popis_pridjevskih_oblika_država",
+  "source_url": "https://hr.wikipedia.org/wiki/Pravopis_hrvatskoga_jezika/Popis_pridjevskih_oblika_država",
+  "updated": "2026-12",
+  "record_count": 193,
+  "columns": [
+    {
+      "key": "drzava",
+      "label": "Drzava",
+      "type": "string"
+    },
+    {
+      "key": "pridjev",
+      "label": "Pridjev",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "drzava": "Afganistan",
+      "pridjev": "afganistanski"
+    },
+    {
+      "drzava": "Albanija",
+      "pridjev": "albanski"
+    },
+    {
+      "drzava": "Alžir",
+      "pridjev": "alžirski"
+    },
+    {
+      "drzava": "Andora",
+      "pridjev": "andorski"
+    },
+    {
+      "drzava": "Angola",
+      "pridjev": "angolski"
+    },
+    {
+      "drzava": "Argentina",
+      "pridjev": "argentinski"
+    },
+    {
+      "drzava": "Armenija",
+      "pridjev": "armenski"
+    },
+    {
+      "drzava": "Australija",
+      "pridjev": "australski"
+    },
+    {
+      "drzava": "Austrija",
+      "pridjev": "austrijski"
+    },
+    {
+      "drzava": "Azerbajdžan",
+      "pridjev": "azerbajdžanski"
+    },
+    {
+      "drzava": "Bahami",
+      "pridjev": "bahamski"
+    },
+    {
+      "drzava": "Bahrein",
+      "pridjev": "bahreinski"
+    },
+    {
+      "drzava": "Bangladeš",
+      "pridjev": "bangladeški"
+    },
+    {
+      "drzava": "Barbados",
+      "pridjev": "barbadoski, barbadoški"
+    },
+    {
+      "drzava": "Belgija",
+      "pridjev": "belgijski"
+    },
+    {
+      "drzava": "Belize",
+      "pridjev": "belizeovski, belizeanski, belizejski, beliški"
+    },
+    {
+      "drzava": "Benin",
+      "pridjev": "beninski"
+    },
+    {
+      "drzava": "Bjelorusija",
+      "pridjev": "bjeloruski"
+    },
+    {
+      "drzava": "Bjelokosna Obala",
+      "pridjev": "bjelokošćanski"
+    },
+    {
+      "drzava": "Bocvana",
+      "pridjev": "bocvanski"
+    },
+    {
+      "drzava": "Bolivija",
+      "pridjev": "bolivijski"
+    },
+    {
+      "drzava": "Bosna i Hercegovina",
+      "pridjev": "bosanskohercegovački"
+    },
+    {
+      "drzava": "Brazil",
+      "pridjev": "brazilski"
+    },
+    {
+      "drzava": "Brunej",
+      "pridjev": "brunejski"
+    },
+    {
+      "drzava": "Bugarska",
+      "pridjev": "bugarski"
+    },
+    {
+      "drzava": "Burma",
+      "pridjev": "burmanski"
+    },
+    {
+      "drzava": "Burundi",
+      "pridjev": "burundijski, burundski"
+    },
+    {
+      "drzava": "Butan",
+      "pridjev": "butanski"
+    },
+    {
+      "drzava": "Cipar",
+      "pridjev": "ciparski"
+    },
+    {
+      "drzava": "Crna Gora",
+      "pridjev": "crnogorski"
+    },
+    {
+      "drzava": "Čad",
+      "pridjev": "čadski"
+    },
+    {
+      "drzava": "Češka",
+      "pridjev": "češki"
+    },
+    {
+      "drzava": "Čile",
+      "pridjev": "čileanski, čilski"
+    },
+    {
+      "drzava": "Danska",
+      "pridjev": "danski"
+    },
+    {
+      "drzava": "Dominika",
+      "pridjev": "dominički"
+    },
+    {
+      "drzava": "Dominikanska Republika (Dominikana)",
+      "pridjev": "dominikanski (i prema dominikanci)"
+    },
+    {
+      "drzava": "Džibuti",
+      "pridjev": "džibutijevski, džibutijski, džibutski, đibutski"
+    },
+    {
+      "drzava": "Egipat",
+      "pridjev": "egipatski"
+    },
+    {
+      "drzava": "Ekvador",
+      "pridjev": "ekvadorski"
+    },
+    {
+      "drzava": "Eritreja",
+      "pridjev": "eritrejski"
+    },
+    {
+      "drzava": "Estonija",
+      "pridjev": "estonski"
+    },
+    {
+      "drzava": "Etiopija",
+      "pridjev": "etiopski"
+    },
+    {
+      "drzava": "Fidži",
+      "pridjev": "fidžijevski, fidžijski"
+    },
+    {
+      "drzava": "Filipini",
+      "pridjev": "filipinski"
+    },
+    {
+      "drzava": "Finska",
+      "pridjev": "finski"
+    },
+    {
+      "drzava": "Francuska",
+      "pridjev": "francuski"
+    },
+    {
+      "drzava": "Gabon",
+      "pridjev": "gabonski"
+    },
+    {
+      "drzava": "Gambija",
+      "pridjev": "gambijski"
+    },
+    {
+      "drzava": "Gana",
+      "pridjev": "ganski"
+    },
+    {
+      "drzava": "Grčka",
+      "pridjev": "grčki"
+    },
+    {
+      "drzava": "Grenada",
+      "pridjev": "grenadski"
+    },
+    {
+      "drzava": "Gruzija",
+      "pridjev": "gruzijski"
+    },
+    {
+      "drzava": "Gvajana",
+      "pridjev": "gvajanski"
+    },
+    {
+      "drzava": "Gvatemala",
+      "pridjev": "gvatemalski"
+    },
+    {
+      "drzava": "Gvineja",
+      "pridjev": "gvinejski"
+    },
+    {
+      "drzava": "Haiti",
+      "pridjev": "haićanski, haitski"
+    },
+    {
+      "drzava": "Honduras",
+      "pridjev": "honduraški"
+    },
+    {
+      "drzava": "Hrvatska",
+      "pridjev": "hrvatski"
+    },
+    {
+      "drzava": "Indija",
+      "pridjev": "indijski"
+    },
+    {
+      "drzava": "Indonezija",
+      "pridjev": "indonezijski, indoneški"
+    },
+    {
+      "drzava": "Irak",
+      "pridjev": "irački"
+    },
+    {
+      "drzava": "Iran",
+      "pridjev": "iranski"
+    },
+    {
+      "drzava": "Irska",
+      "pridjev": "irski"
+    },
+    {
+      "drzava": "Island",
+      "pridjev": "islandski"
+    },
+    {
+      "drzava": "Istočni Timor",
+      "pridjev": "istočnotimorski"
+    },
+    {
+      "drzava": "Italija",
+      "pridjev": "talijanski"
+    },
+    {
+      "drzava": "Izrael",
+      "pridjev": "izraelski"
+    },
+    {
+      "drzava": "Jamajka",
+      "pridjev": "jamajčki, jamajčanski, jamajkanski"
+    },
+    {
+      "drzava": "Japan",
+      "pridjev": "japanski"
+    },
+    {
+      "drzava": "Jemen",
+      "pridjev": "jemenski"
+    },
+    {
+      "drzava": "Jordan",
+      "pridjev": "jordanski"
+    },
+    {
+      "drzava": "Južna Koreja",
+      "pridjev": "južnokorejski"
+    },
+    {
+      "drzava": "Južni Sudan",
+      "pridjev": "južnosudanski"
+    },
+    {
+      "drzava": "Južnoafrička Republika",
+      "pridjev": "južnoafrički"
+    },
+    {
+      "drzava": "Kambodža",
+      "pridjev": "kambodžanski, kambočki"
+    },
+    {
+      "drzava": "Kamerun",
+      "pridjev": "kamerunski"
+    },
+    {
+      "drzava": "Kanada",
+      "pridjev": "kanadski"
+    },
+    {
+      "drzava": "Katar",
+      "pridjev": "katarski"
+    },
+    {
+      "drzava": "Kazahstan",
+      "pridjev": "kazahstanski, kazački, kazaški (Kazasi), kazakstanski"
+    },
+    {
+      "drzava": "Kenija",
+      "pridjev": "kenijski"
+    },
+    {
+      "drzava": "Kina",
+      "pridjev": "kineski"
+    },
+    {
+      "drzava": "Kirgistan",
+      "pridjev": "kirgistanski, kirgiski, kirgiški"
+    },
+    {
+      "drzava": "Kiribati",
+      "pridjev": "kiribatski"
+    },
+    {
+      "drzava": "Kolumbija",
+      "pridjev": "kolumbijski"
+    },
+    {
+      "drzava": "Komori",
+      "pridjev": "komorski"
+    },
+    {
+      "drzava": "Kongo",
+      "pridjev": "kongoanski, konžanski"
+    },
+    {
+      "drzava": "Koreja",
+      "pridjev": "korejski"
+    },
+    {
+      "drzava": "Kosovo",
+      "pridjev": "kosovski"
+    },
+    {
+      "drzava": "Kostarika",
+      "pridjev": "kostarikanski, rijetko kostarički"
+    },
+    {
+      "drzava": "Kuba",
+      "pridjev": "kubanski"
+    },
+    {
+      "drzava": "Kuvajt",
+      "pridjev": "kuvajtski"
+    },
+    {
+      "drzava": "Laos",
+      "pridjev": "laoski, laoški"
+    },
+    {
+      "drzava": "Lesoto",
+      "pridjev": "lesotski"
+    },
+    {
+      "drzava": "Letonija",
+      "pridjev": "letonski, latvijski (prema Latvija), lotiški (prema Lotiška)"
+    },
+    {
+      "drzava": "Libanon",
+      "pridjev": "libanonski"
+    },
+    {
+      "drzava": "Liberija",
+      "pridjev": "liberijski"
+    },
+    {
+      "drzava": "Libija",
+      "pridjev": "libijski"
+    },
+    {
+      "drzava": "Lihtenštajn",
+      "pridjev": "lihtenštajnski"
+    },
+    {
+      "drzava": "Litva",
+      "pridjev": "litavski, litvanski"
+    },
+    {
+      "drzava": "Luksemburg",
+      "pridjev": "luksemburški"
+    },
+    {
+      "drzava": "Madagaskar",
+      "pridjev": "madagaskarski, malgaški"
+    },
+    {
+      "drzava": "Mađarska",
+      "pridjev": "mađarski, madžarski"
+    },
+    {
+      "drzava": "Makedonija",
+      "pridjev": "makedonski, macedonski"
+    },
+    {
+      "drzava": "Malavi",
+      "pridjev": "malavski, malâvījskī"
+    },
+    {
+      "drzava": "Maldivi",
+      "pridjev": "maldivski, maledivski"
+    },
+    {
+      "drzava": "Malezija",
+      "pridjev": "malezijski"
+    },
+    {
+      "drzava": "Mali",
+      "pridjev": "malijski"
+    },
+    {
+      "drzava": "Malta",
+      "pridjev": "malteški"
+    },
+    {
+      "drzava": "Maroko",
+      "pridjev": "marokanski, rijetko maročki (i prema Maroč, maróčki)"
+    },
+    {
+      "drzava": "Mauretanija",
+      "pridjev": "mauretanski, mauritanski"
+    },
+    {
+      "drzava": "Mauricijus",
+      "pridjev": "mauricijski"
+    },
+    {
+      "drzava": "Meksiko",
+      "pridjev": "meksički, mehički (v. Klaićev Rječnik), mejički"
+    },
+    {
+      "drzava": "Mijanmar",
+      "pridjev": "mianmarski, mijanmarski, mjanmarski"
+    },
+    {
+      "drzava": "Mikronezija",
+      "pridjev": "mikronezijski, mikroneški"
+    },
+    {
+      "drzava": "Moldavija",
+      "pridjev": "moldavski"
+    },
+    {
+      "drzava": "Monako",
+      "pridjev": "monegaški, monački (i prema monak, monah, redovnik)"
+    },
+    {
+      "drzava": "Mongolija",
+      "pridjev": "mongolski"
+    },
+    {
+      "drzava": "Mozambik",
+      "pridjev": "mozambički"
+    },
+    {
+      "drzava": "Namibija",
+      "pridjev": "namibijski"
+    },
+    {
+      "drzava": "Nauru",
+      "pridjev": "nauruanski, nauruski, nauruški"
+    },
+    {
+      "drzava": "Nepal",
+      "pridjev": "nepalski"
+    },
+    {
+      "drzava": "Niger",
+      "pridjev": "nigerski"
+    },
+    {
+      "drzava": "Nigerija",
+      "pridjev": "nigerijski"
+    },
+    {
+      "drzava": "Nikaragva",
+      "pridjev": "nikaragvanski"
+    },
+    {
+      "drzava": "Niue",
+      "pridjev": "niueški, niueanski"
+    },
+    {
+      "drzava": "Nizozemska",
+      "pridjev": "nizozemski"
+    },
+    {
+      "drzava": "Norveška",
+      "pridjev": "norveški"
+    },
+    {
+      "drzava": "Novi Zeland",
+      "pridjev": "novozelandski, zelandski"
+    },
+    {
+      "drzava": "Njemačka",
+      "pridjev": "njemački"
+    },
+    {
+      "drzava": "Obala Bjelokosti",
+      "pridjev": "bjelokošćanski (prema Bjelokosna Obala)"
+    },
+    {
+      "drzava": "Oman",
+      "pridjev": "omanski"
+    },
+    {
+      "drzava": "Pakistan",
+      "pridjev": "pakistanski"
+    },
+    {
+      "drzava": "Palau",
+      "pridjev": "palauanski"
+    },
+    {
+      "drzava": "Palestina",
+      "pridjev": "palestinski"
+    },
+    {
+      "drzava": "Panama",
+      "pridjev": "panamski"
+    },
+    {
+      "drzava": "Paragvaj",
+      "pridjev": "paragvajski"
+    },
+    {
+      "drzava": "Peru",
+      "pridjev": "peruanski"
+    },
+    {
+      "drzava": "Poljska",
+      "pridjev": "poljski"
+    },
+    {
+      "drzava": "Portoriko",
+      "pridjev": "portorikanski"
+    },
+    {
+      "drzava": "Portugal",
+      "pridjev": "portugalski"
+    },
+    {
+      "drzava": "Ruanda",
+      "pridjev": "ruandski"
+    },
+    {
+      "drzava": "Rumunjska",
+      "pridjev": "rumunjski"
+    },
+    {
+      "drzava": "Rusija",
+      "pridjev": "ruski"
+    },
+    {
+      "drzava": "Salomonski Otoci",
+      "pridjev": "salomonskootočni, solomonskootočni, salamunskootočni"
+    },
+    {
+      "drzava": "Salvador",
+      "pridjev": "salvadorski"
+    },
+    {
+      "drzava": "San Marino",
+      "pridjev": "sanmarinski"
+    },
+    {
+      "drzava": "Saudijska Arabija",
+      "pridjev": "saudijski"
+    },
+    {
+      "drzava": "Samoa",
+      "pridjev": "samoanski"
+    },
+    {
+      "drzava": "Sejšeli",
+      "pridjev": "sejšelski"
+    },
+    {
+      "drzava": "Senegal",
+      "pridjev": "senegalski"
+    },
+    {
+      "drzava": "Sijera Leone",
+      "pridjev": "sijeraleonski"
+    },
+    {
+      "drzava": "Singapur",
+      "pridjev": "singapurski"
+    },
+    {
+      "drzava": "Sirija",
+      "pridjev": "sirijski"
+    },
+    {
+      "drzava": "Sjeverna Koreja",
+      "pridjev": "sjevernokorejski"
+    },
+    {
+      "drzava": "Slovačka",
+      "pridjev": "slovački"
+    },
+    {
+      "drzava": "Slovenija",
+      "pridjev": "slovenski"
+    },
+    {
+      "drzava": "Somalija",
+      "pridjev": "somalski"
+    },
+    {
+      "drzava": "Srbija",
+      "pridjev": "srbijanski, srpski"
+    },
+    {
+      "drzava": "Sudan",
+      "pridjev": "sudanski"
+    },
+    {
+      "drzava": "Surinam",
+      "pridjev": "surinamski"
+    },
+    {
+      "drzava": "Svazi",
+      "pridjev": "svazijski"
+    },
+    {
+      "drzava": "Španjolska",
+      "pridjev": "španjolski"
+    },
+    {
+      "drzava": "Šri Lanka",
+      "pridjev": "šrilankanski, šrilanski, šrilanški"
+    },
+    {
+      "drzava": "Švedska",
+      "pridjev": "švedski"
+    },
+    {
+      "drzava": "Švicarska",
+      "pridjev": "švicarski"
+    },
+    {
+      "drzava": "Škotska",
+      "pridjev": "škotski"
+    },
+    {
+      "drzava": "Tadžikistan",
+      "pridjev": "tadžikistanski, tadžički"
+    },
+    {
+      "drzava": "Tajland",
+      "pridjev": "tajlandski, tajski"
+    },
+    {
+      "drzava": "Tajvan",
+      "pridjev": "tajvanski"
+    },
+    {
+      "drzava": "Tanzanija",
+      "pridjev": "tanzanijski; tanganjički (prema Tanganjika)"
+    },
+    {
+      "drzava": "Togo",
+      "pridjev": "togoanski, tožanski"
+    },
+    {
+      "drzava": "Tonga",
+      "pridjev": "tonganski, tonški"
+    },
+    {
+      "drzava": "Trinidad i Tobago",
+      "pridjev": "trinidadtobaški"
+    },
+    {
+      "drzava": "Tunis",
+      "pridjev": "tuniski, tuniški"
+    },
+    {
+      "drzava": "Turkmenistan",
+      "pridjev": "turkmenistanski, turkmenski"
+    },
+    {
+      "drzava": "Turska",
+      "pridjev": "turski"
+    },
+    {
+      "drzava": "Tuvalu",
+      "pridjev": "tuvaluanski, tuvalski, tùvaluskī, tuvaluški"
+    },
+    {
+      "drzava": "Uganda",
+      "pridjev": "ugandski"
+    },
+    {
+      "drzava": "Ukrajina",
+      "pridjev": "ukrajinski"
+    },
+    {
+      "drzava": "Urugvaj",
+      "pridjev": "urugvajski"
+    },
+    {
+      "drzava": "Uzbekistan",
+      "pridjev": "uzbekistanski, uzbečki"
+    },
+    {
+      "drzava": "Vanuatu",
+      "pridjev": "vanuatski"
+    },
+    {
+      "drzava": "Vatikan",
+      "pridjev": "vatikanski"
+    },
+    {
+      "drzava": "Velika Britanija",
+      "pridjev": "britanski"
+    },
+    {
+      "drzava": "Venezuela",
+      "pridjev": "venezuelanski"
+    },
+    {
+      "drzava": "Vijetnam",
+      "pridjev": "vijetnamski"
+    },
+    {
+      "drzava": "Wales",
+      "pridjev": "velški, kimrički"
+    },
+    {
+      "drzava": "Zair",
+      "pridjev": "zairski"
+    },
+    {
+      "drzava": "Zambija",
+      "pridjev": "zambijski"
+    },
+    {
+      "drzava": "Zapadna Sahara",
+      "pridjev": "zapadnosaharski"
+    },
+    {
+      "drzava": "Zapadna Samoa",
+      "pridjev": "zapadnosamoanski"
+    },
+    {
+      "drzava": "Zelenortska Republika",
+      "pridjev": "zelenortski"
+    },
+    {
+      "drzava": "Zimbabve",
+      "pridjev": "zimbabveanski"
+    }
+  ],
+  "meta": {
+    "title": "Pridjevski oblici naziva država - Free Download",
+    "description": "Nazivi država na hrvatskom jeziku i njihovi pravopisno ispravni pridjevski oblici (npr. Afganistan – afganistanski), prema popisu uz pravopis hrvatskoga jezika na Wikipediji. Contains 193 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pridjevski oblici naziva država | ListBase",
+    "seo_description": "Download Pridjevski oblici naziva država — 193 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 193 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Pravopis_hrvatskoga_jezika/Popis_pridjevskih_oblika_država"
+    ]
+  }
+}
