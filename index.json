@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-10T02:17:04.442Z",
-  "total_datasets": 560,
-  "total_records": 836777,
+  "generated": "2026-12-10T02:17:14.022Z",
+  "total_datasets": 561,
+  "total_records": 836789,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -13029,6 +13029,37 @@
         "xlsx": {
           "name": "hr-stopa-fertiliteta-zupanije_HR.xlsx",
           "size": 7169
+        }
+      }
+    },
+    {
+      "id": "hr-zivorodeni-i-umrli-po-mjesecima-2023-2025",
+      "name": "Živorođeni i umrli po mjesecima (2023.–2025.)",
+      "category": "society",
+      "record_count": 12,
+      "columns": [
+        "mjesec",
+        "zivorodeni_2025",
+        "umrli_2025",
+        "prirodni_prirast_2025",
+        "zivorodeni_2024",
+        "umrli_2024",
+        "prirodni_prirast_2024",
+        "zivorodeni_2023",
+        "umrli_2023",
+        "prirodni_prirast_2023"
+      ],
+      "source": "https://podaci.dzs.hr/",
+      "updated": "2026-12",
+      "size": 6289,
+      "files": {
+        "csv": {
+          "name": "hr-zivorodeni-i-umrli-po-mjesecima-2023-2025_HR.csv",
+          "size": 1087
+        },
+        "xlsx": {
+          "name": "hr-zivorodeni-i-umrli-po-mjesecima-2023-2025_HR.xlsx",
+          "size": 7653
         }
       }
     },

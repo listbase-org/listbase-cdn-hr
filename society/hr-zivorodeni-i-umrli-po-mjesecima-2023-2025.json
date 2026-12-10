@@ -1,0 +1,220 @@
+{
+  "id": "hr-zivorodeni-i-umrli-po-mjesecima-2023-2025",
+  "name": "Živorođeni i umrli po mjesecima (2023.–2025.)",
+  "title": "Živorođeni i umrli po mjesecima (2023.–2025.)",
+  "description": "Mjesečni broj živorođene djece i umrlih osoba u Republici Hrvatskoj za 2023., 2024. i 2025. godinu te izračunati prirodni prirast po mjesecima. Izvor: Državni zavod za statistiku, tablice SV112 i SV312.",
+  "category": "society",
+  "source": "https://podaci.dzs.hr/",
+  "source_url": "https://podaci.dzs.hr/",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "mjesec",
+      "label": "Mjesec",
+      "type": "string"
+    },
+    {
+      "key": "zivorodeni_2025",
+      "label": "Zivorodeni 2025",
+      "type": "number"
+    },
+    {
+      "key": "umrli_2025",
+      "label": "Umrli 2025",
+      "type": "number"
+    },
+    {
+      "key": "prirodni_prirast_2025",
+      "label": "Prirodni Prirast 2025",
+      "type": "number"
+    },
+    {
+      "key": "zivorodeni_2024",
+      "label": "Zivorodeni 2024",
+      "type": "number"
+    },
+    {
+      "key": "umrli_2024",
+      "label": "Umrli 2024",
+      "type": "number"
+    },
+    {
+      "key": "prirodni_prirast_2024",
+      "label": "Prirodni Prirast 2024",
+      "type": "number"
+    },
+    {
+      "key": "zivorodeni_2023",
+      "label": "Zivorodeni 2023",
+      "type": "number"
+    },
+    {
+      "key": "umrli_2023",
+      "label": "Umrli 2023",
+      "type": "number"
+    },
+    {
+      "key": "prirodni_prirast_2023",
+      "label": "Prirodni Prirast 2023",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "mjesec": "Siječanj",
+      "zivorodeni_2025": 2691,
+      "umrli_2025": 4818,
+      "prirodni_prirast_2025": -2127,
+      "zivorodeni_2024": 2747,
+      "umrli_2024": 5130,
+      "prirodni_prirast_2024": -2383,
+      "zivorodeni_2023": 2775,
+      "umrli_2023": 5203,
+      "prirodni_prirast_2023": -2428
+    },
+    {
+      "mjesec": "Veljača",
+      "zivorodeni_2025": 2305,
+      "umrli_2025": 4267,
+      "prirodni_prirast_2025": -1962,
+      "zivorodeni_2024": 2473,
+      "umrli_2024": 4536,
+      "prirodni_prirast_2024": -2063,
+      "zivorodeni_2023": 2428,
+      "umrli_2023": 4357,
+      "prirodni_prirast_2023": -1929
+    },
+    {
+      "mjesec": "Ožujak",
+      "zivorodeni_2025": 2581,
+      "umrli_2025": 4335,
+      "prirodni_prirast_2025": -1754,
+      "zivorodeni_2024": 2614,
+      "umrli_2024": 4144,
+      "prirodni_prirast_2024": -1530,
+      "zivorodeni_2023": 2736,
+      "umrli_2023": 4250,
+      "prirodni_prirast_2023": -1514
+    },
+    {
+      "mjesec": "Travanj",
+      "zivorodeni_2025": 2417,
+      "umrli_2025": 4077,
+      "prirodni_prirast_2025": -1660,
+      "zivorodeni_2024": 2545,
+      "umrli_2024": 3910,
+      "prirodni_prirast_2024": -1365,
+      "zivorodeni_2023": 2373,
+      "umrli_2023": 4130,
+      "prirodni_prirast_2023": -1757
+    },
+    {
+      "mjesec": "Svibanj",
+      "zivorodeni_2025": 2470,
+      "umrli_2025": 3889,
+      "prirodni_prirast_2025": -1419,
+      "zivorodeni_2024": 2539,
+      "umrli_2024": 3849,
+      "prirodni_prirast_2024": -1310,
+      "zivorodeni_2023": 2597,
+      "umrli_2023": 4082,
+      "prirodni_prirast_2023": -1485
+    },
+    {
+      "mjesec": "Lipanj",
+      "zivorodeni_2025": 2682,
+      "umrli_2025": 3928,
+      "prirodni_prirast_2025": -1246,
+      "zivorodeni_2024": 2459,
+      "umrli_2024": 3829,
+      "prirodni_prirast_2024": -1370,
+      "zivorodeni_2023": 2738,
+      "umrli_2023": 3814,
+      "prirodni_prirast_2023": -1076
+    },
+    {
+      "mjesec": "Srpanj",
+      "zivorodeni_2025": 2952,
+      "umrli_2025": 3881,
+      "prirodni_prirast_2025": -929,
+      "zivorodeni_2024": 2881,
+      "umrli_2024": 4310,
+      "prirodni_prirast_2024": -1429,
+      "zivorodeni_2023": 2942,
+      "umrli_2023": 4106,
+      "prirodni_prirast_2023": -1164
+    },
+    {
+      "mjesec": "Kolovoz",
+      "zivorodeni_2025": 2924,
+      "umrli_2025": 4009,
+      "prirodni_prirast_2025": -1085,
+      "zivorodeni_2024": 2770,
+      "umrli_2024": 4348,
+      "prirodni_prirast_2024": -1578,
+      "zivorodeni_2023": 2830,
+      "umrli_2023": 4121,
+      "prirodni_prirast_2023": -1291
+    },
+    {
+      "mjesec": "Rujan",
+      "zivorodeni_2025": 3123,
+      "umrli_2025": 3788,
+      "prirodni_prirast_2025": -665,
+      "zivorodeni_2024": 2852,
+      "umrli_2024": 4166,
+      "prirodni_prirast_2024": -1314,
+      "zivorodeni_2023": 2764,
+      "umrli_2023": 3835,
+      "prirodni_prirast_2023": -1071
+    },
+    {
+      "mjesec": "Listopad",
+      "zivorodeni_2025": 2906,
+      "umrli_2025": 4270,
+      "prirodni_prirast_2025": -1364,
+      "zivorodeni_2024": 2780,
+      "umrli_2024": 4235,
+      "prirodni_prirast_2024": -1455,
+      "zivorodeni_2023": 2716,
+      "umrli_2023": 4168,
+      "prirodni_prirast_2023": -1452
+    },
+    {
+      "mjesec": "Studeni",
+      "zivorodeni_2025": 2649,
+      "umrli_2025": 4029,
+      "prirodni_prirast_2025": -1380,
+      "zivorodeni_2024": 2662,
+      "umrli_2024": 4178,
+      "prirodni_prirast_2024": -1516,
+      "zivorodeni_2023": 2631,
+      "umrli_2023": 4150,
+      "prirodni_prirast_2023": -1519
+    },
+    {
+      "mjesec": "Prosinac",
+      "zivorodeni_2025": 2779,
+      "umrli_2025": 4716,
+      "prirodni_prirast_2025": -1937,
+      "zivorodeni_2024": 2747,
+      "umrli_2024": 4445,
+      "prirodni_prirast_2024": -1698,
+      "zivorodeni_2023": 2640,
+      "umrli_2023": 5059,
+      "prirodni_prirast_2023": -2419
+    }
+  ],
+  "meta": {
+    "title": "Živorođeni i umrli po mjesecima (2023.–2025.) - Free Download",
+    "description": "Mjesečni broj živorođene djece i umrlih osoba u Republici Hrvatskoj za 2023., 2024. i 2025. godinu te izračunati prirodni prirast po mjesecima. Izvor: Državni zavod za statistiku, tablice SV112 i SV312. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Živorođeni i umrli po mjesecima (2023.–2025.) | ListBase",
+    "seo_description": "Download Živorođeni i umrli po mjesecima (2023.–2025.) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://podaci.dzs.hr/"
+    ]
+  }
+}
