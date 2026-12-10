@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-09T02:27:57.186Z",
-  "total_datasets": 559,
-  "total_records": 836760,
+  "generated": "2026-12-10T02:17:04.442Z",
+  "total_datasets": 560,
+  "total_records": 836777,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -12954,6 +12954,32 @@
         "xlsx": {
           "name": "hr-procjena-stanovnistva-gradovi-opcine-2024_HR.xlsx",
           "size": 31197
+        }
+      }
+    },
+    {
+      "id": "hr-sklopljeni-brakovi-prema-dobi-zenika-i-nevjeste",
+      "name": "Sklopljeni brakovi prema dobi ženika i nevjeste (2015. i 2025.)",
+      "category": "society",
+      "record_count": 17,
+      "columns": [
+        "dobna_skupina",
+        "zenici_2025",
+        "nevjeste_2025",
+        "zenici_2015",
+        "nevjeste_2015"
+      ],
+      "source": "https://podaci.dzs.hr/",
+      "updated": "2026-12",
+      "size": 4473,
+      "files": {
+        "csv": {
+          "name": "hr-sklopljeni-brakovi-prema-dobi-zenika-i-nevjeste_HR.csv",
+          "size": 601
+        },
+        "xlsx": {
+          "name": "hr-sklopljeni-brakovi-prema-dobi-zenika-i-nevjeste_HR.xlsx",
+          "size": 7333
         }
       }
     },
