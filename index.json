@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-10T02:17:14.022Z",
-  "total_datasets": 561,
-  "total_records": 836789,
+  "generated": "2026-12-11T02:20:55.745Z",
+  "total_datasets": 562,
+  "total_records": 836824,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13168,6 +13168,31 @@
         "xlsx": {
           "name": "hr-nogometni-kup-finala_HR.xlsx",
           "size": 8249
+        }
+      }
+    },
+    {
+      "id": "hr-prvaci-hrvatske-u-kosarci",
+      "name": "Prvaci Hrvatske u košarci (Premijer liga)",
+      "category": "sports",
+      "record_count": 35,
+      "columns": [
+        "sezona",
+        "prvak",
+        "zavrsna_serija",
+        "doprvak"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Premijer_liga_(košarka)",
+      "updated": "2026-12",
+      "size": 6546,
+      "files": {
+        "csv": {
+          "name": "hr-prvaci-hrvatske-u-kosarci_HR.csv",
+          "size": 1921
+        },
+        "xlsx": {
+          "name": "hr-prvaci-hrvatske-u-kosarci_HR.xlsx",
+          "size": 7750
         }
       }
     },

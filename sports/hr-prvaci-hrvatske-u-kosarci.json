@@ -1,0 +1,256 @@
+{
+  "id": "hr-prvaci-hrvatske-u-kosarci",
+  "name": "Prvaci Hrvatske u košarci (Premijer liga)",
+  "title": "Prvaci Hrvatske u košarci (Premijer liga)",
+  "description": "Pobjednici hrvatskog košarkaškog prvenstva po sezonama od 1992., s rezultatom završne serije i doprvakom.",
+  "category": "sports",
+  "source": "https://hr.wikipedia.org/wiki/Premijer_liga_(košarka)",
+  "source_url": "https://hr.wikipedia.org/wiki/Premijer_liga_(košarka)",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "sezona",
+      "label": "Sezona",
+      "type": "string"
+    },
+    {
+      "key": "prvak",
+      "label": "Prvak",
+      "type": "string"
+    },
+    {
+      "key": "zavrsna_serija",
+      "label": "Zavrsna Serija",
+      "type": "string"
+    },
+    {
+      "key": "doprvak",
+      "label": "Doprvak",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sezona": "1992.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "2:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "1992./93.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Slobodna Dalmacija Split"
+    },
+    {
+      "sezona": "1993./94.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Croatia Osiguranje Split"
+    },
+    {
+      "sezona": "1994./95.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Zrinjevac Zagreb"
+    },
+    {
+      "sezona": "1995./96.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Croatia Osiguranje Split"
+    },
+    {
+      "sezona": "1996./97.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Croatia Osiguranje Split"
+    },
+    {
+      "sezona": "1997./98.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "1998./99.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "1999./00.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "2:0",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2000./01.",
+      "prvak": "Cibona VIP Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Split Croatia Osiguranje"
+    },
+    {
+      "sezona": "2001./02.",
+      "prvak": "Cibona VIP Zagreb",
+      "zavrsna_serija": "2:0",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2002./03.",
+      "prvak": "Split Croatia Osiguranje",
+      "zavrsna_serija": "2:0",
+      "doprvak": "Cibona VIP Zagreb"
+    },
+    {
+      "sezona": "2003./04.",
+      "prvak": "Cibona VIP Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2004./05.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Cibona VIP Zagreb"
+    },
+    {
+      "sezona": "2005./06.",
+      "prvak": "Cibona VIP Zagreb",
+      "zavrsna_serija": "2:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2006./07.",
+      "prvak": "Cibona VIP Zagreb",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2007./08.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Split Croatia Osiguranje"
+    },
+    {
+      "sezona": "2008./09.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2009./10.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2010./11.",
+      "prvak": "Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Cedevita Zagreb"
+    },
+    {
+      "sezona": "2011./12.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Cedevita Zagreb"
+    },
+    {
+      "sezona": "2012./13.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2013./14.",
+      "prvak": "Cedevita Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Cibona Zagreb"
+    },
+    {
+      "sezona": "2014./15.",
+      "prvak": "Cedevita Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Cibona Zagreb"
+    },
+    {
+      "sezona": "2015./16.",
+      "prvak": "Cedevita Zagreb",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Cibona Zagreb"
+    },
+    {
+      "sezona": "2016./17.",
+      "prvak": "Cedevita Zagreb",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Cibona Zagreb"
+    },
+    {
+      "sezona": "2017./18.",
+      "prvak": "Cedevita Zagreb",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Cibona Zagreb"
+    },
+    {
+      "sezona": "2018./19.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "4:0",
+      "doprvak": "Cedevita Zagreb"
+    },
+    {
+      "sezona": "2019./20.",
+      "prvak": "nije igrano radi pandemije COVID-19 u svijetu i Hrvatskoj, sezona prekinuta",
+      "zavrsna_serija": "nije igrano radi pandemije COVID-19 u svijetu i Hrvatskoj, sezona prekinuta",
+      "doprvak": "nije igrano radi pandemije COVID-19 u svijetu i Hrvatskoj, sezona prekinuta"
+    },
+    {
+      "sezona": "2020./21.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Split"
+    },
+    {
+      "sezona": "2021./22.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Zadar"
+    },
+    {
+      "sezona": "2022./23.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:0",
+      "doprvak": "Split"
+    },
+    {
+      "sezona": "2023./24.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Split"
+    },
+    {
+      "sezona": "2024./25.",
+      "prvak": "Zadar",
+      "zavrsna_serija": "3:1",
+      "doprvak": "Split"
+    },
+    {
+      "sezona": "2025./26.",
+      "prvak": "Cibona Zagreb",
+      "zavrsna_serija": "3:2",
+      "doprvak": "Zadar"
+    }
+  ],
+  "meta": {
+    "title": "Prvaci Hrvatske u košarci (Premijer liga) - Free Download",
+    "description": "Pobjednici hrvatskog košarkaškog prvenstva po sezonama od 1992., s rezultatom završne serije i doprvakom. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prvaci Hrvatske u košarci (Premijer liga) | ListBase",
+    "seo_description": "Download Prvaci Hrvatske u košarci (Premijer liga) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Premijer_liga_(košarka)"
+    ]
+  }
+}
