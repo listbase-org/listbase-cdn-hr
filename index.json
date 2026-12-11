@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-11T02:20:55.745Z",
-  "total_datasets": 562,
-  "total_records": 836824,
+  "generated": "2026-12-11T02:21:05.383Z",
+  "total_datasets": 563,
+  "total_records": 836852,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -13142,6 +13142,30 @@
         "xlsx": {
           "name": "hr-najbolji-strijelci-hnl-po-sezonama_HR.xlsx",
           "size": 8042
+        }
+      }
+    },
+    {
+      "id": "hr-najbolji-strijelci-hnl-svih-vremena",
+      "name": "Najbolji strijelci HNL-a svih vremena",
+      "category": "sports",
+      "record_count": 28,
+      "columns": [
+        "rang",
+        "nogometas",
+        "broj_golova"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Prva_HNL",
+      "updated": "2026-12",
+      "size": 3978,
+      "files": {
+        "csv": {
+          "name": "hr-najbolji-strijelci-hnl-svih-vremena_HR.csv",
+          "size": 791
+        },
+        "xlsx": {
+          "name": "hr-najbolji-strijelci-hnl-svih-vremena_HR.xlsx",
+          "size": 7473
         }
       }
     },
