@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-14T02:26:17.110Z",
-  "total_datasets": 565,
-  "total_records": 836899,
+  "generated": "2026-12-14T02:26:25.684Z",
+  "total_datasets": 566,
+  "total_records": 836965,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -5268,6 +5268,29 @@
         "xlsx": {
           "name": "hr-skladatelji_HR.xlsx",
           "size": 7349
+        }
+      }
+    },
+    {
+      "id": "hr-splitski-festival-pobjednici",
+      "name": "Splitski festival – pobjednici po godinama",
+      "category": "music",
+      "record_count": 66,
+      "columns": [
+        "godina",
+        "pobjednik"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Festival_zabavne_glazbe_Split",
+      "updated": "2026-12",
+      "size": 6500,
+      "files": {
+        "csv": {
+          "name": "hr-splitski-festival-pobjednici_HR.csv",
+          "size": 2005
+        },
+        "xlsx": {
+          "name": "hr-splitski-festival-pobjednici_HR.xlsx",
+          "size": 8258
         }
       }
     },
