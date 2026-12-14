@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-11T02:21:05.383Z",
-  "total_datasets": 563,
-  "total_records": 836852,
+  "generated": "2026-12-14T02:26:08.282Z",
+  "total_datasets": 564,
+  "total_records": 836871,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -4239,6 +4239,31 @@
         "xlsx": {
           "name": "hr-dvorci-po-zupanijama_HR.xlsx",
           "size": 10385
+        }
+      }
+    },
+    {
+      "id": "hr-hrvatski-knezovi-ranog-srednjeg-vijeka",
+      "name": "Hrvatski knezovi ranog srednjeg vijeka (Primorska i Panonska Hrvatska)",
+      "category": "history",
+      "record_count": 19,
+      "columns": [
+        "vladar",
+        "vladavina",
+        "podrucje",
+        "napomena"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Hrvatski_vladari",
+      "updated": "2026-12",
+      "size": 4990,
+      "files": {
+        "csv": {
+          "name": "hr-hrvatski-knezovi-ranog-srednjeg-vijeka_HR.csv",
+          "size": 1565
+        },
+        "xlsx": {
+          "name": "hr-hrvatski-knezovi-ranog-srednjeg-vijeka_HR.xlsx",
+          "size": 7668
         }
       }
     },
