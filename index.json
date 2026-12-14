@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-14T02:26:08.282Z",
-  "total_datasets": 564,
-  "total_records": 836871,
+  "generated": "2026-12-14T02:26:17.110Z",
+  "total_datasets": 565,
+  "total_records": 836899,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -5123,6 +5123,31 @@
         "xlsx": {
           "name": "hr-eurovizija_HR.xlsx",
           "size": 8920
+        }
+      }
+    },
+    {
+      "id": "hr-krapinski-festival-popularne-popevke",
+      "name": "Festival kajkavskih popevki Krapina – popularne popevke",
+      "category": "music",
+      "record_count": 28,
+      "columns": [
+        "popevka",
+        "stihovi",
+        "glazba",
+        "godina"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Festival_kajkavskih_popevki_Krapina",
+      "updated": "2026-12",
+      "size": 5712,
+      "files": {
+        "csv": {
+          "name": "hr-krapinski-festival-popularne-popevke_HR.csv",
+          "size": 1759
+        },
+        "xlsx": {
+          "name": "hr-krapinski-festival-popularne-popevke_HR.xlsx",
+          "size": 7947
         }
       }
     },

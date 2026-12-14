@@ -1,0 +1,214 @@
+{
+  "id": "hr-krapinski-festival-popularne-popevke",
+  "name": "Festival kajkavskih popevki Krapina – popularne popevke",
+  "title": "Festival kajkavskih popevki Krapina – popularne popevke",
+  "description": "Izbor popularnih kajkavskih popevki izvedenih na Festivalu kajkavskih popevki u Krapini, s autorima stihova i glazbe te godinom izvedbe.",
+  "category": "music",
+  "source": "https://hr.wikipedia.org/wiki/Festival_kajkavskih_popevki_Krapina",
+  "source_url": "https://hr.wikipedia.org/wiki/Festival_kajkavskih_popevki_Krapina",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "popevka",
+      "label": "Popevka",
+      "type": "string"
+    },
+    {
+      "key": "stihovi",
+      "label": "Stihovi",
+      "type": "string"
+    },
+    {
+      "key": "glazba",
+      "label": "Glazba",
+      "type": "string"
+    },
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "popevka": "Pod starim krovovima",
+      "stihovi": "Drago Britvić",
+      "glazba": "Marko Novosel",
+      "godina": 1966
+    },
+    {
+      "popevka": "Mužikaši",
+      "stihovi": "Mirko Radušić",
+      "glazba": "Ivo Robić",
+      "godina": 1966
+    },
+    {
+      "popevka": "Na Sleme",
+      "stihovi": "Stjepan Jakševac",
+      "glazba": "Rudolf Mahalup",
+      "godina": 1966
+    },
+    {
+      "popevka": "Zagorska klet",
+      "stihovi": "Dragica Vragović",
+      "glazba": "Viktor Crnek",
+      "godina": 1966
+    },
+    {
+      "popevka": "Vužgi",
+      "stihovi": "Pajo Kanižaj",
+      "glazba": "Ivica Stamać",
+      "godina": 1967
+    },
+    {
+      "popevka": "Za zbogom",
+      "stihovi": "Dragutin Domjanić",
+      "glazba": "Marija Radić",
+      "godina": 1968
+    },
+    {
+      "popevka": "Hrvatski kraj",
+      "stihovi": "Pajo Kanižaj",
+      "glazba": "Mario Bogliuni",
+      "godina": 1968
+    },
+    {
+      "popevka": "Kam da se pojde",
+      "stihovi": "Stjepan Jakševac",
+      "glazba": "Miroslav Gavrilović",
+      "godina": 1968
+    },
+    {
+      "popevka": "Tancaj, tancaj",
+      "stihovi": "Viki Glovacki",
+      "glazba": "Vilibald-Vili Čaklec",
+      "godina": 1968
+    },
+    {
+      "popevka": "Prim’te dečki",
+      "stihovi": "Pajo Kanižaj",
+      "glazba": "Vilibald-Vili Čaklec",
+      "godina": 1969
+    },
+    {
+      "popevka": "Suza za zagorske brege",
+      "stihovi": "Ana Bešenić",
+      "glazba": "Zvonko Špišić",
+      "godina": 1969
+    },
+    {
+      "popevka": "Dobro mi došel prijatel",
+      "stihovi": "Viki Glovacki",
+      "glazba": "Vilibald-Vili Čaklec",
+      "godina": 1970
+    },
+    {
+      "popevka": "Dugo me ni bilo",
+      "stihovi": "Drago Britvić",
+      "glazba": "Arsen Dedić",
+      "godina": 1971
+    },
+    {
+      "popevka": "Mi smo tu navek",
+      "stihovi": "Jura Stubičanec",
+      "glazba": "Vilibald-Vili Čaklec",
+      "godina": 1971
+    },
+    {
+      "popevka": "Mi smo dečki",
+      "stihovi": "Ivica Krajač",
+      "glazba": "Nikica Kalogjera",
+      "godina": 1972
+    },
+    {
+      "popevka": "Angeluš",
+      "stihovi": "Jura Stubičanec",
+      "glazba": "Arsen Dedić",
+      "godina": 1972
+    },
+    {
+      "popevka": "Zagorski nokturno",
+      "stihovi": "Drago Bahun",
+      "glazba": "Božo Potočnik",
+      "godina": 1975
+    },
+    {
+      "popevka": "Turopoljski svati",
+      "stihovi": "Drago Bahun",
+      "glazba": "Božo Potočnik",
+      "godina": 1976
+    },
+    {
+      "popevka": "Katarinčice",
+      "stihovi": "Jura Stubičanec",
+      "glazba": "Đelo Jusić",
+      "godina": 1978
+    },
+    {
+      "popevka": "Oko jene hiže navek tiči lete",
+      "stihovi": "Drago Britvić",
+      "glazba": "Arsen Dedić",
+      "godina": 1980
+    },
+    {
+      "popevka": "Tam od Sutle idu svati",
+      "stihovi": "Saša Galić",
+      "glazba": "Mario Bogliuni",
+      "godina": 1980
+    },
+    {
+      "popevka": "Popevka za ljubav",
+      "stihovi": "Mišo Doležal",
+      "glazba": "Vilibald-Vili Čaklec",
+      "godina": 1986
+    },
+    {
+      "popevka": "Pri staroj vuri",
+      "stihovi": "Joža Prudeus",
+      "glazba": "Siniša Leopold",
+      "godina": 1987
+    },
+    {
+      "popevka": "Kaj nam pak moreju",
+      "stihovi": "Mišo Doležal",
+      "glazba": "Nikica Kalogjera",
+      "godina": 1989
+    },
+    {
+      "popevka": "Za vse pajdaše stare",
+      "stihovi": "Drago Britvić",
+      "glazba": "Zvonko Presečki",
+      "godina": 1989
+    },
+    {
+      "popevka": "A Sutla si teče",
+      "stihovi": "Drago Britvić",
+      "glazba": "Nikica Kalogjera",
+      "godina": 1990
+    },
+    {
+      "popevka": "Šestinske ambrele",
+      "stihovi": "Jura Stubičanec",
+      "glazba": "Arsen Dedić",
+      "godina": 1990
+    },
+    {
+      "popevka": "Vse počinje v zagorju",
+      "stihovi": "Nada Vukić",
+      "glazba": "Siniša Doronjga",
+      "godina": 1995
+    }
+  ],
+  "meta": {
+    "title": "Festival kajkavskih popevki Krapina – popularne popevke - Free Download",
+    "description": "Izbor popularnih kajkavskih popevki izvedenih na Festivalu kajkavskih popevki u Krapini, s autorima stihova i glazbe te godinom izvedbe. Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Festival kajkavskih popevki Krapina – popularne popevke | ListBase",
+    "seo_description": "Download Festival kajkavskih popevki Krapina – popularne popevke — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Festival_kajkavskih_popevki_Krapina"
+    ]
+  }
+}
