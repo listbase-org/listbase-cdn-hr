@@ -1,0 +1,142 @@
+{
+  "id": "hr-povijesne-bitke-na-podrucju-hrvatske",
+  "name": "Povijesne bitke na području Hrvatske (do 1945.)",
+  "title": "Povijesne bitke na području Hrvatske (do 1945.)",
+  "description": "Bitke i vojni sukobi na području današnje Hrvatske od antike do Drugoga svjetskog rata s godinom, mjestom i ratom kojem pripadaju (Wikidata / hrvatska Wikipedija).",
+  "category": "history",
+  "source": "https://query.wikidata.org/",
+  "source_url": "https://query.wikidata.org/",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "bitka",
+      "label": "Bitka",
+      "type": "string"
+    },
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "mjesto",
+      "label": "Mjesto",
+      "type": "string"
+    },
+    {
+      "key": "rat_ili_sukob",
+      "label": "Rat Ili Sukob",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bitka": "Bitka kod Murse",
+      "godina": 351,
+      "mjesto": "Hrvatska",
+      "rat_ili_sukob": "",
+      "wikidata": "Q1424076"
+    },
+    {
+      "bitka": "Bitka kod Makarske 18. rujna 887.",
+      "godina": 887,
+      "mjesto": "Makarska",
+      "rat_ili_sukob": "Hrvatsko-mletački ratovi",
+      "wikidata": "Q12627973"
+    },
+    {
+      "bitka": "Bitka na Gvozdu",
+      "godina": 1097,
+      "mjesto": "Hrvatska",
+      "rat_ili_sukob": "",
+      "wikidata": "Q842361"
+    },
+    {
+      "bitka": "Bitka na Grobničkom polju",
+      "godina": 1242,
+      "mjesto": "Rijeka",
+      "rat_ili_sukob": "Tatarski pohod na Europu",
+      "wikidata": "Q2893431"
+    },
+    {
+      "bitka": "Bitka kod Bliske",
+      "godina": 1322,
+      "mjesto": "Trogir",
+      "rat_ili_sukob": "",
+      "wikidata": "Q4870499"
+    },
+    {
+      "bitka": "Bitka kod Dubice",
+      "godina": 1513,
+      "mjesto": "Hrvatska Dubica",
+      "rat_ili_sukob": "Osmanski ratovi u Europi",
+      "wikidata": "Q18712913"
+    },
+    {
+      "bitka": "Osmanski napad na Brač 1571.",
+      "godina": 1571,
+      "mjesto": "Brač",
+      "rat_ili_sukob": "Ciparski rat",
+      "wikidata": "Q97945483"
+    },
+    {
+      "bitka": "Bitka kod Bresta 1592.",
+      "godina": 1592,
+      "mjesto": "Brest Pokupski",
+      "rat_ili_sukob": "Osmanski ratovi u Europi",
+      "wikidata": "Q17515442"
+    },
+    {
+      "bitka": "Bitka kod Siska",
+      "godina": 1593,
+      "mjesto": "Sisak",
+      "rat_ili_sukob": "Osmanski ratovi u Europi",
+      "wikidata": "Q701335"
+    },
+    {
+      "bitka": "Bitka kraj Jurjevih Stijena 1663.",
+      "godina": 1663,
+      "mjesto": "Otočac",
+      "rat_ili_sukob": "Habsburško-turski rat 1663. – 1664.",
+      "wikidata": "Q20526364"
+    },
+    {
+      "bitka": "Napad NOVJ-a na Glinu 1943.",
+      "godina": 1943,
+      "mjesto": "Glina",
+      "rat_ili_sukob": "",
+      "wikidata": "Q46002"
+    },
+    {
+      "bitka": "Bitka za Našice 1944.",
+      "godina": 1944,
+      "mjesto": "Našice",
+      "rat_ili_sukob": "Drugi svjetski rat u Jugoslaviji",
+      "wikidata": "Q25801"
+    },
+    {
+      "bitka": "Oslobođenje Zagreba",
+      "godina": 1945,
+      "mjesto": "",
+      "rat_ili_sukob": "Drugi svjetski rat u Jugoslaviji",
+      "wikidata": "Q24081305"
+    }
+  ],
+  "meta": {
+    "title": "Povijesne bitke na području Hrvatske (do 1945.) - Free Download",
+    "description": "Bitke i vojni sukobi na području današnje Hrvatske od antike do Drugoga svjetskog rata s godinom, mjestom i ratom kojem pripadaju (Wikidata / hrvatska Wikipedija). Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Povijesne bitke na području Hrvatske (do 1945.) | ListBase",
+    "seo_description": "Download Povijesne bitke na području Hrvatske (do 1945.) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/"
+    ]
+  }
+}

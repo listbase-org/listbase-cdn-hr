@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-14T02:26:25.684Z",
-  "total_datasets": 566,
-  "total_records": 836965,
+  "generated": "2026-12-15T02:18:06.433Z",
+  "total_datasets": 567,
+  "total_records": 836978,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -4440,6 +4440,32 @@
         "xlsx": {
           "name": "hr-operacije-domovinski-rat_HR.xlsx",
           "size": 8879
+        }
+      }
+    },
+    {
+      "id": "hr-povijesne-bitke-na-podrucju-hrvatske",
+      "name": "Povijesne bitke na području Hrvatske (do 1945.)",
+      "category": "history",
+      "record_count": 13,
+      "columns": [
+        "bitka",
+        "godina",
+        "mjesto",
+        "rat_ili_sukob",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 4056,
+      "files": {
+        "csv": {
+          "name": "hr-povijesne-bitke-na-podrucju-hrvatske_HR.csv",
+          "size": 1022
+        },
+        "xlsx": {
+          "name": "hr-povijesne-bitke-na-podrucju-hrvatske_HR.xlsx",
+          "size": 7523
         }
       }
     },
