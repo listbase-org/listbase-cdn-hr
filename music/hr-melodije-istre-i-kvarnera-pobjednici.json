@@ -1,0 +1,311 @@
+{
+  "id": "hr-melodije-istre-i-kvarnera-pobjednici",
+  "name": "Melodije Istre i Kvarnera – pobjednici festivala",
+  "title": "Melodije Istre i Kvarnera – pobjednici festivala",
+  "description": "Pobjednički izvođači i pjesme festivala Melodije Istre i Kvarnera po godinama od 1964. (godine kad se festival nije održao su izostavljene).",
+  "category": "music",
+  "source": "https://hr.wikipedia.org/wiki/Melodije_Istre_i_Kvarnera",
+  "source_url": "https://hr.wikipedia.org/wiki/Melodije_Istre_i_Kvarnera",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "izvodjac",
+      "label": "Izvodjac",
+      "type": "string"
+    },
+    {
+      "key": "pjesma",
+      "label": "Pjesma",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 1964,
+      "izvodjac": "Ana Štefok",
+      "pjesma": "Nade"
+    },
+    {
+      "godina": 1965,
+      "izvodjac": "Arsen Dedić",
+      "pjesma": "Ostani tu"
+    },
+    {
+      "godina": 1966,
+      "izvodjac": "Ira Kraljić i Dinko Banić",
+      "pjesma": "Bokaleta"
+    },
+    {
+      "godina": 1967,
+      "izvodjac": "Ira Kraljić",
+      "pjesma": "Otišal je opet brodit"
+    },
+    {
+      "godina": 1968,
+      "izvodjac": "Toni Kljaković",
+      "pjesma": "Urinjska baklja"
+    },
+    {
+      "godina": 1969,
+      "izvodjac": "Toni Kljaković i Tomislav Borić",
+      "pjesma": "Samanj"
+    },
+    {
+      "godina": 1970,
+      "izvodjac": "Tomislav Borić i Toni Kljaković",
+      "pjesma": "Kartulina z Kraljevice"
+    },
+    {
+      "godina": 1971,
+      "izvodjac": "Toni Kljaković",
+      "pjesma": "Ognjišće"
+    },
+    {
+      "godina": 1972,
+      "izvodjac": "Mirko Cetinski",
+      "pjesma": "Kupil san ti prstenac"
+    },
+    {
+      "godina": 1973,
+      "izvodjac": "Toni Kljaković i Vokalni kvarter Rivijera",
+      "pjesma": "Tršački prošijani"
+    },
+    {
+      "godina": 1974,
+      "izvodjac": "Aldo Galeazzi i Vokalni ansambl Rivijera",
+      "pjesma": "Lipo j' vino pit, ma još je lipše neč"
+    },
+    {
+      "godina": 1975,
+      "izvodjac": "Toni Kljaković",
+      "pjesma": "Nebuloza"
+    },
+    {
+      "godina": 1976,
+      "izvodjac": "Milka Čakarun-Lenac i Grupa 777",
+      "pjesma": "Nevera s Kvarnera"
+    },
+    {
+      "godina": 1977,
+      "izvodjac": "Bety Jurković",
+      "pjesma": "Bulin"
+    },
+    {
+      "godina": 1978,
+      "izvodjac": "Milka Čakarun-Lenac i Aldo Galeazzi",
+      "pjesma": "Ča smo mi"
+    },
+    {
+      "godina": 1979,
+      "izvodjac": "Aldo Galeazzi",
+      "pjesma": "Stara pojka"
+    },
+    {
+      "godina": 1980,
+      "izvodjac": "Miroslav Paškvan",
+      "pjesma": "Preša"
+    },
+    {
+      "godina": 1981,
+      "izvodjac": "Ljiljana Budičin-Manestar i Angelo Tarticchio",
+      "pjesma": "Andemo in barca"
+    },
+    {
+      "godina": 1982,
+      "izvodjac": "Bety Jurković",
+      "pjesma": "Svati"
+    },
+    {
+      "godina": 1983,
+      "izvodjac": "Lidija Percan",
+      "pjesma": "Con lui in motocicleta"
+    },
+    {
+      "godina": 1984,
+      "izvodjac": "Vesna Nežić Ružić",
+      "pjesma": "Kanat od vina"
+    },
+    {
+      "godina": 1985,
+      "izvodjac": "Toni Kljaković",
+      "pjesma": "Spomen na ćaću"
+    },
+    {
+      "godina": 1986,
+      "izvodjac": "Ira Kraljić i Aldo Galeazzi",
+      "pjesma": "Boćar"
+    },
+    {
+      "godina": 1993,
+      "izvodjac": "Đani Maršan i Mirko Cetinski",
+      "pjesma": "Adio Bionda"
+    },
+    {
+      "godina": 1994,
+      "izvodjac": "Đani Maršan i Darko Štifanić",
+      "pjesma": "E la barca va"
+    },
+    {
+      "godina": 1995,
+      "izvodjac": "Alen Vitasović",
+      "pjesma": "Samo Bog te moga učiniti"
+    },
+    {
+      "godina": 1996,
+      "izvodjac": "Radojka Šverko",
+      "pjesma": "Bracolet"
+    },
+    {
+      "godina": 1997,
+      "izvodjac": "Radojka Šverko",
+      "pjesma": "Plače stara lesa"
+    },
+    {
+      "godina": 1998,
+      "izvodjac": "Radojka Šverko",
+      "pjesma": "Kad san ti bila"
+    },
+    {
+      "godina": 1999,
+      "izvodjac": "Karin Kuljanić",
+      "pjesma": "Neka jubav moja sa"
+    },
+    {
+      "godina": 2000,
+      "izvodjac": "Mladen Grdović",
+      "pjesma": "Grdovići ribari"
+    },
+    {
+      "godina": 2002,
+      "izvodjac": "Karin Kuljanić i Đani Maršan",
+      "pjesma": "Večeri boje naranče"
+    },
+    {
+      "godina": 2003,
+      "izvodjac": "Gina Picinić",
+      "pjesma": "Da mi je s tobun prošećat"
+    },
+    {
+      "godina": 2004,
+      "izvodjac": "Karin Kuljanić i Mirjana Bobuš",
+      "pjesma": "Tribalo bi zakantat"
+    },
+    {
+      "godina": 2005,
+      "izvodjac": "Karin Kuljanić",
+      "pjesma": "Ja san za te rojena"
+    },
+    {
+      "godina": 2006,
+      "izvodjac": "Voljen Grbac, Mirko Cetinski i Joso Butorac",
+      "pjesma": "Prošeći se z manun po Kvarneru"
+    },
+    {
+      "godina": 2007,
+      "izvodjac": "Gina Picinić",
+      "pjesma": "Barka lipog imena"
+    },
+    {
+      "godina": 2008,
+      "izvodjac": "Mario Battifiaca",
+      "pjesma": "Prihajan doma"
+    },
+    {
+      "godina": 2009,
+      "izvodjac": "Vivien Galletta i Voljen Grbac",
+      "pjesma": "Kvarneriana"
+    },
+    {
+      "godina": 2010,
+      "izvodjac": "Klapa SOL",
+      "pjesma": "Boduli su duša od Kvarnera"
+    },
+    {
+      "godina": 2011,
+      "izvodjac": "Alen Polić i ansambl Kaljina",
+      "pjesma": "Črna"
+    },
+    {
+      "godina": 2012,
+      "izvodjac": "Klapa SOL",
+      "pjesma": "Dalmacija di Kvarner bušiva"
+    },
+    {
+      "godina": 2013,
+      "izvodjac": "Gina Picinić",
+      "pjesma": "Ma ši te ki ča za me pita"
+    },
+    {
+      "godina": 2014,
+      "izvodjac": "Mirjana Bobuš",
+      "pjesma": "Molitva za te"
+    },
+    {
+      "godina": 2015,
+      "izvodjac": "Voljen Grbac i Joso Butorac",
+      "pjesma": "Tu san rojen"
+    },
+    {
+      "godina": 2016,
+      "izvodjac": "Joso Butorac",
+      "pjesma": "Ružica"
+    },
+    {
+      "godina": 2017,
+      "izvodjac": "Joso Butorac, Voljen Grbac i Edi Šegota",
+      "pjesma": "Živet će vavik naša beseda"
+    },
+    {
+      "godina": 2018,
+      "izvodjac": "Voljen Grbac i Matej Prpić",
+      "pjesma": "Mama fala ti"
+    },
+    {
+      "godina": 2019,
+      "izvodjac": "Joso Butorac",
+      "pjesma": "Primorska arija"
+    },
+    {
+      "godina": 2020,
+      "izvodjac": "Tedi Grubica",
+      "pjesma": "Fala ti ča si blizu"
+    },
+    {
+      "godina": 2021,
+      "izvodjac": "Nevia Rigutto, Duško Jeličić, Tamara Brusić i Mauro Staraj",
+      "pjesma": "Da bimo i k letu"
+    },
+    {
+      "godina": 2022,
+      "izvodjac": "Karin Kuljanić",
+      "pjesma": "Fala ti na jubavi"
+    },
+    {
+      "godina": 2023,
+      "izvodjac": "Joso Butorac, Voljen Grbac i klapa Tić",
+      "pjesma": "Suza s Kvarnera"
+    },
+    {
+      "godina": 2024,
+      "izvodjac": "Dino Guščić, Matej Plavček i Jure Kaurloto",
+      "pjesma": "Tri mladića"
+    }
+  ],
+  "meta": {
+    "title": "Melodije Istre i Kvarnera – pobjednici festivala - Free Download",
+    "description": "Pobjednički izvođači i pjesme festivala Melodije Istre i Kvarnera po godinama od 1964. (godine kad se festival nije održao su izostavljene). Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Melodije Istre i Kvarnera – pobjednici festivala | ListBase",
+    "seo_description": "Download Melodije Istre i Kvarnera – pobjednici festivala — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Melodije_Istre_i_Kvarnera"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-15T02:18:06.433Z",
-  "total_datasets": 567,
-  "total_records": 836978,
+  "generated": "2026-12-15T02:25:28.440Z",
+  "total_datasets": 568,
+  "total_records": 837032,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -5199,6 +5199,30 @@
         "xlsx": {
           "name": "hr-melodije-hrvatskog-jadrana-skladbe_HR.xlsx",
           "size": 8728
+        }
+      }
+    },
+    {
+      "id": "hr-melodije-istre-i-kvarnera-pobjednici",
+      "name": "Melodije Istre i Kvarnera – pobjednici festivala",
+      "category": "music",
+      "record_count": 54,
+      "columns": [
+        "godina",
+        "izvodjac",
+        "pjesma"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Melodije_Istre_i_Kvarnera",
+      "updated": "2026-12",
+      "size": 7801,
+      "files": {
+        "csv": {
+          "name": "hr-melodije-istre-i-kvarnera-pobjednici_HR.csv",
+          "size": 2810
+        },
+        "xlsx": {
+          "name": "hr-melodije-istre-i-kvarnera-pobjednici_HR.xlsx",
+          "size": 8784
         }
       }
     },
