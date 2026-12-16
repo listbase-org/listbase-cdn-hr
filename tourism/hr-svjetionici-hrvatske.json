@@ -1,0 +1,520 @@
+{
+  "id": "hr-svjetionici-hrvatske",
+  "name": "Svjetionici u Hrvatskoj",
+  "title": "Svjetionici u Hrvatskoj",
+  "description": "Svjetionici na hrvatskoj obali i otocima s mjestom, godinom izgradnje, visinom (m) i koordinatama (Wikidata).",
+  "category": "tourism",
+  "source": "https://query.wikidata.org/",
+  "source_url": "https://query.wikidata.org/",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "naziv",
+      "label": "Naziv",
+      "type": "string"
+    },
+    {
+      "key": "mjesto",
+      "label": "Mjesto",
+      "type": "string"
+    },
+    {
+      "key": "godina_izgradnje",
+      "label": "Godina Izgradnje",
+      "type": "number"
+    },
+    {
+      "key": "visina_m",
+      "label": "Visina M",
+      "type": "number"
+    },
+    {
+      "key": "lat",
+      "label": "Lat",
+      "type": "number"
+    },
+    {
+      "key": "lon",
+      "label": "Lon",
+      "type": "number"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "naziv": "Spomenik palim pomorcima",
+      "mjesto": "Split",
+      "godina_izgradnje": 1958,
+      "visina_m": 38,
+      "lat": 43.50083,
+      "lon": 16.44306,
+      "wikidata": "Q28376019"
+    },
+    {
+      "naziv": "Svjetionik Hrid Blitvenica",
+      "mjesto": "",
+      "godina_izgradnje": 1872,
+      "visina_m": 21,
+      "lat": 43.62525,
+      "lon": 15.5745,
+      "wikidata": "Q20949083"
+    },
+    {
+      "naziv": "Svjetionik Hrid Mulo",
+      "mjesto": "",
+      "godina_izgradnje": "",
+      "visina_m": 18,
+      "lat": 43.51444,
+      "lon": 15.91861,
+      "wikidata": "Q55497316"
+    },
+    {
+      "naziv": "Svjetionik Hrid Porer",
+      "mjesto": "Medulin",
+      "godina_izgradnje": 1833,
+      "visina_m": 31,
+      "lat": 44.75806,
+      "lon": 13.89075,
+      "wikidata": "Q28922487"
+    },
+    {
+      "naziv": "Svjetionik Hrid Sv. Ivan na pučini",
+      "mjesto": "Rovinj",
+      "godina_izgradnje": 1853,
+      "visina_m": 15,
+      "lat": 45.04296,
+      "lon": 13.61423,
+      "wikidata": "Q28376007"
+    },
+    {
+      "naziv": "Svjetionik Hrid Zaglav",
+      "mjesto": "Cres",
+      "godina_izgradnje": 1876,
+      "visina_m": 15,
+      "lat": 44.92112,
+      "lon": 14.28841,
+      "wikidata": "Q28922572"
+    },
+    {
+      "naziv": "Svjetionik Hridi Grebeni",
+      "mjesto": "Dubrovnik",
+      "godina_izgradnje": 1872,
+      "visina_m": 13,
+      "lat": 42.65167,
+      "lon": 18.04778,
+      "wikidata": "Q28376013"
+    },
+    {
+      "naziv": "Svjetionik Luka Slano, Donji rt",
+      "mjesto": "Slano",
+      "godina_izgradnje": 1875,
+      "visina_m": "",
+      "lat": 42.776,
+      "lon": 17.8718,
+      "wikidata": "Q97289563"
+    },
+    {
+      "naziv": "Svjetionik Mlaka",
+      "mjesto": "Rijeka",
+      "godina_izgradnje": 1878,
+      "visina_m": 38,
+      "lat": 45.33361,
+      "lon": 14.42028,
+      "wikidata": "Q55430632"
+    },
+    {
+      "naziv": "Svjetionik Otok Susak",
+      "mjesto": "Susak",
+      "godina_izgradnje": 1881,
+      "visina_m": 12,
+      "lat": 44.51205,
+      "lon": 14.30489,
+      "wikidata": "Q55450472"
+    },
+    {
+      "naziv": "Svjetionik Otok Sušac",
+      "mjesto": "Lastovo",
+      "godina_izgradnje": 1878,
+      "visina_m": 17,
+      "lat": 42.75028,
+      "lon": 16.48972,
+      "wikidata": "Q55595818"
+    },
+    {
+      "naziv": "Svjetionik Otok Vir",
+      "mjesto": "Vir",
+      "godina_izgradnje": 1881,
+      "visina_m": 21,
+      "lat": 44.30333,
+      "lon": 15.02611,
+      "wikidata": "Q55463033"
+    },
+    {
+      "naziv": "Svjetionik Otočić Babac",
+      "mjesto": "Pašman",
+      "godina_izgradnje": 1874,
+      "visina_m": 6,
+      "lat": 43.95667,
+      "lon": 15.39472,
+      "wikidata": "Q55470251"
+    },
+    {
+      "naziv": "Svjetionik Otočić Daksa",
+      "mjesto": "Dubrovnik",
+      "godina_izgradnje": "",
+      "visina_m": 5,
+      "lat": 42.67028,
+      "lon": 18.05556,
+      "wikidata": "Q55620536"
+    },
+    {
+      "naziv": "Svjetionik Otočić Glavat",
+      "mjesto": "Lastovo",
+      "godina_izgradnje": 1884,
+      "visina_m": 19,
+      "lat": 42.76556,
+      "lon": 17.14583,
+      "wikidata": "Q55619168"
+    },
+    {
+      "naziv": "Svjetionik Otočić Grujica",
+      "mjesto": "",
+      "godina_izgradnje": 1873,
+      "visina_m": 15,
+      "lat": 44.40944,
+      "lon": 14.56889,
+      "wikidata": "Q55452261"
+    },
+    {
+      "naziv": "Svjetionik Otočić Host",
+      "mjesto": "Vis",
+      "godina_izgradnje": 1873,
+      "visina_m": 11,
+      "lat": 43.07639,
+      "lon": 16.20472,
+      "wikidata": "Q55554744"
+    },
+    {
+      "naziv": "Svjetionik Otočić Murvica",
+      "mjesto": "",
+      "godina_izgradnje": 1896,
+      "visina_m": 7,
+      "lat": 43.46693,
+      "lon": 16.05659,
+      "wikidata": "Q55499089"
+    },
+    {
+      "naziv": "Svjetionik Otočić Olipa",
+      "mjesto": "",
+      "godina_izgradnje": "",
+      "visina_m": "",
+      "lat": 42.75833,
+      "lon": 17.78167,
+      "wikidata": "Q97289566"
+    },
+    {
+      "naziv": "Svjetionik Otočić Palagruža",
+      "mjesto": "Splitsko-dalmatinska županija",
+      "godina_izgradnje": 1875,
+      "visina_m": 23,
+      "lat": 42.39257,
+      "lon": 16.25571,
+      "wikidata": "Q28376003"
+    },
+    {
+      "naziv": "Svjetionik Otočić Pločica",
+      "mjesto": "Korčula",
+      "godina_izgradnje": 1887,
+      "visina_m": 13,
+      "lat": 43.03056,
+      "lon": 16.81639,
+      "wikidata": "Q55585321"
+    },
+    {
+      "naziv": "Svjetionik Otočić Pokonji dol",
+      "mjesto": "Hvar",
+      "godina_izgradnje": 1872,
+      "visina_m": 15,
+      "lat": 43.1565,
+      "lon": 16.45275,
+      "wikidata": "Q28375443"
+    },
+    {
+      "naziv": "Svjetionik Otočić Prišnjak",
+      "mjesto": "Murter-Kornati",
+      "godina_izgradnje": "",
+      "visina_m": 12,
+      "lat": 43.82561,
+      "lon": 15.55874,
+      "wikidata": "Q28922581"
+    },
+    {
+      "naziv": "Svjetionik Otočić Sestrica Vela - Korčula",
+      "mjesto": "Korčula",
+      "godina_izgradnje": 1871,
+      "visina_m": 11,
+      "lat": 42.9625,
+      "lon": 17.20778,
+      "wikidata": "Q55580958"
+    },
+    {
+      "naziv": "Svjetionik Otočić Sv. Andrija",
+      "mjesto": "Dubrovačko-neretvanska županija",
+      "godina_izgradnje": "",
+      "visina_m": 17,
+      "lat": 42.64652,
+      "lon": 17.95139,
+      "wikidata": "Q28375965"
+    },
+    {
+      "naziv": "Svjetionik Otočić Tri Sestrice - Rivanj",
+      "mjesto": "Rivanj",
+      "godina_izgradnje": 1899,
+      "visina_m": 16,
+      "lat": 44.17222,
+      "lon": 15.01194,
+      "wikidata": "Q55463532"
+    },
+    {
+      "naziv": "Svjetionik Otočić Trstenik",
+      "mjesto": "Cres",
+      "godina_izgradnje": 1873,
+      "visina_m": 12,
+      "lat": 44.66861,
+      "lon": 14.57806,
+      "wikidata": "Q28922575"
+    },
+    {
+      "naziv": "Svjetionik Oštri rat",
+      "mjesto": "Zadar",
+      "godina_izgradnje": 1869,
+      "visina_m": 14,
+      "lat": 44.13,
+      "lon": 15.20417,
+      "wikidata": "Q55465073"
+    },
+    {
+      "naziv": "Svjetionik Poluotok Sv. Petar",
+      "mjesto": "Makarska",
+      "godina_izgradnje": 1884,
+      "visina_m": 14,
+      "lat": 43.29472,
+      "lon": 17.00861,
+      "wikidata": "Q45023977"
+    },
+    {
+      "naziv": "Svjetionik Rt Crna punta",
+      "mjesto": "Raša",
+      "godina_izgradnje": 1873,
+      "visina_m": 9,
+      "lat": 44.95722,
+      "lon": 14.14556,
+      "wikidata": "Q55424040"
+    },
+    {
+      "naziv": "Svjetionik Rt Jadrija",
+      "mjesto": "Jadrija",
+      "godina_izgradnje": 1871,
+      "visina_m": 11,
+      "lat": 43.72167,
+      "lon": 15.85028,
+      "wikidata": "Q55496420"
+    },
+    {
+      "naziv": "Svjetionik Rt Lovišće",
+      "mjesto": "",
+      "godina_izgradnje": 1874,
+      "visina_m": "",
+      "lat": 43.04667,
+      "lon": 17.00667,
+      "wikidata": "Q83810598"
+    },
+    {
+      "naziv": "Svjetionik Rt Marlera",
+      "mjesto": "Medulin",
+      "godina_izgradnje": 1880,
+      "visina_m": 9.5,
+      "lat": 44.80333,
+      "lon": 14.00194,
+      "wikidata": "Q55423836"
+    },
+    {
+      "naziv": "Svjetionik Rt Oštro - Kraljevica",
+      "mjesto": "Kraljevica",
+      "godina_izgradnje": 1872,
+      "visina_m": "",
+      "lat": 45.27306,
+      "lon": 14.56028,
+      "wikidata": "Q55431197"
+    },
+    {
+      "naziv": "Svjetionik Rt Peneda",
+      "mjesto": "Fažana",
+      "godina_izgradnje": 1877,
+      "visina_m": 15,
+      "lat": 44.8881,
+      "lon": 13.75301,
+      "wikidata": "Q55420892"
+    },
+    {
+      "naziv": "Svjetionik Rt Prestenice",
+      "mjesto": "Porozina",
+      "godina_izgradnje": 1872,
+      "visina_m": 13,
+      "lat": 45.12008,
+      "lon": 14.27274,
+      "wikidata": "Q28922573"
+    },
+    {
+      "naziv": "Svjetionik Rt Ražanj",
+      "mjesto": "Milna",
+      "godina_izgradnje": 1874,
+      "visina_m": 14,
+      "lat": 43.31981,
+      "lon": 16.40869,
+      "wikidata": "Q55518404"
+    },
+    {
+      "naziv": "Svjetionik Rt Savudrija",
+      "mjesto": "Savudrija",
+      "godina_izgradnje": 1818,
+      "visina_m": 29,
+      "lat": 45.49,
+      "lon": 13.4909,
+      "wikidata": "Q19364913"
+    },
+    {
+      "naziv": "Svjetionik Rt Stončica",
+      "mjesto": "Vis",
+      "godina_izgradnje": 1865,
+      "visina_m": 28,
+      "lat": 43.07222,
+      "lon": 16.25444,
+      "wikidata": "Q55554330"
+    },
+    {
+      "naziv": "Svjetionik Rt Stražica",
+      "mjesto": "Primorsko-goranska županija",
+      "godina_izgradnje": 1875,
+      "visina_m": 8,
+      "lat": 44.9333,
+      "lon": 14.76823,
+      "wikidata": "Q15633187"
+    },
+    {
+      "naziv": "Svjetionik Rt Struga",
+      "mjesto": "Skrivena Luka",
+      "godina_izgradnje": 1851,
+      "visina_m": 20,
+      "lat": 42.72417,
+      "lon": 16.88472,
+      "wikidata": "Q55596729"
+    },
+    {
+      "naziv": "Svjetionik Rt Sućuraj",
+      "mjesto": "Sućuraj",
+      "godina_izgradnje": 1908,
+      "visina_m": 14,
+      "lat": 43.12494,
+      "lon": 17.19645,
+      "wikidata": "Q28375261"
+    },
+    {
+      "naziv": "Svjetionik Rt Sv. Nikola",
+      "mjesto": "Pučišća",
+      "godina_izgradnje": 1882,
+      "visina_m": 11,
+      "lat": 43.3618,
+      "lon": 16.73532,
+      "wikidata": "Q55519250"
+    },
+    {
+      "naziv": "Svjetionik Rt Verudica",
+      "mjesto": "Pula",
+      "godina_izgradnje": 1877,
+      "visina_m": 8,
+      "lat": 44.83306,
+      "lon": 13.83389,
+      "wikidata": "Q55422974"
+    },
+    {
+      "naziv": "Svjetionik Rt Vnetak",
+      "mjesto": "Unije",
+      "godina_izgradnje": 1873,
+      "visina_m": 13,
+      "lat": 44.61944,
+      "lon": 14.23583,
+      "wikidata": "Q28922571"
+    },
+    {
+      "naziv": "Svjetionik Rt Vošćica",
+      "mjesto": "Primorsko-goranska županija",
+      "godina_izgradnje": 1875,
+      "visina_m": 8,
+      "lat": 45.23889,
+      "lon": 14.59083,
+      "wikidata": "Q55434935"
+    },
+    {
+      "naziv": "Svjetionik Rt Zub",
+      "mjesto": "Istarska županija",
+      "godina_izgradnje": 1872,
+      "visina_m": 7,
+      "lat": 45.29806,
+      "lon": 13.56889,
+      "wikidata": "Q55419867"
+    },
+    {
+      "naziv": "Svjetionik Split, lukobran, glava",
+      "mjesto": "Split",
+      "godina_izgradnje": 1888,
+      "visina_m": 10,
+      "lat": 43.50106,
+      "lon": 16.43592,
+      "wikidata": "Q28927299"
+    },
+    {
+      "naziv": "Svjetionik Veli rat",
+      "mjesto": "Zadarska županija",
+      "godina_izgradnje": 1849,
+      "visina_m": 30,
+      "lat": 44.15221,
+      "lon": 14.82079,
+      "wikidata": "Q12643130"
+    },
+    {
+      "naziv": "Velika Sestrica",
+      "mjesto": "",
+      "godina_izgradnje": "",
+      "visina_m": "",
+      "lat": 42.94611,
+      "lon": 17.20722,
+      "wikidata": "Q12644504"
+    },
+    {
+      "naziv": "svjetionik otočić Sestrica Vela – Tajer",
+      "mjesto": "Zadarska županija",
+      "godina_izgradnje": 1876,
+      "visina_m": 26,
+      "lat": 43.85306,
+      "lon": 15.20528,
+      "wikidata": "Q28375425"
+    }
+  ],
+  "meta": {
+    "title": "Svjetionici u Hrvatskoj - Free Download",
+    "description": "Svjetionici na hrvatskoj obali i otocima s mjestom, godinom izgradnje, visinom (m) i koordinatama (Wikidata). Contains 51 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Svjetionici u Hrvatskoj | ListBase",
+    "seo_description": "Download Svjetionici u Hrvatskoj — 51 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 51 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/"
+    ]
+  }
+}

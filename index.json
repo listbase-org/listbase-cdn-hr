@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-16T02:17:15.462Z",
-  "total_datasets": 569,
-  "total_records": 837634,
+  "generated": "2026-12-16T02:21:16.674Z",
+  "total_datasets": 570,
+  "total_records": 837685,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -14355,6 +14355,34 @@
         "xlsx": {
           "name": "hr-plazni-resorti_HR.xlsx",
           "size": 9450
+        }
+      }
+    },
+    {
+      "id": "hr-svjetionici-hrvatske",
+      "name": "Svjetionici u Hrvatskoj",
+      "category": "tourism",
+      "record_count": 51,
+      "columns": [
+        "naziv",
+        "mjesto",
+        "godina_izgradnje",
+        "visina_m",
+        "lat",
+        "lon",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/",
+      "updated": "2026-12",
+      "size": 12615,
+      "files": {
+        "csv": {
+          "name": "hr-svjetionici-hrvatske_HR.csv",
+          "size": 4372
+        },
+        "xlsx": {
+          "name": "hr-svjetionici-hrvatske_HR.xlsx",
+          "size": 9916
         }
       }
     },
