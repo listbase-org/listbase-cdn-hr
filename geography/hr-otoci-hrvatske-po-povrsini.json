@@ -1,0 +1,3051 @@
+{
+  "id": "hr-otoci-hrvatske-po-povrsini",
+  "name": "Otoci i otočići Hrvatske po površini",
+  "title": "Otoci i otočići Hrvatske po površini",
+  "description": "Popis hrvatskih otoka i otočića poredanih po površini (m²), prema Wikipediji.",
+  "category": "geography",
+  "source": "https://hr.wikipedia.org/wiki/Popis_otoka_Hrvatske",
+  "source_url": "https://hr.wikipedia.org/wiki/Popis_otoka_Hrvatske",
+  "updated": "2026-12",
+  "record_count": 602,
+  "columns": [
+    {
+      "key": "naziv",
+      "label": "Naziv",
+      "type": "string"
+    },
+    {
+      "key": "vrsta",
+      "label": "Vrsta",
+      "type": "string"
+    },
+    {
+      "key": "povrsina_m2",
+      "label": "Povrsina M2",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "naziv": "Cres",
+      "vrsta": "otok",
+      "povrsina_m2": 405705293
+    },
+    {
+      "naziv": "Krk",
+      "vrsta": "otok",
+      "povrsina_m2": 405218994
+    },
+    {
+      "naziv": "Brač",
+      "vrsta": "otok",
+      "povrsina_m2": 395438030
+    },
+    {
+      "naziv": "Hvar",
+      "vrsta": "otok",
+      "povrsina_m2": 297376802
+    },
+    {
+      "naziv": "Pag",
+      "vrsta": "otok",
+      "povrsina_m2": 284181553
+    },
+    {
+      "naziv": "Korčula",
+      "vrsta": "otok",
+      "povrsina_m2": 271466109
+    },
+    {
+      "naziv": "Dugi otok",
+      "vrsta": "otok",
+      "povrsina_m2": 113305339
+    },
+    {
+      "naziv": "Mljet",
+      "vrsta": "otok",
+      "povrsina_m2": 98015857
+    },
+    {
+      "naziv": "Vis",
+      "vrsta": "otok",
+      "povrsina_m2": 89721921
+    },
+    {
+      "naziv": "Rab",
+      "vrsta": "otok",
+      "povrsina_m2": 86115120
+    },
+    {
+      "naziv": "Lošinj",
+      "vrsta": "otok",
+      "povrsina_m2": 74366091
+    },
+    {
+      "naziv": "Pašman",
+      "vrsta": "otok",
+      "povrsina_m2": 60110056
+    },
+    {
+      "naziv": "Šolta",
+      "vrsta": "otok",
+      "povrsina_m2": 58176475
+    },
+    {
+      "naziv": "Ugljan",
+      "vrsta": "otok",
+      "povrsina_m2": 51049186
+    },
+    {
+      "naziv": "Lastovo",
+      "vrsta": "otok",
+      "povrsina_m2": 40823785
+    },
+    {
+      "naziv": "Kornat",
+      "vrsta": "otok",
+      "povrsina_m2": 32463820
+    },
+    {
+      "naziv": "Čiovo",
+      "vrsta": "otok",
+      "povrsina_m2": 28127899
+    },
+    {
+      "naziv": "Olib",
+      "vrsta": "otok",
+      "povrsina_m2": 26142083
+    },
+    {
+      "naziv": "Molat",
+      "vrsta": "otok",
+      "povrsina_m2": 22178022
+    },
+    {
+      "naziv": "Vir",
+      "vrsta": "otok",
+      "povrsina_m2": 22075764
+    },
+    {
+      "naziv": "Murter",
+      "vrsta": "otok",
+      "povrsina_m2": 17577982
+    },
+    {
+      "naziv": "Unije",
+      "vrsta": "otok",
+      "povrsina_m2": 16875910
+    },
+    {
+      "naziv": "Iž",
+      "vrsta": "otok",
+      "povrsina_m2": 16513234
+    },
+    {
+      "naziv": "Šipan",
+      "vrsta": "otok",
+      "povrsina_m2": 16223399
+    },
+    {
+      "naziv": "Sestrunj",
+      "vrsta": "otok",
+      "povrsina_m2": 15124115
+    },
+    {
+      "naziv": "Žirje",
+      "vrsta": "otok",
+      "povrsina_m2": 15079719
+    },
+    {
+      "naziv": "Žut",
+      "vrsta": "otok",
+      "povrsina_m2": 14827419
+    },
+    {
+      "naziv": "Silba",
+      "vrsta": "otok",
+      "povrsina_m2": 14270576
+    },
+    {
+      "naziv": "Prvić (Baška)",
+      "vrsta": "otok",
+      "povrsina_m2": 12756459
+    },
+    {
+      "naziv": "Drvenik Veli",
+      "vrsta": "otok",
+      "povrsina_m2": 11696248
+    },
+    {
+      "naziv": "Ist",
+      "vrsta": "otok",
+      "povrsina_m2": 9734200
+    },
+    {
+      "naziv": "Premuda",
+      "vrsta": "otok",
+      "povrsina_m2": 8665480
+    },
+    {
+      "naziv": "Plavnik",
+      "vrsta": "otok",
+      "povrsina_m2": 8637122
+    },
+    {
+      "naziv": "Maun",
+      "vrsta": "otok",
+      "povrsina_m2": 8502796
+    },
+    {
+      "naziv": "Šćedro",
+      "vrsta": "otok",
+      "povrsina_m2": 8367461
+    },
+    {
+      "naziv": "Zlarin",
+      "vrsta": "otok",
+      "povrsina_m2": 8047620
+    },
+    {
+      "naziv": "Kaprije",
+      "vrsta": "otok",
+      "povrsina_m2": 7119324
+    },
+    {
+      "naziv": "Sveti Grgur",
+      "vrsta": "otok",
+      "povrsina_m2": 6376875
+    },
+    {
+      "naziv": "Biševo",
+      "vrsta": "otok",
+      "povrsina_m2": 5915335
+    },
+    {
+      "naziv": "Veli Brijun",
+      "vrsta": "otok",
+      "povrsina_m2": 5722615
+    },
+    {
+      "naziv": "Ilovik",
+      "vrsta": "otok",
+      "povrsina_m2": 5508490
+    },
+    {
+      "naziv": "Sv. Klement",
+      "vrsta": "otok",
+      "povrsina_m2": 5275844
+    },
+    {
+      "naziv": "Dolin",
+      "vrsta": "otok",
+      "povrsina_m2": 4611518
+    },
+    {
+      "naziv": "Goli",
+      "vrsta": "otok",
+      "povrsina_m2": 4538711
+    },
+    {
+      "naziv": "Lopud",
+      "vrsta": "otok",
+      "povrsina_m2": 4377318
+    },
+    {
+      "naziv": "Svetac / Sv. Andrija",
+      "vrsta": "otok",
+      "povrsina_m2": 4193858
+    },
+    {
+      "naziv": "Zverinac",
+      "vrsta": "otok",
+      "povrsina_m2": 4177872
+    },
+    {
+      "naziv": "Sušac",
+      "vrsta": "otok",
+      "povrsina_m2": 4025460
+    },
+    {
+      "naziv": "Škarda",
+      "vrsta": "otok",
+      "povrsina_m2": 3782313
+    },
+    {
+      "naziv": "Susak",
+      "vrsta": "otok",
+      "povrsina_m2": 3771587
+    },
+    {
+      "naziv": "Rava",
+      "vrsta": "otok",
+      "povrsina_m2": 3633862
+    },
+    {
+      "naziv": "Rivanj",
+      "vrsta": "otok",
+      "povrsina_m2": 3615315
+    },
+    {
+      "naziv": "Drvenik Mali",
+      "vrsta": "otok",
+      "povrsina_m2": 3427341
+    },
+    {
+      "naziv": "Kakan",
+      "vrsta": "otok",
+      "povrsina_m2": 3388666
+    },
+    {
+      "naziv": "Zmajan",
+      "vrsta": "otok",
+      "povrsina_m2": 3300754
+    },
+    {
+      "naziv": "Jakljan",
+      "vrsta": "otok",
+      "povrsina_m2": 3066225
+    },
+    {
+      "naziv": "Prežba",
+      "vrsta": "otok",
+      "povrsina_m2": 2809440
+    },
+    {
+      "naziv": "Tijat",
+      "vrsta": "otok",
+      "povrsina_m2": 2779724
+    },
+    {
+      "naziv": "Piškera",
+      "vrsta": "otok",
+      "povrsina_m2": 2668046
+    },
+    {
+      "naziv": "Zeča",
+      "vrsta": "otok",
+      "povrsina_m2": 2549702
+    },
+    {
+      "naziv": "Koločep",
+      "vrsta": "otok",
+      "povrsina_m2": 2439119
+    },
+    {
+      "naziv": "Prvić (Vodice)",
+      "vrsta": "otok",
+      "povrsina_m2": 2407033
+    },
+    {
+      "naziv": "Vrgada",
+      "vrsta": "otok",
+      "povrsina_m2": 2315344
+    },
+    {
+      "naziv": "Lavdara",
+      "vrsta": "otok",
+      "povrsina_m2": 2272293
+    },
+    {
+      "naziv": "Tun Veli",
+      "vrsta": "otok",
+      "povrsina_m2": 2210428
+    },
+    {
+      "naziv": "Škrda",
+      "vrsta": "otok",
+      "povrsina_m2": 2052868
+    },
+    {
+      "naziv": "Levrnaka",
+      "vrsta": "otok",
+      "povrsina_m2": 1833883
+    },
+    {
+      "naziv": "Sit",
+      "vrsta": "otok",
+      "povrsina_m2": 1770660
+    },
+    {
+      "naziv": "Lavsa",
+      "vrsta": "otok",
+      "povrsina_m2": 1756113
+    },
+    {
+      "naziv": "Kurba Vela",
+      "vrsta": "otok",
+      "povrsina_m2": 1736793
+    },
+    {
+      "naziv": "Mrčara",
+      "vrsta": "otok",
+      "povrsina_m2": 1451178
+    },
+    {
+      "naziv": "Arta Velika",
+      "vrsta": "otok",
+      "povrsina_m2": 1279995
+    },
+    {
+      "naziv": "Vele Srakane",
+      "vrsta": "otok",
+      "povrsina_m2": 1182335
+    },
+    {
+      "naziv": "Katina",
+      "vrsta": "otok",
+      "povrsina_m2": 1128527
+    },
+    {
+      "naziv": "Planik",
+      "vrsta": "otok",
+      "povrsina_m2": 1091094
+    },
+    {
+      "naziv": "Mali Brijun",
+      "vrsta": "otok",
+      "povrsina_m2": 1074577
+    },
+    {
+      "naziv": "Vele Orjule",
+      "vrsta": "otok",
+      "povrsina_m2": 1055151
+    },
+    {
+      "naziv": "Smokvica Vela",
+      "vrsta": "otok",
+      "povrsina_m2": 1054430
+    },
+    {
+      "naziv": "Badija",
+      "vrsta": "otočić",
+      "povrsina_m2": 970827
+    },
+    {
+      "naziv": "Sveti Petar",
+      "vrsta": "otočić",
+      "povrsina_m2": 956393
+    },
+    {
+      "naziv": "Žižanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 927544
+    },
+    {
+      "naziv": "Olipa",
+      "vrsta": "otočić",
+      "povrsina_m2": 902754
+    },
+    {
+      "naziv": "Škulj",
+      "vrsta": "otočić",
+      "povrsina_m2": 881017
+    },
+    {
+      "naziv": "Gangaro",
+      "vrsta": "otočić",
+      "povrsina_m2": 793351
+    },
+    {
+      "naziv": "Babac",
+      "vrsta": "otočić",
+      "povrsina_m2": 787240
+    },
+    {
+      "naziv": "Koludarc",
+      "vrsta": "otočić",
+      "povrsina_m2": 783666
+    },
+    {
+      "naziv": "Tramerka",
+      "vrsta": "otočić",
+      "povrsina_m2": 745407
+    },
+    {
+      "naziv": "Kopište",
+      "vrsta": "otočić",
+      "povrsina_m2": 738726
+    },
+    {
+      "naziv": "Sveti Marko",
+      "vrsta": "otočić",
+      "povrsina_m2": 705634
+    },
+    {
+      "naziv": "Lokrum",
+      "vrsta": "otočić",
+      "povrsina_m2": 693795
+    },
+    {
+      "naziv": "Marinkovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 680662
+    },
+    {
+      "naziv": "Šilo Velo",
+      "vrsta": "otočić",
+      "povrsina_m2": 676758
+    },
+    {
+      "naziv": "Proizd",
+      "vrsta": "otočić",
+      "povrsina_m2": 632042
+    },
+    {
+      "naziv": "Češvinica",
+      "vrsta": "otočić",
+      "povrsina_m2": 619091
+    },
+    {
+      "naziv": "Stipanska",
+      "vrsta": "otočić",
+      "povrsina_m2": 618785
+    },
+    {
+      "naziv": "Lunga",
+      "vrsta": "otočić",
+      "povrsina_m2": 617814
+    },
+    {
+      "naziv": "Murvenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 609582
+    },
+    {
+      "naziv": "Lunga",
+      "vrsta": "otočić",
+      "povrsina_m2": 608995
+    },
+    {
+      "naziv": "Male Srakane",
+      "vrsta": "otočić",
+      "povrsina_m2": 605481
+    },
+    {
+      "naziv": "Košara",
+      "vrsta": "otočić",
+      "povrsina_m2": 579686
+    },
+    {
+      "naziv": "Obonjan",
+      "vrsta": "otočić",
+      "povrsina_m2": 550390
+    },
+    {
+      "naziv": "Radelj",
+      "vrsta": "otočić",
+      "povrsina_m2": 540362
+    },
+    {
+      "naziv": "Zečevo",
+      "vrsta": "otočić",
+      "povrsina_m2": 536319
+    },
+    {
+      "naziv": "Kobrava",
+      "vrsta": "otočić",
+      "povrsina_m2": 520811
+    },
+    {
+      "naziv": "Kručica",
+      "vrsta": "otočić",
+      "povrsina_m2": 474289
+    },
+    {
+      "naziv": "Arkanđel",
+      "vrsta": "otočić",
+      "povrsina_m2": 474010
+    },
+    {
+      "naziv": "Kurba Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 423344
+    },
+    {
+      "naziv": "Saplun (Mladine)",
+      "vrsta": "otočić",
+      "povrsina_m2": 414572
+    },
+    {
+      "naziv": "Glamoč",
+      "vrsta": "otočić",
+      "povrsina_m2": 412582
+    },
+    {
+      "naziv": "Oruda",
+      "vrsta": "otočić",
+      "povrsina_m2": 405646
+    },
+    {
+      "naziv": "Zvirinovik",
+      "vrsta": "otočić",
+      "povrsina_m2": 404778
+    },
+    {
+      "naziv": "Mana",
+      "vrsta": "otočić",
+      "povrsina_m2": 395627
+    },
+    {
+      "naziv": "Krknata",
+      "vrsta": "otočić",
+      "povrsina_m2": 391674
+    },
+    {
+      "naziv": "Orud",
+      "vrsta": "otočić",
+      "povrsina_m2": 389820
+    },
+    {
+      "naziv": "Arta Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 389019
+    },
+    {
+      "naziv": "Logorun",
+      "vrsta": "otočić",
+      "povrsina_m2": 386956
+    },
+    {
+      "naziv": "Aba Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 383042
+    },
+    {
+      "naziv": "Knežak",
+      "vrsta": "otočić",
+      "povrsina_m2": 358459
+    },
+    {
+      "naziv": "Oključ",
+      "vrsta": "otočić",
+      "povrsina_m2": 358291
+    },
+    {
+      "naziv": "Krapanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 356141
+    },
+    {
+      "naziv": "Maslinovik",
+      "vrsta": "otočić",
+      "povrsina_m2": 351201
+    },
+    {
+      "naziv": "Mišjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 348666
+    },
+    {
+      "naziv": "Tetovišnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 348028
+    },
+    {
+      "naziv": "Kasela",
+      "vrsta": "otočić",
+      "povrsina_m2": 342384
+    },
+    {
+      "naziv": "Lupac",
+      "vrsta": "otočić",
+      "povrsina_m2": 336302
+    },
+    {
+      "naziv": "Male Orjule",
+      "vrsta": "otočić",
+      "povrsina_m2": 335780
+    },
+    {
+      "naziv": "Gangarol",
+      "vrsta": "otočić",
+      "povrsina_m2": 332103
+    },
+    {
+      "naziv": "Ošljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 331553
+    },
+    {
+      "naziv": "Trstenik",
+      "vrsta": "otočić",
+      "povrsina_m2": 330186
+    },
+    {
+      "naziv": "Mišjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 320389
+    },
+    {
+      "naziv": "Kameni Žakan",
+      "vrsta": "otočić",
+      "povrsina_m2": 320008
+    },
+    {
+      "naziv": "Šćitna",
+      "vrsta": "otočić",
+      "povrsina_m2": 317853
+    },
+    {
+      "naziv": "Budikovac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 316748
+    },
+    {
+      "naziv": "Drvenik",
+      "vrsta": "otočić",
+      "povrsina_m2": 309450
+    },
+    {
+      "naziv": "Ravni Žakan",
+      "vrsta": "otočić",
+      "povrsina_m2": 301058
+    },
+    {
+      "naziv": "Dobri",
+      "vrsta": "otočić",
+      "povrsina_m2": 297313
+    },
+    {
+      "naziv": "Ruda",
+      "vrsta": "otočić",
+      "povrsina_m2": 295908
+    },
+    {
+      "naziv": "Stomorina",
+      "vrsta": "otočić",
+      "povrsina_m2": 294692
+    },
+    {
+      "naziv": "Luški",
+      "vrsta": "otočić",
+      "povrsina_m2": 293825
+    },
+    {
+      "naziv": "Vela Palagruža",
+      "vrsta": "otočić",
+      "povrsina_m2": 285539
+    },
+    {
+      "naziv": "Gustac (Lavsa)",
+      "vrsta": "otočić",
+      "povrsina_m2": 284502
+    },
+    {
+      "naziv": "Gustac (Kornat)",
+      "vrsta": "otočić",
+      "povrsina_m2": 284450
+    },
+    {
+      "naziv": "Vrnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 281558
+    },
+    {
+      "naziv": "Trstenik (Korčula)",
+      "vrsta": "otočić",
+      "povrsina_m2": 278423
+    },
+    {
+      "naziv": "Sv. Fumija",
+      "vrsta": "otočić",
+      "povrsina_m2": 276183
+    },
+    {
+      "naziv": "Borovnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 273219
+    },
+    {
+      "naziv": "Svršata Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 270089
+    },
+    {
+      "naziv": "Ravnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 266605
+    },
+    {
+      "naziv": "Mažirina",
+      "vrsta": "otočić",
+      "povrsina_m2": 265775
+    },
+    {
+      "naziv": "Dolfin Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 259702
+    },
+    {
+      "naziv": "Gominjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 253298
+    },
+    {
+      "naziv": "Vodnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 252666
+    },
+    {
+      "naziv": "Tajan",
+      "vrsta": "otočić",
+      "povrsina_m2": 250990
+    },
+    {
+      "naziv": "Oblik",
+      "vrsta": "otočić",
+      "povrsina_m2": 249077
+    },
+    {
+      "naziv": "Rašip Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 246069
+    },
+    {
+      "naziv": "Žutska Aba",
+      "vrsta": "otočić",
+      "povrsina_m2": 238687
+    },
+    {
+      "naziv": "Borovnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 234007
+    },
+    {
+      "naziv": "Moračnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 233801
+    },
+    {
+      "naziv": "Balkun",
+      "vrsta": "otočić",
+      "povrsina_m2": 233738
+    },
+    {
+      "naziv": "Pomeštak",
+      "vrsta": "otočić",
+      "povrsina_m2": 233577
+    },
+    {
+      "naziv": "Planjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 232221
+    },
+    {
+      "naziv": "Žminjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 229086
+    },
+    {
+      "naziv": "Gornja Aba",
+      "vrsta": "otočić",
+      "povrsina_m2": 225315
+    },
+    {
+      "naziv": "Tmara",
+      "vrsta": "otočić",
+      "povrsina_m2": 214851
+    },
+    {
+      "naziv": "Ošjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 212933
+    },
+    {
+      "naziv": "Sestrica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 211744
+    },
+    {
+      "naziv": "Kozjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 209506
+    },
+    {
+      "naziv": "Jerolim",
+      "vrsta": "otočić",
+      "povrsina_m2": 207144
+    },
+    {
+      "naziv": "Pržnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 204325
+    },
+    {
+      "naziv": "Beli",
+      "vrsta": "otočić",
+      "povrsina_m2": 202038
+    },
+    {
+      "naziv": "Utra",
+      "vrsta": "otočić",
+      "povrsina_m2": 201809
+    },
+    {
+      "naziv": "Morovnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 201323
+    },
+    {
+      "naziv": "Gustac (Žut)",
+      "vrsta": "otočić",
+      "povrsina_m2": 198264
+    },
+    {
+      "naziv": "Mrkan",
+      "vrsta": "otočić",
+      "povrsina_m2": 196909
+    },
+    {
+      "naziv": "Vanga (Krasnica)",
+      "vrsta": "otočić",
+      "povrsina_m2": 193806
+    },
+    {
+      "naziv": "Veruda",
+      "vrsta": "otočić",
+      "povrsina_m2": 192214
+    },
+    {
+      "naziv": "Bršćak",
+      "vrsta": "otočić",
+      "povrsina_m2": 189434
+    },
+    {
+      "naziv": "Vinik Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 188560
+    },
+    {
+      "naziv": "Velika Sestrica",
+      "vrsta": "otočić",
+      "povrsina_m2": 187520
+    },
+    {
+      "naziv": "Ceja",
+      "vrsta": "otočić",
+      "povrsina_m2": 183396
+    },
+    {
+      "naziv": "Brušnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 181802
+    },
+    {
+      "naziv": "Bratin",
+      "vrsta": "otočić",
+      "povrsina_m2": 174703
+    },
+    {
+      "naziv": "Smokvica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 173243
+    },
+    {
+      "naziv": "Obun",
+      "vrsta": "otočić",
+      "povrsina_m2": 170717
+    },
+    {
+      "naziv": "Školj Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 170203
+    },
+    {
+      "naziv": "Dajna Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 170099
+    },
+    {
+      "naziv": "Fenera",
+      "vrsta": "otočić",
+      "povrsina_m2": 169954
+    },
+    {
+      "naziv": "Borovac (Istočni)",
+      "vrsta": "otočić",
+      "povrsina_m2": 167533
+    },
+    {
+      "naziv": "Balabra Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 167342
+    },
+    {
+      "naziv": "Brušnjak (Sit)",
+      "vrsta": "otočić",
+      "povrsina_m2": 165422
+    },
+    {
+      "naziv": "Molunat (Veliki Školj)",
+      "vrsta": "otočić",
+      "povrsina_m2": 164647
+    },
+    {
+      "naziv": "Lutrošnjak (Strošnjak)",
+      "vrsta": "otočić",
+      "povrsina_m2": 163511
+    },
+    {
+      "naziv": "Sestrica Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 162974
+    },
+    {
+      "naziv": "Sridnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 159658
+    },
+    {
+      "naziv": "Tramerčica",
+      "vrsta": "otočić",
+      "povrsina_m2": 157825
+    },
+    {
+      "naziv": "Krbela Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 156141
+    },
+    {
+      "naziv": "Rašip Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 154559
+    },
+    {
+      "naziv": "Majsan",
+      "vrsta": "otočić",
+      "povrsina_m2": 152773
+    },
+    {
+      "naziv": "Komornik",
+      "vrsta": "otočić",
+      "povrsina_m2": 151537
+    },
+    {
+      "naziv": "Sikavac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 147828
+    },
+    {
+      "naziv": "Panitula Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 147762
+    },
+    {
+      "naziv": "Sv. Andrija",
+      "vrsta": "otočić",
+      "povrsina_m2": 144164
+    },
+    {
+      "naziv": "Jidula",
+      "vrsta": "otočić",
+      "povrsina_m2": 142409
+    },
+    {
+      "naziv": "Bavljenac",
+      "vrsta": "otočić",
+      "povrsina_m2": 140265
+    },
+    {
+      "naziv": "Sridnji otok",
+      "vrsta": "otočić",
+      "povrsina_m2": 140189
+    },
+    {
+      "naziv": "Južni greben",
+      "vrsta": "otočić",
+      "povrsina_m2": 138859
+    },
+    {
+      "naziv": "Jaz",
+      "vrsta": "otočić",
+      "povrsina_m2": 136964
+    },
+    {
+      "naziv": "Vrhovnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 136946
+    },
+    {
+      "naziv": "Maman",
+      "vrsta": "otočić",
+      "povrsina_m2": 136466
+    },
+    {
+      "naziv": "Zapadni greben",
+      "vrsta": "otočić",
+      "povrsina_m2": 135655
+    },
+    {
+      "naziv": "Sikavac Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 135629
+    },
+    {
+      "naziv": "Galešnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 132475
+    },
+    {
+      "naziv": "Garmenjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 131858
+    },
+    {
+      "naziv": "Vlašnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 126866
+    },
+    {
+      "naziv": "Sv. Jerolim",
+      "vrsta": "otočić",
+      "povrsina_m2": 125962
+    },
+    {
+      "naziv": "Bodulaš",
+      "vrsta": "otočić",
+      "povrsina_m2": 124559
+    },
+    {
+      "naziv": "Sv. Nikola",
+      "vrsta": "otočić",
+      "povrsina_m2": 124281
+    },
+    {
+      "naziv": "Sv. Katarina",
+      "vrsta": "otočić",
+      "povrsina_m2": 124193
+    },
+    {
+      "naziv": "Velika Kotula",
+      "vrsta": "otočić",
+      "povrsina_m2": 123703
+    },
+    {
+      "naziv": "Dražemanski Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 123431
+    },
+    {
+      "naziv": "Uljanik",
+      "vrsta": "otočić",
+      "povrsina_m2": 123233
+    },
+    {
+      "naziv": "Tun Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 122572
+    },
+    {
+      "naziv": "Skala Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 122387
+    },
+    {
+      "naziv": "Dubovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 120146
+    },
+    {
+      "naziv": "Vodenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 116704
+    },
+    {
+      "naziv": "Koritnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 116600
+    },
+    {
+      "naziv": "Muntan",
+      "vrsta": "otočić",
+      "povrsina_m2": 115304
+    },
+    {
+      "naziv": "Rakitan",
+      "vrsta": "otočić",
+      "povrsina_m2": 115179
+    },
+    {
+      "naziv": "Zečevo",
+      "vrsta": "otočić",
+      "povrsina_m2": 113289
+    },
+    {
+      "naziv": "Sv. Juraj",
+      "vrsta": "otočić",
+      "povrsina_m2": 112408
+    },
+    {
+      "naziv": "Tajan",
+      "vrsta": "otočić",
+      "povrsina_m2": 110834
+    },
+    {
+      "naziv": "Dugo",
+      "vrsta": "otočić",
+      "povrsina_m2": 110408
+    },
+    {
+      "naziv": "Frašker",
+      "vrsta": "otočić",
+      "povrsina_m2": 110136
+    },
+    {
+      "naziv": "Klobučar",
+      "vrsta": "otočić",
+      "povrsina_m2": 110003
+    },
+    {
+      "naziv": "Borovnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 106809
+    },
+    {
+      "naziv": "Buč Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 106623
+    },
+    {
+      "naziv": "Ravan",
+      "vrsta": "otočić",
+      "povrsina_m2": 106153
+    },
+    {
+      "naziv": "Sestrica Srednja",
+      "vrsta": "otočić",
+      "povrsina_m2": 104837
+    },
+    {
+      "naziv": "Sv. Ivan",
+      "vrsta": "otočić",
+      "povrsina_m2": 102663
+    },
+    {
+      "naziv": "Čavlin",
+      "vrsta": "otočić",
+      "povrsina_m2": 101789
+    },
+    {
+      "naziv": "Planikovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 100836
+    },
+    {
+      "naziv": "Lucmarinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 100503
+    },
+    {
+      "naziv": "Crkvina",
+      "vrsta": "otočić",
+      "povrsina_m2": 99836
+    },
+    {
+      "naziv": "Crklica",
+      "vrsta": "otočić",
+      "povrsina_m2": 99249
+    },
+    {
+      "naziv": "Mrtovnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 97928
+    },
+    {
+      "naziv": "Sestrica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 97760
+    },
+    {
+      "naziv": "Sutvara",
+      "vrsta": "otočić",
+      "povrsina_m2": 97674
+    },
+    {
+      "naziv": "Krknjaš Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 96961
+    },
+    {
+      "naziv": "Pržnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 96610
+    },
+    {
+      "naziv": "Obručan Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 96552
+    },
+    {
+      "naziv": "Brguljski otok",
+      "vrsta": "otočić",
+      "povrsina_m2": 96332
+    },
+    {
+      "naziv": "Maškin",
+      "vrsta": "otočić",
+      "povrsina_m2": 95785
+    },
+    {
+      "naziv": "Tegina",
+      "vrsta": "otočić",
+      "povrsina_m2": 95464
+    },
+    {
+      "naziv": "Laganj Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 94954
+    },
+    {
+      "naziv": "Tajnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 93913
+    },
+    {
+      "naziv": "Grujica",
+      "vrsta": "otočić",
+      "povrsina_m2": 93264
+    },
+    {
+      "naziv": "Garmenjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 92863
+    },
+    {
+      "naziv": "Svilan",
+      "vrsta": "otočić",
+      "povrsina_m2": 92579
+    },
+    {
+      "naziv": "Bisaga",
+      "vrsta": "otočić",
+      "povrsina_m2": 92237
+    },
+    {
+      "naziv": "Prišnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 91812
+    },
+    {
+      "naziv": "Dužac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 90291
+    },
+    {
+      "naziv": "Donji Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 90284
+    },
+    {
+      "naziv": "Petrovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 90063
+    },
+    {
+      "naziv": "Mrtovnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 89797
+    },
+    {
+      "naziv": "Ljutac",
+      "vrsta": "otočić",
+      "povrsina_m2": 89536
+    },
+    {
+      "naziv": "Fulija",
+      "vrsta": "otočić",
+      "povrsina_m2": 88203
+    },
+    {
+      "naziv": "Školjić (Vir)",
+      "vrsta": "otočić",
+      "povrsina_m2": 87906
+    },
+    {
+      "naziv": "Murtar",
+      "vrsta": "otočić",
+      "povrsina_m2": 87860
+    },
+    {
+      "naziv": "Bisaga",
+      "vrsta": "otočić",
+      "povrsina_m2": 87079
+    },
+    {
+      "naziv": "Šipnata",
+      "vrsta": "otočić",
+      "povrsina_m2": 84880
+    },
+    {
+      "naziv": "Burnji Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 84437
+    },
+    {
+      "naziv": "Mežanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 82890
+    },
+    {
+      "naziv": "Srednji greben",
+      "vrsta": "otočić",
+      "povrsina_m2": 82160
+    },
+    {
+      "naziv": "Tomešnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 81570
+    },
+    {
+      "naziv": "Ćutin Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 81047
+    },
+    {
+      "naziv": "Vodenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 80964
+    },
+    {
+      "naziv": "Mišjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 80639
+    },
+    {
+      "naziv": "Glavat",
+      "vrsta": "otočić",
+      "povrsina_m2": 80574
+    },
+    {
+      "naziv": "Tovarnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 80132
+    },
+    {
+      "naziv": "Planičić",
+      "vrsta": "otočić",
+      "povrsina_m2": 79785
+    },
+    {
+      "naziv": "Mrtonjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 79184
+    },
+    {
+      "naziv": "Smokvenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 79108
+    },
+    {
+      "naziv": "Kluda",
+      "vrsta": "otočić",
+      "povrsina_m2": 78407
+    },
+    {
+      "naziv": "Kozada (Kotež)",
+      "vrsta": "otočić",
+      "povrsina_m2": 78212
+    },
+    {
+      "naziv": "Ražanac Veli / Krivi Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 77183
+    },
+    {
+      "naziv": "Tovarnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 75628
+    },
+    {
+      "naziv": "Oblik",
+      "vrsta": "otočić",
+      "povrsina_m2": 73900
+    },
+    {
+      "naziv": "Kamešnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 73626
+    },
+    {
+      "naziv": "Grbavac",
+      "vrsta": "otočić",
+      "povrsina_m2": 73305
+    },
+    {
+      "naziv": "Tetovišnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 72703
+    },
+    {
+      "naziv": "Košljun",
+      "vrsta": "otočić",
+      "povrsina_m2": 72426
+    },
+    {
+      "naziv": "Kamešnjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 72407
+    },
+    {
+      "naziv": "Prčevac",
+      "vrsta": "otočić",
+      "povrsina_m2": 71909
+    },
+    {
+      "naziv": "Skrižanj Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 71701
+    },
+    {
+      "naziv": "Glurović",
+      "vrsta": "otočić",
+      "povrsina_m2": 71430
+    },
+    {
+      "naziv": "Veli Osir",
+      "vrsta": "otočić",
+      "povrsina_m2": 70203
+    },
+    {
+      "naziv": "Pločica",
+      "vrsta": "otočić",
+      "povrsina_m2": 70031
+    },
+    {
+      "naziv": "Planatak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 69229
+    },
+    {
+      "naziv": "Veli Paržanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 68276
+    },
+    {
+      "naziv": "Levan",
+      "vrsta": "otočić",
+      "povrsina_m2": 67955
+    },
+    {
+      "naziv": "Kuvrsada",
+      "vrsta": "otočić",
+      "povrsina_m2": 67477
+    },
+    {
+      "naziv": "Dvainka",
+      "vrsta": "otočić",
+      "povrsina_m2": 66184
+    },
+    {
+      "naziv": "Planac",
+      "vrsta": "otočić",
+      "povrsina_m2": 65912
+    },
+    {
+      "naziv": "Daksa",
+      "vrsta": "otočić",
+      "povrsina_m2": 65880
+    },
+    {
+      "naziv": "Vela Sestrica",
+      "vrsta": "otočić",
+      "povrsina_m2": 65693
+    },
+    {
+      "naziv": "Maslinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 65363
+    },
+    {
+      "naziv": "Dužac",
+      "vrsta": "otočić",
+      "povrsina_m2": 65052
+    },
+    {
+      "naziv": "Prišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 64941
+    },
+    {
+      "naziv": "Golac",
+      "vrsta": "otočić",
+      "povrsina_m2": 63870
+    },
+    {
+      "naziv": "Bobara",
+      "vrsta": "otočić",
+      "povrsina_m2": 63854
+    },
+    {
+      "naziv": "Radula",
+      "vrsta": "otočić",
+      "povrsina_m2": 62859
+    },
+    {
+      "naziv": "Kozina",
+      "vrsta": "otočić",
+      "povrsina_m2": 62744
+    },
+    {
+      "naziv": "Gaz",
+      "vrsta": "otočić",
+      "povrsina_m2": 62511
+    },
+    {
+      "naziv": "Sv. Katarina",
+      "vrsta": "otočić",
+      "povrsina_m2": 62314
+    },
+    {
+      "naziv": "Polebrnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 61788
+    },
+    {
+      "naziv": "Lovorikovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 61338
+    },
+    {
+      "naziv": "Donji Vlašnik (Smokvica)",
+      "vrsta": "otočić",
+      "povrsina_m2": 60791
+    },
+    {
+      "naziv": "Smokvica",
+      "vrsta": "otočić",
+      "povrsina_m2": 60188
+    },
+    {
+      "naziv": "Galun",
+      "vrsta": "otočić",
+      "povrsina_m2": 60172
+    },
+    {
+      "naziv": "Vinik Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 59849
+    },
+    {
+      "naziv": "Planjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 59646
+    },
+    {
+      "naziv": "Veliki Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 59600
+    },
+    {
+      "naziv": "Maslinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 59590
+    },
+    {
+      "naziv": "Jančar",
+      "vrsta": "otočić",
+      "povrsina_m2": 59309
+    },
+    {
+      "naziv": "Vrsar",
+      "vrsta": "otočić",
+      "povrsina_m2": 58919
+    },
+    {
+      "naziv": "Garmenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 58487
+    },
+    {
+      "naziv": "Sušica",
+      "vrsta": "otočić",
+      "povrsina_m2": 58431
+    },
+    {
+      "naziv": "Obljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 58345
+    },
+    {
+      "naziv": "Kraljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 57872
+    },
+    {
+      "naziv": "Gira",
+      "vrsta": "otočić",
+      "povrsina_m2": 56259
+    },
+    {
+      "naziv": "Lukovnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 55997
+    },
+    {
+      "naziv": "Zečevo",
+      "vrsta": "otočić",
+      "povrsina_m2": 55681
+    },
+    {
+      "naziv": "Magarčić",
+      "vrsta": "otočić",
+      "povrsina_m2": 55406
+    },
+    {
+      "naziv": "Mali Plavnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 55042
+    },
+    {
+      "naziv": "Sv. Andrija",
+      "vrsta": "otočić",
+      "povrsina_m2": 54935
+    },
+    {
+      "naziv": "Veli Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 54900
+    },
+    {
+      "naziv": "Šilo",
+      "vrsta": "otočić",
+      "povrsina_m2": 53928
+    },
+    {
+      "naziv": "Lavdara Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 53806
+    },
+    {
+      "naziv": "Škrovada",
+      "vrsta": "otočić",
+      "povrsina_m2": 53338
+    },
+    {
+      "naziv": "Kraljevac",
+      "vrsta": "otočić",
+      "povrsina_m2": 52851
+    },
+    {
+      "naziv": "Pinizelić",
+      "vrsta": "otočić",
+      "povrsina_m2": 52171
+    },
+    {
+      "naziv": "Brskvenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 52060
+    },
+    {
+      "naziv": "Greben",
+      "vrsta": "otočić",
+      "povrsina_m2": 51690
+    },
+    {
+      "naziv": "Galija",
+      "vrsta": "otočić",
+      "povrsina_m2": 51534
+    },
+    {
+      "naziv": "Kosor",
+      "vrsta": "otočić",
+      "povrsina_m2": 50773
+    },
+    {
+      "naziv": "Lukovac (kod Maga)",
+      "vrsta": "otočić",
+      "povrsina_m2": 50416
+    },
+    {
+      "naziv": "Garmenjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 50204
+    },
+    {
+      "naziv": "Hrbošnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 50200
+    },
+    {
+      "naziv": "Palacol",
+      "vrsta": "otočić",
+      "povrsina_m2": 50167
+    },
+    {
+      "naziv": "Pusti (Madona)",
+      "vrsta": "otočić",
+      "povrsina_m2": 49899
+    },
+    {
+      "naziv": "Balun",
+      "vrsta": "otočić",
+      "povrsina_m2": 49553
+    },
+    {
+      "naziv": "Brusnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 49455
+    },
+    {
+      "naziv": "Maslinovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 49390
+    },
+    {
+      "naziv": "Lukar",
+      "vrsta": "otočić",
+      "povrsina_m2": 48977
+    },
+    {
+      "naziv": "Mrtovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 48875
+    },
+    {
+      "naziv": "Prduša Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 48779
+    },
+    {
+      "naziv": "Borovnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 48637
+    },
+    {
+      "naziv": "Zabodaski",
+      "vrsta": "otočić",
+      "povrsina_m2": 48592
+    },
+    {
+      "naziv": "Kamenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 48354
+    },
+    {
+      "naziv": "Galičak",
+      "vrsta": "otočić",
+      "povrsina_m2": 48124
+    },
+    {
+      "naziv": "Masarine",
+      "vrsta": "otočić",
+      "povrsina_m2": 47455
+    },
+    {
+      "naziv": "Komorica",
+      "vrsta": "otočić",
+      "povrsina_m2": 47206
+    },
+    {
+      "naziv": "Srednji Vlašnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 46468
+    },
+    {
+      "naziv": "Krbela Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 46428
+    },
+    {
+      "naziv": "Bisage",
+      "vrsta": "otočić",
+      "povrsina_m2": 46382
+    },
+    {
+      "naziv": "Bisače",
+      "vrsta": "otočić",
+      "povrsina_m2": 46042
+    },
+    {
+      "naziv": "Kormati Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 45724
+    },
+    {
+      "naziv": "Ražanac Mali / Debeli Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 45547
+    },
+    {
+      "naziv": "Samograd",
+      "vrsta": "otočić",
+      "povrsina_m2": 44894
+    },
+    {
+      "naziv": "Kosmač Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 44724
+    },
+    {
+      "naziv": "Borovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 44399
+    },
+    {
+      "naziv": "Obljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 44133
+    },
+    {
+      "naziv": "Kormati Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 43840
+    },
+    {
+      "naziv": "Visoki",
+      "vrsta": "otočić",
+      "povrsina_m2": 43297
+    },
+    {
+      "naziv": "Prišnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 42117
+    },
+    {
+      "naziv": "Maslinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 41914
+    },
+    {
+      "naziv": "Krava",
+      "vrsta": "otočić",
+      "povrsina_m2": 41885
+    },
+    {
+      "naziv": "Gornji Vlašnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 41723
+    },
+    {
+      "naziv": "Veliki Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 41508
+    },
+    {
+      "naziv": "Host",
+      "vrsta": "otočić",
+      "povrsina_m2": 41375
+    },
+    {
+      "naziv": "Brušnjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 40867
+    },
+    {
+      "naziv": "Gubavac",
+      "vrsta": "otočić",
+      "povrsina_m2": 40856
+    },
+    {
+      "naziv": "Plitki Kukuljar (Vodnjak)",
+      "vrsta": "otočić",
+      "povrsina_m2": 40294
+    },
+    {
+      "naziv": "Ravna Sika",
+      "vrsta": "otočić",
+      "povrsina_m2": 40210
+    },
+    {
+      "naziv": "Arženjak Velji",
+      "vrsta": "otočić",
+      "povrsina_m2": 40165
+    },
+    {
+      "naziv": "Gojak",
+      "vrsta": "otočić",
+      "povrsina_m2": 40103
+    },
+    {
+      "naziv": "Obrovanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 40002
+    },
+    {
+      "naziv": "Trasorka",
+      "vrsta": "otočić",
+      "povrsina_m2": 39953
+    },
+    {
+      "naziv": "Salamun Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 39881
+    },
+    {
+      "naziv": "Plešćina",
+      "vrsta": "otočić",
+      "povrsina_m2": 39846
+    },
+    {
+      "naziv": "Tukošćak",
+      "vrsta": "otočić",
+      "povrsina_m2": 39834
+    },
+    {
+      "naziv": "Paržanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 39529
+    },
+    {
+      "naziv": "Grmej",
+      "vrsta": "otočić",
+      "povrsina_m2": 38916
+    },
+    {
+      "naziv": "Kudica",
+      "vrsta": "otočić",
+      "povrsina_m2": 38460
+    },
+    {
+      "naziv": "Skala Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 38352
+    },
+    {
+      "naziv": "Supetar",
+      "vrsta": "otočić",
+      "povrsina_m2": 38137
+    },
+    {
+      "naziv": "Prećski Školj (Preč, Prečki Školj)",
+      "vrsta": "otočić",
+      "povrsina_m2": 37876
+    },
+    {
+      "naziv": "Črnikovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 37764
+    },
+    {
+      "naziv": "Lukovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 37578
+    },
+    {
+      "naziv": "Sip",
+      "vrsta": "otočić",
+      "povrsina_m2": 37337
+    },
+    {
+      "naziv": "Kneža Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 37235
+    },
+    {
+      "naziv": "Otočac",
+      "vrsta": "otočić",
+      "povrsina_m2": 37053
+    },
+    {
+      "naziv": "Bisaga Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 37032
+    },
+    {
+      "naziv": "Kosmerka",
+      "vrsta": "otočić",
+      "povrsina_m2": 36870
+    },
+    {
+      "naziv": "Grunj",
+      "vrsta": "otočić",
+      "povrsina_m2": 36677
+    },
+    {
+      "naziv": "Ovrata",
+      "vrsta": "otočić",
+      "povrsina_m2": 36429
+    },
+    {
+      "naziv": "Sv. Andrija",
+      "vrsta": "otočić",
+      "povrsina_m2": 36259
+    },
+    {
+      "naziv": "Pod Kopište",
+      "vrsta": "otočić",
+      "povrsina_m2": 35835
+    },
+    {
+      "naziv": "Sparešnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 35294
+    },
+    {
+      "naziv": "Arženjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 35204
+    },
+    {
+      "naziv": "Paranak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 34463
+    },
+    {
+      "naziv": "Borovnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 33751
+    },
+    {
+      "naziv": "Samunćel",
+      "vrsta": "otočić",
+      "povrsina_m2": 33740
+    },
+    {
+      "naziv": "Sestrica Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 33732
+    },
+    {
+      "naziv": "Maslinjak /Košarica",
+      "vrsta": "otočić",
+      "povrsina_m2": 33722
+    },
+    {
+      "naziv": "Kamenar",
+      "vrsta": "otočić",
+      "povrsina_m2": 33563
+    },
+    {
+      "naziv": "Krknjaš Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 33281
+    },
+    {
+      "naziv": "Galovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 33259
+    },
+    {
+      "naziv": "Pučenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 33224
+    },
+    {
+      "naziv": "Goljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 33100
+    },
+    {
+      "naziv": "Artina",
+      "vrsta": "otočić",
+      "povrsina_m2": 32540
+    },
+    {
+      "naziv": "Runjava Kotula",
+      "vrsta": "otočić",
+      "povrsina_m2": 32382
+    },
+    {
+      "naziv": "Mrtovnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 32242
+    },
+    {
+      "naziv": "Sv. Katarina",
+      "vrsta": "otočić",
+      "povrsina_m2": 31883
+    },
+    {
+      "naziv": "Garmenjak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 31353
+    },
+    {
+      "naziv": "Obljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 31307
+    },
+    {
+      "naziv": "Abica (Aba Mala)",
+      "vrsta": "otočić",
+      "povrsina_m2": 30875
+    },
+    {
+      "naziv": "Panitula Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 30699
+    },
+    {
+      "naziv": "Lukovnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 30297
+    },
+    {
+      "naziv": "Artica",
+      "vrsta": "otočić",
+      "povrsina_m2": 30205
+    },
+    {
+      "naziv": "Stambedar",
+      "vrsta": "otočić",
+      "povrsina_m2": 29945
+    },
+    {
+      "naziv": "Lunga",
+      "vrsta": "otočić",
+      "povrsina_m2": 29923
+    },
+    {
+      "naziv": "Mišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 29829
+    },
+    {
+      "naziv": "Veli Školjić",
+      "vrsta": "otočić",
+      "povrsina_m2": 29826
+    },
+    {
+      "naziv": "Karantunić",
+      "vrsta": "otočić",
+      "povrsina_m2": 28894
+    },
+    {
+      "naziv": "Buč Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 28709
+    },
+    {
+      "naziv": "Sestrica Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 28692
+    },
+    {
+      "naziv": "Figarola",
+      "vrsta": "otočić",
+      "povrsina_m2": 28522
+    },
+    {
+      "naziv": "Paranak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 28516
+    },
+    {
+      "naziv": "Smokvica Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 28230
+    },
+    {
+      "naziv": "Galičnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 28034
+    },
+    {
+      "naziv": "Žavinac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 27721
+    },
+    {
+      "naziv": "Mačaknar",
+      "vrsta": "otočić",
+      "povrsina_m2": 27720
+    },
+    {
+      "naziv": "Maslovnjak Velji",
+      "vrsta": "otočić",
+      "povrsina_m2": 27565
+    },
+    {
+      "naziv": "Lukavac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 27387
+    },
+    {
+      "naziv": "Dražemanski Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 26908
+    },
+    {
+      "naziv": "Strižnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 26778
+    },
+    {
+      "naziv": "Mala Palagruža",
+      "vrsta": "otočić",
+      "povrsina_m2": 26510
+    },
+    {
+      "naziv": "Piščena Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 26093
+    },
+    {
+      "naziv": "Dužac Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 25738
+    },
+    {
+      "naziv": "Budikovac Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 25565
+    },
+    {
+      "naziv": "Prduša Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 25333
+    },
+    {
+      "naziv": "Rutnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 25179
+    },
+    {
+      "naziv": "Fraškerić",
+      "vrsta": "otočić",
+      "povrsina_m2": 25169
+    },
+    {
+      "naziv": "Bikarijica",
+      "vrsta": "otočić",
+      "povrsina_m2": 25163
+    },
+    {
+      "naziv": "Mišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 25143
+    },
+    {
+      "naziv": "Gubavac Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 24800
+    },
+    {
+      "naziv": "Visoki Kukuljar (Babuljak)",
+      "vrsta": "otočić",
+      "povrsina_m2": 24722
+    },
+    {
+      "naziv": "Pohlib",
+      "vrsta": "otočić",
+      "povrsina_m2": 24674
+    },
+    {
+      "naziv": "Salamun Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 24587
+    },
+    {
+      "naziv": "Fenoliga",
+      "vrsta": "otočić",
+      "povrsina_m2": 24581
+    },
+    {
+      "naziv": "Maslinovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 24545
+    },
+    {
+      "naziv": "Purara",
+      "vrsta": "otočić",
+      "povrsina_m2": 24423
+    },
+    {
+      "naziv": "Kosmeč",
+      "vrsta": "otočić",
+      "povrsina_m2": 24107
+    },
+    {
+      "naziv": "Gušteranski",
+      "vrsta": "otočić",
+      "povrsina_m2": 24050
+    },
+    {
+      "naziv": "Mimonjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 23971
+    },
+    {
+      "naziv": "Tovarnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 23841
+    },
+    {
+      "naziv": "Ričul",
+      "vrsta": "otočić",
+      "povrsina_m2": 22946
+    },
+    {
+      "naziv": "Golubinjak Velji",
+      "vrsta": "otočić",
+      "povrsina_m2": 22681
+    },
+    {
+      "naziv": "Jabuka",
+      "vrsta": "otočić",
+      "povrsina_m2": 22585
+    },
+    {
+      "naziv": "Merara",
+      "vrsta": "otočić",
+      "povrsina_m2": 22478
+    },
+    {
+      "naziv": "Sturag",
+      "vrsta": "otočić",
+      "povrsina_m2": 22473
+    },
+    {
+      "naziv": "Lirica",
+      "vrsta": "otočić",
+      "povrsina_m2": 22223
+    },
+    {
+      "naziv": "Trumbuja",
+      "vrsta": "otočić",
+      "povrsina_m2": 21830
+    },
+    {
+      "naziv": "Rasparašnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 21828
+    },
+    {
+      "naziv": "Borovac (Zapadni)",
+      "vrsta": "otočić",
+      "povrsina_m2": 21666
+    },
+    {
+      "naziv": "Mišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 21664
+    },
+    {
+      "naziv": "Lagan Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 21640
+    },
+    {
+      "naziv": "Mala Sestrica",
+      "vrsta": "otočić",
+      "povrsina_m2": 21601
+    },
+    {
+      "naziv": "Tovarnjak (Prišnjak)",
+      "vrsta": "otočić",
+      "povrsina_m2": 21600
+    },
+    {
+      "naziv": "Sajlovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 21569
+    },
+    {
+      "naziv": "Gojca",
+      "vrsta": "otočić",
+      "povrsina_m2": 21471
+    },
+    {
+      "naziv": "Dajnica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 21355
+    },
+    {
+      "naziv": "Vlaka",
+      "vrsta": "otočić",
+      "povrsina_m2": 21316
+    },
+    {
+      "naziv": "Kamenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 21187
+    },
+    {
+      "naziv": "Lukovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 21117
+    },
+    {
+      "naziv": "Šilo Malo",
+      "vrsta": "otočić",
+      "povrsina_m2": 20691
+    },
+    {
+      "naziv": "Maslinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 20656
+    },
+    {
+      "naziv": "Oštrica",
+      "vrsta": "otočić",
+      "povrsina_m2": 20648
+    },
+    {
+      "naziv": "Veli Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 20478
+    },
+    {
+      "naziv": "Veštar",
+      "vrsta": "otočić",
+      "povrsina_m2": 20258
+    },
+    {
+      "naziv": "Tajan Velji",
+      "vrsta": "otočić",
+      "povrsina_m2": 20127
+    },
+    {
+      "naziv": "Pulari",
+      "vrsta": "otočić",
+      "povrsina_m2": 19383
+    },
+    {
+      "naziv": "Knežačić",
+      "vrsta": "otočić",
+      "povrsina_m2": 19068
+    },
+    {
+      "naziv": "Hrbošnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 18966
+    },
+    {
+      "naziv": "Makarac",
+      "vrsta": "otočić",
+      "povrsina_m2": 18854
+    },
+    {
+      "naziv": "Galijola",
+      "vrsta": "otočić",
+      "povrsina_m2": 18819
+    },
+    {
+      "naziv": "Premanturski Školjić",
+      "vrsta": "otočić",
+      "povrsina_m2": 18734
+    },
+    {
+      "naziv": "Lisac",
+      "vrsta": "otočić",
+      "povrsina_m2": 18481
+    },
+    {
+      "naziv": "Glavat",
+      "vrsta": "otočić",
+      "povrsina_m2": 18430
+    },
+    {
+      "naziv": "Sovljak",
+      "vrsta": "otočić",
+      "povrsina_m2": 18370
+    },
+    {
+      "naziv": "Blitvenica",
+      "vrsta": "otočić",
+      "povrsina_m2": 18303
+    },
+    {
+      "naziv": "Vrtlac",
+      "vrsta": "otočić",
+      "povrsina_m2": 18216
+    },
+    {
+      "naziv": "Sokol",
+      "vrsta": "otočić",
+      "povrsina_m2": 18215
+    },
+    {
+      "naziv": "Stupa",
+      "vrsta": "otočić",
+      "povrsina_m2": 18206
+    },
+    {
+      "naziv": "Barjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 18116
+    },
+    {
+      "naziv": "Trimulić Veli /Srednji",
+      "vrsta": "otočić",
+      "povrsina_m2": 18046
+    },
+    {
+      "naziv": "Školjić",
+      "vrsta": "otočić",
+      "povrsina_m2": 17815
+    },
+    {
+      "naziv": "Zaklopatica",
+      "vrsta": "otočić",
+      "povrsina_m2": 17699
+    },
+    {
+      "naziv": "Kurjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 17496
+    },
+    {
+      "naziv": "Lukavac Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 17441
+    },
+    {
+      "naziv": "Visovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 17376
+    },
+    {
+      "naziv": "Dragunara",
+      "vrsta": "otočić",
+      "povrsina_m2": 17344
+    },
+    {
+      "naziv": "Bisaga Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 17119
+    },
+    {
+      "naziv": "Duga",
+      "vrsta": "otočić",
+      "povrsina_m2": 17076
+    },
+    {
+      "naziv": "Pregaznik",
+      "vrsta": "otočić",
+      "povrsina_m2": 16771
+    },
+    {
+      "naziv": "Sv. Marija",
+      "vrsta": "otočić",
+      "povrsina_m2": 16740
+    },
+    {
+      "naziv": "Pokonji Dol",
+      "vrsta": "otočić",
+      "povrsina_m2": 16697
+    },
+    {
+      "naziv": "Lukovac Srednji",
+      "vrsta": "otočić",
+      "povrsina_m2": 16611
+    },
+    {
+      "naziv": "Mišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 16596
+    },
+    {
+      "naziv": "Fržital",
+      "vrsta": "otočić",
+      "povrsina_m2": 16560
+    },
+    {
+      "naziv": "Divna",
+      "vrsta": "otočić",
+      "povrsina_m2": 16437
+    },
+    {
+      "naziv": "Stupa Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 16411
+    },
+    {
+      "naziv": "Otočić 1 (Divulje)",
+      "vrsta": "otočić",
+      "povrsina_m2": 16356
+    },
+    {
+      "naziv": "Saskinja",
+      "vrsta": "otočić",
+      "povrsina_m2": 16161
+    },
+    {
+      "naziv": "Rončić",
+      "vrsta": "otočić",
+      "povrsina_m2": 16077
+    },
+    {
+      "naziv": "Dupinić Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 16075
+    },
+    {
+      "naziv": "Sedlo",
+      "vrsta": "otočić",
+      "povrsina_m2": 15850
+    },
+    {
+      "naziv": "Gospin Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 15773
+    },
+    {
+      "naziv": "Čerigul",
+      "vrsta": "otočić",
+      "povrsina_m2": 15717
+    },
+    {
+      "naziv": "Maslinovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 15664
+    },
+    {
+      "naziv": "Lukvenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 15597
+    },
+    {
+      "naziv": "Muljica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 15508
+    },
+    {
+      "naziv": "Šekovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 15502
+    },
+    {
+      "naziv": "Maslinjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 15353
+    },
+    {
+      "naziv": "Svršata Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 15159
+    },
+    {
+      "naziv": "Veseljuh",
+      "vrsta": "otočić",
+      "povrsina_m2": 14888
+    },
+    {
+      "naziv": "Gališnik",
+      "vrsta": "otočić",
+      "povrsina_m2": 14612
+    },
+    {
+      "naziv": "Rogačić",
+      "vrsta": "otočić",
+      "povrsina_m2": 14444
+    },
+    {
+      "naziv": "Pomerski Školjić",
+      "vrsta": "otočić",
+      "povrsina_m2": 14407
+    },
+    {
+      "naziv": "Mala Kneža",
+      "vrsta": "otočić",
+      "povrsina_m2": 14404
+    },
+    {
+      "naziv": "Supin",
+      "vrsta": "otočić",
+      "povrsina_m2": 13912
+    },
+    {
+      "naziv": "Brnjestrovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 13793
+    },
+    {
+      "naziv": "Mali Dolfin",
+      "vrsta": "otočić",
+      "povrsina_m2": 13751
+    },
+    {
+      "naziv": "Puh (Zmorašnji)",
+      "vrsta": "otočić",
+      "povrsina_m2": 13625
+    },
+    {
+      "naziv": "Vrtlić",
+      "vrsta": "otočić",
+      "povrsina_m2": 13525
+    },
+    {
+      "naziv": "Pod Mrčaru",
+      "vrsta": "otočić",
+      "povrsina_m2": 13514
+    },
+    {
+      "naziv": "Planatak Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 13452
+    },
+    {
+      "naziv": "Krpeljina",
+      "vrsta": "otočić",
+      "povrsina_m2": 13449
+    },
+    {
+      "naziv": "Mali Goli",
+      "vrsta": "otočić",
+      "povrsina_m2": 13410
+    },
+    {
+      "naziv": "Mali Paržanj",
+      "vrsta": "otočić",
+      "povrsina_m2": 13403
+    },
+    {
+      "naziv": "Dužac",
+      "vrsta": "otočić",
+      "povrsina_m2": 13369
+    },
+    {
+      "naziv": "Kamenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 13340
+    },
+    {
+      "naziv": "Sestrica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 13331
+    },
+    {
+      "naziv": "Ula (Artica Mala)",
+      "vrsta": "otočić",
+      "povrsina_m2": 13313
+    },
+    {
+      "naziv": "Čavatul",
+      "vrsta": "otočić",
+      "povrsina_m2": 13287
+    },
+    {
+      "naziv": "Mrduja",
+      "vrsta": "otočić",
+      "povrsina_m2": 13116
+    },
+    {
+      "naziv": "Rutvenjak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 12841
+    },
+    {
+      "naziv": "Skrižanj Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 12694
+    },
+    {
+      "naziv": "Gusti Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 12673
+    },
+    {
+      "naziv": "Sustipanac",
+      "vrsta": "otočić",
+      "povrsina_m2": 12556
+    },
+    {
+      "naziv": "Školjić Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 12457
+    },
+    {
+      "naziv": "Koromašna",
+      "vrsta": "otočić",
+      "povrsina_m2": 12305
+    },
+    {
+      "naziv": "Sv. Justina",
+      "vrsta": "otočić",
+      "povrsina_m2": 12253
+    },
+    {
+      "naziv": "Vješala",
+      "vrsta": "otočić",
+      "povrsina_m2": 12180
+    },
+    {
+      "naziv": "Mala Kotula",
+      "vrsta": "otočić",
+      "povrsina_m2": 12107
+    },
+    {
+      "naziv": "Kamenjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 11998
+    },
+    {
+      "naziv": "Hripa",
+      "vrsta": "otočić",
+      "povrsina_m2": 11973
+    },
+    {
+      "naziv": "Sridnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 11938
+    },
+    {
+      "naziv": "Tužbina",
+      "vrsta": "otočić",
+      "povrsina_m2": 11909
+    },
+    {
+      "naziv": "Laganj Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 11786
+    },
+    {
+      "naziv": "Sv. Anton (danas poluotok)",
+      "vrsta": "otočić",
+      "povrsina_m2": 11621
+    },
+    {
+      "naziv": "Mlin (Pakleni o.)",
+      "vrsta": "otočić",
+      "povrsina_m2": 11591
+    },
+    {
+      "naziv": "Lučnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 11548
+    },
+    {
+      "naziv": "Žavinac Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 11544
+    },
+    {
+      "naziv": "Gubeša",
+      "vrsta": "otočić",
+      "povrsina_m2": 11536
+    },
+    {
+      "naziv": "Smokvica Mala",
+      "vrsta": "otočić",
+      "povrsina_m2": 11420
+    },
+    {
+      "naziv": "Mumonja",
+      "vrsta": "otočić",
+      "povrsina_m2": 11411
+    },
+    {
+      "naziv": "Šestakovac 1",
+      "vrsta": "otočić",
+      "povrsina_m2": 11244
+    },
+    {
+      "naziv": "Kamenica",
+      "vrsta": "otočić",
+      "povrsina_m2": 11210
+    },
+    {
+      "naziv": "Sestrica Vela",
+      "vrsta": "otočić",
+      "povrsina_m2": 11183
+    },
+    {
+      "naziv": "Babina Guzica",
+      "vrsta": "otočić",
+      "povrsina_m2": 11176
+    },
+    {
+      "naziv": "Školjić",
+      "vrsta": "otočić",
+      "povrsina_m2": 11104
+    },
+    {
+      "naziv": "Pijavica",
+      "vrsta": "otočić",
+      "povrsina_m2": 11037
+    },
+    {
+      "naziv": "Božikovac",
+      "vrsta": "otočić",
+      "povrsina_m2": 10942
+    },
+    {
+      "naziv": "Mišar",
+      "vrsta": "otočić",
+      "povrsina_m2": 10878
+    },
+    {
+      "naziv": "Rašipić",
+      "vrsta": "otočić",
+      "povrsina_m2": 10872
+    },
+    {
+      "naziv": "Otok života",
+      "vrsta": "otočić",
+      "povrsina_m2": 10854
+    },
+    {
+      "naziv": "Ošljak Veli",
+      "vrsta": "otočić",
+      "povrsina_m2": 10834
+    },
+    {
+      "naziv": "Mala Dajnica",
+      "vrsta": "otočić",
+      "povrsina_m2": 10567
+    },
+    {
+      "naziv": "Lagan Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 10417
+    },
+    {
+      "naziv": "Dupinić Mali",
+      "vrsta": "otočić",
+      "povrsina_m2": 10409
+    },
+    {
+      "naziv": "Srednjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 10400
+    },
+    {
+      "naziv": "Mali otok",
+      "vrsta": "otočić",
+      "povrsina_m2": 10380
+    },
+    {
+      "naziv": "Tatišnjak",
+      "vrsta": "otočić",
+      "povrsina_m2": 10304
+    },
+    {
+      "naziv": "Golić",
+      "vrsta": "otočić",
+      "povrsina_m2": 10275
+    },
+    {
+      "naziv": "Dingački Školj",
+      "vrsta": "otočić",
+      "povrsina_m2": 10268
+    },
+    {
+      "naziv": "Stolac",
+      "vrsta": "otočić",
+      "povrsina_m2": 10265
+    },
+    {
+      "naziv": "Galicija",
+      "vrsta": "otočić",
+      "povrsina_m2": 10198
+    },
+    {
+      "naziv": "Kokošar (Brijesta)",
+      "vrsta": "otočić",
+      "povrsina_m2": 10100
+    },
+    {
+      "naziv": "Sestrica Velja",
+      "vrsta": "otočić",
+      "povrsina_m2": 10070
+    },
+    {
+      "naziv": "Ravna Sika",
+      "vrsta": "otočić",
+      "povrsina_m2": 10002
+    }
+  ],
+  "meta": {
+    "title": "Otoci i otočići Hrvatske po površini - Free Download",
+    "description": "Popis hrvatskih otoka i otočića poredanih po površini (m²), prema Wikipediji. Contains 602 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Otoci i otočići Hrvatske po površini | ListBase",
+    "seo_description": "Download Otoci i otočići Hrvatske po površini — 602 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 602 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Popis_otoka_Hrvatske"
+    ]
+  }
+}

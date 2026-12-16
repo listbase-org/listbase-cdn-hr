@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-15T02:25:28.440Z",
-  "total_datasets": 568,
-  "total_records": 837032,
+  "generated": "2026-12-16T02:17:15.462Z",
+  "total_datasets": 569,
+  "total_records": 837634,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 18
+      "dataset_count": 19
     },
     {
       "id": "health",
@@ -3688,6 +3688,30 @@
         "xlsx": {
           "name": "hr-osobna-imena_HR.xlsx",
           "size": 7446
+        }
+      }
+    },
+    {
+      "id": "hr-otoci-hrvatske-po-povrsini",
+      "name": "Otoci i otočići Hrvatske po površini",
+      "category": "geography",
+      "record_count": 602,
+      "columns": [
+        "naziv",
+        "vrsta",
+        "povrsina_m2"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Popis_otoka_Hrvatske",
+      "updated": "2026-12",
+      "size": 58893,
+      "files": {
+        "csv": {
+          "name": "hr-otoci-hrvatske-po-povrsini_HR.csv",
+          "size": 18973
+        },
+        "xlsx": {
+          "name": "hr-otoci-hrvatske-po-povrsini_HR.xlsx",
+          "size": 21290
         }
       }
     },
