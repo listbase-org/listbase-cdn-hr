@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-16T02:21:16.674Z",
-  "total_datasets": 570,
-  "total_records": 837685,
+  "generated": "2026-12-17T02:20:31.586Z",
+  "total_datasets": 571,
+  "total_records": 837770,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 43
+      "dataset_count": 44
     },
     {
       "id": "units",
@@ -15446,6 +15446,30 @@
         "xlsx": {
           "name": "hr-radionavigacijska-sredstva_HR.xlsx",
           "size": 11838
+        }
+      }
+    },
+    {
+      "id": "hr-registracijske-oznake-plovila",
+      "name": "Registracijske oznake za plovila u Hrvatskoj",
+      "category": "transport",
+      "record_count": 85,
+      "columns": [
+        "luka_upisa",
+        "kratica",
+        "status"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Popis_registracijskih_oznaka_za_plovila_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 9649,
+      "files": {
+        "csv": {
+          "name": "hr-registracijske-oznake-plovila_HR.csv",
+          "size": 2262
+        },
+        "xlsx": {
+          "name": "hr-registracijske-oznake-plovila_HR.xlsx",
+          "size": 8727
         }
       }
     },

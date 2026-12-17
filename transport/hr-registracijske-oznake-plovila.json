@@ -1,0 +1,466 @@
+{
+  "id": "hr-registracijske-oznake-plovila",
+  "name": "Registracijske oznake za plovila u Hrvatskoj",
+  "title": "Registracijske oznake za plovila u Hrvatskoj",
+  "description": "Kratice luka upisa koje se koriste u registracijskim oznakama brodica i jahti u Hrvatskoj, uključujući nekoliko starih kratica.",
+  "category": "transport",
+  "source": "https://hr.wikipedia.org/wiki/Popis_registracijskih_oznaka_za_plovila_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/Popis_registracijskih_oznaka_za_plovila_u_Hrvatskoj",
+  "updated": "2026-12",
+  "record_count": 85,
+  "columns": [
+    {
+      "key": "luka_upisa",
+      "label": "Luka Upisa",
+      "type": "string"
+    },
+    {
+      "key": "kratica",
+      "label": "Kratica",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "luka_upisa": "Bakar",
+      "kratica": "BA",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Baška",
+      "kratica": "BŠ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Biograd na Moru",
+      "kratica": "BG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Bol",
+      "kratica": "BO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Božava",
+      "kratica": "BŽ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Cavtat",
+      "kratica": "CT",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Cres",
+      "kratica": "CS",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Crikvenica",
+      "kratica": "CK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Dubrovnik",
+      "kratica": "DB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Hvar",
+      "kratica": "HV",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Ist",
+      "kratica": "IT",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Jablanac",
+      "kratica": "JB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Jelsa",
+      "kratica": "JL",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Karlobag",
+      "kratica": "KB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Kaštela",
+      "kratica": "KŠ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Komiža",
+      "kratica": "KŽ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Korčula",
+      "kratica": "KO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Kraljevica",
+      "kratica": "KR",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Krk",
+      "kratica": "KK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Lopar",
+      "kratica": "LO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Mali Lošinj",
+      "kratica": "ML",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Malinska",
+      "kratica": "MK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Makarska",
+      "kratica": "MA",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Metković",
+      "kratica": "MT",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Milna",
+      "kratica": "MN",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Mošćenička Draga",
+      "kratica": "MD",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Murter",
+      "kratica": "MU",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Nerezine",
+      "kratica": "NE",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Novalja",
+      "kratica": "NV",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Novi Vinodolski",
+      "kratica": "NO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Novigrad (Dalmacija)",
+      "kratica": "NG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Novigrad (Istra)",
+      "kratica": "ND",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Omiš",
+      "kratica": "OŠ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Omišalj",
+      "kratica": "OM",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Opatija",
+      "kratica": "OP",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Orebić",
+      "kratica": "OR",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Osijek",
+      "kratica": "OK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Pag",
+      "kratica": "PG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Ploče",
+      "kratica": "PL",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Poreč",
+      "kratica": "PO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Preko",
+      "kratica": "PR",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Primošten",
+      "kratica": "PŠ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Privlaka",
+      "kratica": "PV",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Pula",
+      "kratica": "PU",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Punat",
+      "kratica": "PN",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rab",
+      "kratica": "RB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rabac",
+      "kratica": "RC",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Raša – Trget",
+      "kratica": "RŠ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rijeka",
+      "kratica": "RK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rogač",
+      "kratica": "RO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rogoznica",
+      "kratica": "RG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Rovinj",
+      "kratica": "RV",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sali",
+      "kratica": "SA",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Senj",
+      "kratica": "SE",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Silba",
+      "kratica": "SL",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sisak",
+      "kratica": "SK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Slano",
+      "kratica": "SO",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Slavonski Brod",
+      "kratica": "SB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sobra",
+      "kratica": "SR",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Split",
+      "kratica": "ST",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Stari Grad",
+      "kratica": "SG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Starigrad",
+      "kratica": "SD",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Ston",
+      "kratica": "SN",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sućuraj",
+      "kratica": "SĆ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sumartin",
+      "kratica": "SM",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Supetar",
+      "kratica": "SU",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Susak",
+      "kratica": "SS",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Sveti Juraj",
+      "kratica": "SJ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Šibenik",
+      "kratica": "ŠB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Šilo",
+      "kratica": "ŠL",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Tisno",
+      "kratica": "TI",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Trogir",
+      "kratica": "TG",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Trpanj",
+      "kratica": "TP",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Trstenik",
+      "kratica": "TT",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Uble",
+      "kratica": "UB",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Umag",
+      "kratica": "UM",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Unije",
+      "kratica": "UN",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Varaždin",
+      "kratica": "VŽ",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Vela Luka",
+      "kratica": "VL",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Vis",
+      "kratica": "VS",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Vodice",
+      "kratica": "VD",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Vukovar",
+      "kratica": "VK",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Zadar",
+      "kratica": "ZD",
+      "status": "važeća"
+    },
+    {
+      "luka_upisa": "Maslenica",
+      "kratica": "MC",
+      "status": "stara"
+    },
+    {
+      "luka_upisa": "Vir",
+      "kratica": "VI",
+      "status": "stara"
+    }
+  ],
+  "meta": {
+    "title": "Registracijske oznake za plovila u Hrvatskoj - Free Download",
+    "description": "Kratice luka upisa koje se koriste u registracijskim oznakama brodica i jahti u Hrvatskoj, uključujući nekoliko starih kratica. Contains 85 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Registracijske oznake za plovila u Hrvatskoj | ListBase",
+    "seo_description": "Download Registracijske oznake za plovila u Hrvatskoj — 85 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 85 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Popis_registracijskih_oznaka_za_plovila_u_Hrvatskoj"
+    ]
+  }
+}
