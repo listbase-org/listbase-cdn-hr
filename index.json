@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-17T02:20:31.586Z",
-  "total_datasets": 571,
-  "total_records": 837770,
+  "generated": "2026-12-17T02:22:47.085Z",
+  "total_datasets": 572,
+  "total_records": 837804,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 44
+      "dataset_count": 45
     },
     {
       "id": "units",
@@ -15470,6 +15470,30 @@
         "xlsx": {
           "name": "hr-registracijske-oznake-plovila_HR.xlsx",
           "size": 8727
+        }
+      }
+    },
+    {
+      "id": "hr-registracijske-oznake-vozila",
+      "name": "Registracijske oznake za cestovna vozila u Hrvatskoj",
+      "category": "transport",
+      "record_count": 34,
+      "columns": [
+        "oznaka",
+        "gradovi",
+        "opcine"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Popis_registracijskih_oznaka_za_cestovna_vozila_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 10018,
+      "files": {
+        "csv": {
+          "name": "hr-registracijske-oznake-vozila_HR.csv",
+          "size": 6230
+        },
+        "xlsx": {
+          "name": "hr-registracijske-oznake-vozila_HR.xlsx",
+          "size": 10361
         }
       }
     },
