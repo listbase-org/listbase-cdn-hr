@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-17T02:22:47.085Z",
-  "total_datasets": 572,
-  "total_records": 837804,
+  "generated": "2026-12-18T02:19:49.828Z",
+  "total_datasets": 573,
+  "total_records": 837829,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2725,6 +2725,33 @@
         "xlsx": {
           "name": "hr-sisavci_HR.xlsx",
           "size": 8909
+        }
+      }
+    },
+    {
+      "id": "hr-vjetroelektrane",
+      "name": "Vjetroelektrane u Hrvatskoj",
+      "category": "environment",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "installed_capacity_mw",
+        "county",
+        "annual_production_gwh",
+        "turbines",
+        "commissioned_year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7827,
+      "files": {
+        "csv": {
+          "name": "hr-vjetroelektrane_HR.csv",
+          "size": 2513
+        },
+        "xlsx": {
+          "name": "hr-vjetroelektrane_HR.xlsx",
+          "size": 8190
         }
       }
     },
