@@ -1,0 +1,181 @@
+{
+  "id": "hr-kovanice-kune",
+  "name": "Kovanice hrvatske kune i lipe",
+  "title": "Kovanice hrvatske kune i lipe",
+  "description": "Tehnički parametri i opisi optjecajnih kovanica hrvatske kune i lipe (vrijednost, protuvrijednost u eurima, promjer, masa, sastav kovine, rub, avers i revers).",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "denomination_hrk",
+      "label": "Denomination Hrk",
+      "type": "string"
+    },
+    {
+      "key": "value_eur",
+      "label": "Value Eur",
+      "type": "string"
+    },
+    {
+      "key": "diameter",
+      "label": "Diameter",
+      "type": "string"
+    },
+    {
+      "key": "mass",
+      "label": "Mass",
+      "type": "string"
+    },
+    {
+      "key": "composition",
+      "label": "Composition",
+      "type": "string"
+    },
+    {
+      "key": "edge",
+      "label": "Edge",
+      "type": "string"
+    },
+    {
+      "key": "obverse",
+      "label": "Obverse",
+      "type": "string"
+    },
+    {
+      "key": "reverse",
+      "label": "Reverse",
+      "type": "string"
+    },
+    {
+      "key": "first_issue_year",
+      "label": "First Issue Year",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denomination_hrk": "1 lp (0,01 kn)",
+      "value_eur": "0,0013296 €",
+      "diameter": "17,0 mm",
+      "mass": "0,70 g",
+      "composition": "Slitina aluminija i magnezija",
+      "edge": "gladak",
+      "obverse": "slika kukuruza , »KUKURUZ« ili »ZEA MAYS«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "2 lp (0,02 kn)",
+      "value_eur": "0,0026592 €",
+      "diameter": "19,0 mm",
+      "mass": "0,92 g",
+      "composition": "Slitina aluminija i magnezija",
+      "edge": "gladak",
+      "obverse": "slika vinove loze , »VINOVA LOZA« ili »VITIS VINIFERA«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "5 lp (0,05 kn)",
+      "value_eur": "0,006648 €",
+      "diameter": "18,0 mm",
+      "mass": "2,50 g",
+      "composition": "Čelična jezgra obložena broncom",
+      "edge": "gladak",
+      "obverse": "slika hrastove grane , »HRAST LUŽNJAK« ili »QUERCUS ROBUR«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "10 lp (0,10 kn)",
+      "value_eur": "0,013 €",
+      "diameter": "20,0 mm",
+      "mass": "3,25 g",
+      "composition": "Čelična jezgra obložena broncom",
+      "edge": "gladak",
+      "obverse": "slika duhana , »DUHAN« ili »NICOTIANA TABACUM«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "20 lp (0,20 kn)",
+      "value_eur": "0,03 €",
+      "diameter": "18,5 mm",
+      "mass": "2,90 g",
+      "composition": "Čelična jezgra obložena niklom",
+      "edge": "gladak",
+      "obverse": "slika maslinove grančice , »MASLINA« ili »OLEA EUROPAEA«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "50 lp (0,50 kn)",
+      "value_eur": "0,07 €",
+      "diameter": "20,5 mm",
+      "mass": "3,65 g",
+      "composition": "Čelična jezgra obložena niklom",
+      "edge": "gladak",
+      "obverse": "slika degenije , »VELEBITSKA DEGENIJA« ili »DEGENIA VELEBITICA«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "1 kn",
+      "value_eur": "0,13 €",
+      "diameter": "22,5 mm",
+      "mass": "5,00 g",
+      "composition": "Slitina bakra, nikla i cinka",
+      "edge": "nazubljen",
+      "obverse": "slika slavuja , »SLAVUJ« ili »LUSCINIA MEGARHYNCHOS«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "2 kn",
+      "value_eur": "0,27 €",
+      "diameter": "24,5 mm",
+      "mass": "6,20 g",
+      "composition": "Slitina bakra, nikla i cinka",
+      "edge": "nazubljen",
+      "obverse": "slika tunja , »TUNJ« ili »THUNNUS THYNNUS«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "5 kn",
+      "value_eur": "0,66 €",
+      "diameter": "26,5 mm",
+      "mass": "7,45 g",
+      "composition": "Slitina bakra, nikla i cinka",
+      "edge": "nazubljen",
+      "obverse": "slika smeđeg medvjeda , »MRKI MEDVJED« ili »URSUS ARCTOS«, godina kovanja",
+      "reverse": "1993.",
+      "first_issue_year": "31. svibnja 1994."
+    },
+    {
+      "denomination_hrk": "25 kn",
+      "value_eur": "3,31 €",
+      "diameter": "32 mm",
+      "mass": "12,75 g",
+      "composition": "Slitina bakra, nikla i aluminija",
+      "edge": "gladak, u obliku dvanaesterokuta",
+      "obverse": "razno",
+      "reverse": "1997.",
+      "first_issue_year": "28. svibnja 1997."
+    }
+  ],
+  "meta": {
+    "title": "Kovanice hrvatske kune i lipe - Free Download",
+    "description": "Tehnički parametri i opisi optjecajnih kovanica hrvatske kune i lipe (vrijednost, protuvrijednost u eurima, promjer, masa, sastav kovine, rub, avers i revers). Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kovanice hrvatske kune i lipe | ListBase",
+    "seo_description": "Download Kovanice hrvatske kune i lipe — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

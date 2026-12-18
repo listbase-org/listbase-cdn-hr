@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-18T02:20:00.615Z",
-  "total_datasets": 574,
-  "total_records": 837868,
+  "generated": "2026-12-18T02:20:11.255Z",
+  "total_datasets": 575,
+  "total_records": 837878,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2837,6 +2837,36 @@
         "xlsx": {
           "name": "hr-indeks-cijena-stambenih-objekata-godisnje_HR.xlsx",
           "size": 7637
+        }
+      }
+    },
+    {
+      "id": "hr-kovanice-kune",
+      "name": "Kovanice hrvatske kune i lipe",
+      "category": "finance",
+      "record_count": 10,
+      "columns": [
+        "denomination_hrk",
+        "value_eur",
+        "diameter",
+        "mass",
+        "composition",
+        "edge",
+        "obverse",
+        "reverse",
+        "first_issue_year"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5734,
+      "files": {
+        "csv": {
+          "name": "hr-kovanice-kune_HR.csv",
+          "size": 1989
+        },
+        "xlsx": {
+          "name": "hr-kovanice-kune_HR.xlsx",
+          "size": 7880
         }
       }
     },
