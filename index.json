@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-18T02:19:49.828Z",
-  "total_datasets": 573,
-  "total_records": 837829,
+  "generated": "2026-12-18T02:20:00.615Z",
+  "total_datasets": 574,
+  "total_records": 837868,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2506,6 +2506,31 @@
         "xlsx": {
           "name": "hr-emisije-co2-po-djelatnostima_HR.xlsx",
           "size": 8888
+        }
+      }
+    },
+    {
+      "id": "hr-hidroelektrane",
+      "name": "Hidroelektrane u Hrvatskoj (velike i male)",
+      "category": "environment",
+      "record_count": 39,
+      "columns": [
+        "name",
+        "plant_type",
+        "available_capacity_mw",
+        "avg_annual_production_gwh"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7902,
+      "files": {
+        "csv": {
+          "name": "hr-hidroelektrane_HR.csv",
+          "size": 2052
+        },
+        "xlsx": {
+          "name": "hr-hidroelektrane_HR.xlsx",
+          "size": 7984
         }
       }
     },

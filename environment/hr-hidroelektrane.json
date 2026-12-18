@@ -1,0 +1,280 @@
+{
+  "id": "hr-hidroelektrane",
+  "name": "Hidroelektrane u Hrvatskoj (velike i male)",
+  "title": "Hidroelektrane u Hrvatskoj (velike i male)",
+  "description": "Popis velikih i malih hidroelektrana u Hrvatskoj s raspoloživom snagom (MW) i prosječnom godišnjom proizvodnjom električne energije (GWh).",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "plant_type",
+      "label": "Plant Type",
+      "type": "string"
+    },
+    {
+      "key": "available_capacity_mw",
+      "label": "Available Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "avg_annual_production_gwh",
+      "label": "Avg Annual Production Gwh",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "HE Zakučac",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 576,
+      "avg_annual_production_gwh": 1441
+    },
+    {
+      "name": "HE Senj",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 216,
+      "avg_annual_production_gwh": 972
+    },
+    {
+      "name": "HE Dubrovnik",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 216,
+      "avg_annual_production_gwh": 660.5
+    },
+    {
+      "name": "HE Varaždin",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 86.5,
+      "avg_annual_production_gwh": 447
+    },
+    {
+      "name": "HE Orlovac",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 237,
+      "avg_annual_production_gwh": 360
+    },
+    {
+      "name": "RHE Velebit",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 276,
+      "avg_annual_production_gwh": 357
+    },
+    {
+      "name": "HE Čakovec",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 82,
+      "avg_annual_production_gwh": 349
+    },
+    {
+      "name": "HE Dubrava",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 82.4,
+      "avg_annual_production_gwh": 349
+    },
+    {
+      "name": "HE Gojak",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 48,
+      "avg_annual_production_gwh": 191
+    },
+    {
+      "name": "HE Vinodol",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 94.5,
+      "avg_annual_production_gwh": 139
+    },
+    {
+      "name": "HE Đale",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 40.8,
+      "avg_annual_production_gwh": 128
+    },
+    {
+      "name": "HE Miljacka",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 24,
+      "avg_annual_production_gwh": 122
+    },
+    {
+      "name": "HE Peruća",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 41.6,
+      "avg_annual_production_gwh": 120
+    },
+    {
+      "name": "HE Rijeka",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 36.8,
+      "avg_annual_production_gwh": 87
+    },
+    {
+      "name": "HE Sklope",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 22.5,
+      "avg_annual_production_gwh": 85
+    },
+    {
+      "name": "HE Kraljevac",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 46.4,
+      "avg_annual_production_gwh": 55
+    },
+    {
+      "name": "HE Lešće",
+      "plant_type": "Velike hidroelektrane",
+      "available_capacity_mw": 42.3,
+      "avg_annual_production_gwh": 31
+    },
+    {
+      "name": "MHE Jaruga",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 7.2,
+      "avg_annual_production_gwh": 28
+    },
+    {
+      "name": "MHE Ozalj",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 5.5,
+      "avg_annual_production_gwh": 23
+    },
+    {
+      "name": "MHE Golubić",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 7.5,
+      "avg_annual_production_gwh": 21
+    },
+    {
+      "name": "MHE Zeleni Vir",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.7,
+      "avg_annual_production_gwh": 7.7
+    },
+    {
+      "name": "MHE Roški Slap",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.764,
+      "avg_annual_production_gwh": 7.5
+    },
+    {
+      "name": "MHE Dubrava",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.1,
+      "avg_annual_production_gwh": 7.3
+    },
+    {
+      "name": "MHE Čakovec",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.1,
+      "avg_annual_production_gwh": 6.8
+    },
+    {
+      "name": "CHE Fužine",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 4.6,
+      "avg_annual_production_gwh": 4.7
+    },
+    {
+      "name": "MHE Zavrelje",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 2,
+      "avg_annual_production_gwh": 4
+    },
+    {
+      "name": "mHE Dubrava",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.68,
+      "avg_annual_production_gwh": 4
+    },
+    {
+      "name": "MHE Varaždin",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.58,
+      "avg_annual_production_gwh": 3.8
+    },
+    {
+      "name": "MHE Tvornica cementa Majdan",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.2,
+      "avg_annual_production_gwh": 3.5
+    },
+    {
+      "name": "MHE Finvest",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1,
+      "avg_annual_production_gwh": 3.2
+    },
+    {
+      "name": "mHE Čakovec",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.34,
+      "avg_annual_production_gwh": 2.2
+    },
+    {
+      "name": "MHE Pamučna industrija Duga Resa",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.1,
+      "avg_annual_production_gwh": 2
+    },
+    {
+      "name": "mHE Krčić",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.375,
+      "avg_annual_production_gwh": 2
+    },
+    {
+      "name": "mHE Pleternica",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.22,
+      "avg_annual_production_gwh": 1.1
+    },
+    {
+      "name": "RHE Lepenica",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 1.14,
+      "avg_annual_production_gwh": 0.5
+    },
+    {
+      "name": "μHE Bujan – Kupčina .",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.03,
+      "avg_annual_production_gwh": 0.1
+    },
+    {
+      "name": "μHE Finvest",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.03,
+      "avg_annual_production_gwh": 0.1
+    },
+    {
+      "name": "μHE Mataković",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.015,
+      "avg_annual_production_gwh": 0.1
+    },
+    {
+      "name": "μHE Urh – Čabranka",
+      "plant_type": "Male hidroelektrane",
+      "available_capacity_mw": 0.008,
+      "avg_annual_production_gwh": 0.05
+    }
+  ],
+  "meta": {
+    "title": "Hidroelektrane u Hrvatskoj (velike i male) - Free Download",
+    "description": "Popis velikih i malih hidroelektrana u Hrvatskoj s raspoloživom snagom (MW) i prosječnom godišnjom proizvodnjom električne energije (GWh). Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hidroelektrane u Hrvatskoj (velike i male) | ListBase",
+    "seo_description": "Download Hidroelektrane u Hrvatskoj (velike i male) — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
