@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-19T02:11:21.958Z",
-  "total_datasets": 576,
-  "total_records": 837955,
+  "generated": "2026-12-19T02:11:30.292Z",
+  "total_datasets": 577,
+  "total_records": 837999,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -2151,6 +2151,28 @@
         "xlsx": {
           "name": "hr-borbe-bikova_HR.xlsx",
           "size": 7151
+        }
+      }
+    },
+    {
+      "id": "hr-kazalisni-festivali",
+      "name": "Popis kazališnih festivala u Hrvatskoj",
+      "category": "entertainment",
+      "record_count": 44,
+      "columns": [
+        "festival"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Kazališni_festivali_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 4026,
+      "files": {
+        "csv": {
+          "name": "hr-kazalisni-festivali_HR.csv",
+          "size": 1406
+        },
+        "xlsx": {
+          "name": "hr-kazalisni-festivali_HR.xlsx",
+          "size": 7672
         }
       }
     },
