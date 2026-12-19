@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-19T02:11:30.292Z",
-  "total_datasets": 577,
-  "total_records": 837999,
+  "generated": "2026-12-19T02:11:38.266Z",
+  "total_datasets": 578,
+  "total_records": 838031,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -12755,6 +12755,28 @@
         "xlsx": {
           "name": "hr-zupanije_HR.xlsx",
           "size": 7867
+        }
+      }
+    },
+    {
+      "id": "hr-astronomi",
+      "name": "Popis hrvatskih astronoma",
+      "category": "science",
+      "record_count": 32,
+      "columns": [
+        "name"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Kategorija:Hrvatski_astronomi",
+      "updated": "2026-12",
+      "size": 2611,
+      "files": {
+        "csv": {
+          "name": "hr-astronomi_HR.csv",
+          "size": 618
+        },
+        "xlsx": {
+          "name": "hr-astronomi_HR.xlsx",
+          "size": 7283
         }
       }
     },
