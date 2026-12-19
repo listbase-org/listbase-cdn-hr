@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-18T02:20:11.255Z",
-  "total_datasets": 575,
-  "total_records": 837878,
+  "generated": "2026-12-19T02:11:21.958Z",
+  "total_datasets": 576,
+  "total_records": 837955,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -5041,6 +5041,28 @@
         "xlsx": {
           "name": "hr-okrivljeni-za-prekrsaje-po-vrsti-2025_HR.xlsx",
           "size": 14270
+        }
+      }
+    },
+    {
+      "id": "hr-opcinski-sudovi",
+      "name": "Popis općinskih sudova u Hrvatskoj",
+      "category": "law",
+      "record_count": 77,
+      "columns": [
+        "sud"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Općinski_sudovi_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 5357,
+      "files": {
+        "csv": {
+          "name": "hr-opcinski-sudovi_HR.csv",
+          "size": 2128
+        },
+        "xlsx": {
+          "name": "hr-opcinski-sudovi_HR.xlsx",
+          "size": 7794
         }
       }
     },
