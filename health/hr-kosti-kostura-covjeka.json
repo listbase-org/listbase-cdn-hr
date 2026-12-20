@@ -1,0 +1,406 @@
+{
+  "id": "hr-kosti-kostura-covjeka",
+  "name": "Kosti kostura čovjeka",
+  "title": "Kosti kostura čovjeka",
+  "description": "Popis kostiju ljudskog kostura s hrvatskim i latinskim nazivima, brojem kostiju i dijelom kostura kojem pripadaju.",
+  "category": "health",
+  "source": "https://hr.wikipedia.org/wiki/Popis_kosti_kostura_%C4%8Dovjeka",
+  "source_url": "https://hr.wikipedia.org/wiki/Popis_kosti_kostura_%C4%8Dovjeka",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "name_hr",
+      "label": "Name Hr",
+      "type": "string"
+    },
+    {
+      "key": "name_la",
+      "label": "Name La",
+      "type": "string"
+    },
+    {
+      "key": "count",
+      "label": "Count",
+      "type": "number"
+    },
+    {
+      "key": "part",
+      "label": "Part",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name_hr": "čeona kost",
+      "name_la": "os frontale",
+      "count": "",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "tjemena kost",
+      "name_la": "os parietale",
+      "count": "2",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "sljepoočna kost",
+      "name_la": "os temporale",
+      "count": "2",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "zatiljna kost",
+      "name_la": "os occipitale",
+      "count": "",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "jagodična kost",
+      "name_la": "os zygomaticum",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "gornja čeljust",
+      "name_la": "maxilla",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "donja čeljust",
+      "name_la": "mandibula",
+      "count": "",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "nosna kost",
+      "name_la": "os nasale",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "klinasta kost",
+      "name_la": "os sphenoidale",
+      "count": "",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "rešetnica",
+      "name_la": "os ethmoidale",
+      "count": "",
+      "part": "Ljudska lubanja (neurocranium)"
+    },
+    {
+      "name_hr": "suzna kost",
+      "name_la": "os lacrimale",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "nepčana kost",
+      "name_la": "os palatinum",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "donja nosna školjka",
+      "name_la": "concha nasalis inferior",
+      "count": "2",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "raonik",
+      "name_la": "vomer",
+      "count": "",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "čekić",
+      "name_la": "malleus",
+      "count": "2",
+      "part": "Srednje uho"
+    },
+    {
+      "name_hr": "stremen",
+      "name_la": "stapes",
+      "count": "2",
+      "part": "Srednje uho"
+    },
+    {
+      "name_hr": "nakovanj",
+      "name_la": "incus",
+      "count": "2",
+      "part": "Srednje uho"
+    },
+    {
+      "name_hr": "Podjezična kost",
+      "name_la": "os hyoideum",
+      "count": "",
+      "part": "Ljudska lubanja (viscerocranium)"
+    },
+    {
+      "name_hr": "ključna kost",
+      "name_la": "clavicula",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "lopatica",
+      "name_la": "scapula",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "prsna kost",
+      "name_la": "sternum",
+      "count": "",
+      "part": "Prsna šupljina"
+    },
+    {
+      "name_hr": "rebra",
+      "name_la": "costae",
+      "count": "2 x 12",
+      "part": "Prsna šupljina"
+    },
+    {
+      "name_hr": "vratni kralješci",
+      "name_la": "vertebrae cervicales",
+      "count": "7",
+      "part": "Kralježnica"
+    },
+    {
+      "name_hr": "prsni kralješci",
+      "name_la": "vertebrae thoracicae",
+      "count": "12",
+      "part": "Kralježnica"
+    },
+    {
+      "name_hr": "slabinski kralješci",
+      "name_la": "vertebrae lumbales",
+      "count": "5",
+      "part": "Kralježnica"
+    },
+    {
+      "name_hr": "križna kost",
+      "name_la": "os sacrum",
+      "count": "",
+      "part": "Kralježnica"
+    },
+    {
+      "name_hr": "trtična kost",
+      "name_la": "os coccygis",
+      "count": "",
+      "part": "Kralježnica"
+    },
+    {
+      "name_hr": "nadlaktična kost",
+      "name_la": "humerus",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "lakatna kost",
+      "name_la": "ulna",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "palčana kost",
+      "name_la": "radius",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Čunasta kost",
+      "name_la": "os scaphoideum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Polumjesečasta kost",
+      "name_la": "os lunatum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Trokutasta kost",
+      "name_la": "os triquetrum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Graškasta kost",
+      "name_la": "os pisiforme",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Trapezna kost",
+      "name_la": "os trapezium",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Trapezoidna kost",
+      "name_la": "os trapezoideum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Glavičasta kost",
+      "name_la": "os capitatum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Kukasta kost",
+      "name_la": "os hamatum",
+      "count": "2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "Kosti zapešća",
+      "name_la": "ossa metacarpalis",
+      "count": "5 x 2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "proksimalni članak prsta",
+      "name_la": "phalanx proximalis",
+      "count": "5 x 2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "srednji članak prsta",
+      "name_la": "phalanx media",
+      "count": "4 x 2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "distalni članak prsta",
+      "name_la": "phalanx distalis",
+      "count": "5 x 2",
+      "part": "Gornji udovi"
+    },
+    {
+      "name_hr": "bočna kost",
+      "name_la": "os ilium",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "sjedna kost",
+      "name_la": "os ischii",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "preponska kost",
+      "name_la": "os pubis",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "bedrena kost",
+      "name_la": "femur",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "iver",
+      "name_la": "patella",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "goljenična kost",
+      "name_la": "tibia",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "lisna kost",
+      "name_la": "fibula",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "petna kost",
+      "name_la": "calcaneus",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "gležanjska kost",
+      "name_la": "talus",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "Čunasta kost",
+      "name_la": "os naviculare",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "medijalna klinasta kost",
+      "name_la": "os cuneiforme mediale",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "srednja klinasta kost",
+      "name_la": "os cuneiforme intermedium",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "lateralna klinasta kost",
+      "name_la": "os cuneiforme laterale",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "kockasta kost",
+      "name_la": "os cuboideum",
+      "count": "2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "Kosti donožja",
+      "name_la": "ossa metatarsalis",
+      "count": "5 x 2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "proksimalni članak prsta",
+      "name_la": "phalanx proximalis",
+      "count": "5 x 2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "srednji članak prsta",
+      "name_la": "phalanx media",
+      "count": "4 x 2",
+      "part": "Dojni udovi"
+    },
+    {
+      "name_hr": "distalni članak prsta",
+      "name_la": "phalanx distalis",
+      "count": "5 x 2",
+      "part": "Dojni udovi"
+    }
+  ],
+  "meta": {
+    "title": "Kosti kostura čovjeka - Free Download",
+    "description": "Popis kostiju ljudskog kostura s hrvatskim i latinskim nazivima, brojem kostiju i dijelom kostura kojem pripadaju. Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kosti kostura čovjeka | ListBase",
+    "seo_description": "Download Kosti kostura čovjeka — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Popis_kosti_kostura_%C4%8Dovjeka"
+    ]
+  }
+}

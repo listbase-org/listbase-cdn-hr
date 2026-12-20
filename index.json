@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-20T02:12:51.324Z",
-  "total_datasets": 579,
-  "total_records": 838210,
+  "generated": "2026-12-20T02:13:03.961Z",
+  "total_datasets": 580,
+  "total_records": 838270,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -4063,6 +4063,31 @@
         "xlsx": {
           "name": "hr-bolnice_HR.xlsx",
           "size": 10061
+        }
+      }
+    },
+    {
+      "id": "hr-kosti-kostura-covjeka",
+      "name": "Kosti kostura čovjeka",
+      "category": "health",
+      "record_count": 60,
+      "columns": [
+        "name_hr",
+        "name_la",
+        "count",
+        "part"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Popis_kosti_kostura_%C4%8Dovjeka",
+      "updated": "2026-12",
+      "size": 9600,
+      "files": {
+        "csv": {
+          "name": "hr-kosti-kostura-covjeka_HR.csv",
+          "size": 3392
+        },
+        "xlsx": {
+          "name": "hr-kosti-kostura-covjeka_HR.xlsx",
+          "size": 8666
         }
       }
     },
