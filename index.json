@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-20T02:13:03.961Z",
-  "total_datasets": 580,
-  "total_records": 838270,
+  "generated": "2026-12-20T02:13:14.264Z",
+  "total_datasets": 581,
+  "total_records": 838281,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3157,6 +3157,29 @@
         "xlsx": {
           "name": "hr-bilanca-vina-proizvodnja-i-potrosnja_HR.xlsx",
           "size": 8307
+        }
+      }
+    },
+    {
+      "id": "hr-izvorno-hrvatski-sirevi",
+      "name": "Izvorno hrvatski sirevi",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Hrvatski_sirevi",
+      "updated": "2026-12",
+      "size": 7108,
+      "files": {
+        "csv": {
+          "name": "hr-izvorno-hrvatski-sirevi_HR.csv",
+          "size": 5269
+        },
+        "xlsx": {
+          "name": "hr-izvorno-hrvatski-sirevi_HR.xlsx",
+          "size": 9126
         }
       }
     },
