@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-19T02:11:38.266Z",
-  "total_datasets": 578,
-  "total_records": 838031,
+  "generated": "2026-12-20T02:12:51.324Z",
+  "total_datasets": 579,
+  "total_records": 838210,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -4087,6 +4087,32 @@
         "xlsx": {
           "name": "hr-lijecnicke-ordinacije_HR.xlsx",
           "size": 22284
+        }
+      }
+    },
+    {
+      "id": "hr-misici-ljudskog-tijela",
+      "name": "Mišići ljudskog tijela",
+      "category": "health",
+      "record_count": 179,
+      "columns": [
+        "name_hr",
+        "name_la",
+        "region",
+        "group",
+        "subgroup"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_mi%C5%A1i%C4%87a_ljudskog_tijela",
+      "updated": "2026-12",
+      "size": 40703,
+      "files": {
+        "csv": {
+          "name": "hr-misici-ljudskog-tijela_HR.csv",
+          "size": 21187
+        },
+        "xlsx": {
+          "name": "hr-misici-ljudskog-tijela_HR.xlsx",
+          "size": 13307
         }
       }
     },

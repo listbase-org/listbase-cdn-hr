@@ -1,0 +1,1304 @@
+{
+  "id": "hr-misici-ljudskog-tijela",
+  "name": "Mišići ljudskog tijela",
+  "title": "Mišići ljudskog tijela",
+  "description": "Popis mišića ljudskog tijela s hrvatskim i latinskim nazivima, razvrstan po dijelovima tijela i skupinama mišića.",
+  "category": "health",
+  "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_mi%C5%A1i%C4%87a_ljudskog_tijela",
+  "source_url": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_mi%C5%A1i%C4%87a_ljudskog_tijela",
+  "updated": "2026-12",
+  "record_count": 179,
+  "columns": [
+    {
+      "key": "name_hr",
+      "label": "Name Hr",
+      "type": "string"
+    },
+    {
+      "key": "name_la",
+      "label": "Name La",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "subgroup",
+      "label": "Subgroup",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name_hr": "Kružni mišić usta",
+      "name_la": "m. orbicularis oris",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. levator labii superioris alaeque nasi",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. levator labii superioris",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. levator anguli oris",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. zygomaticus major",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. zygomaticus minor",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "Obrazni mišić",
+      "name_la": "m. buccinator",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "Mišić smijeha",
+      "name_la": "m. risorius",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. depressor anguli oris",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. transversus menti",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. depressor labii inferioris",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "Bradni mišić",
+      "name_la": "m. mentalis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići usana i obraza"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. nasalis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići nosa"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. depressor septi",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići nosa"
+    },
+    {
+      "name_hr": "Kružni očni mišić",
+      "name_la": "m. orbicularis oculi",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići vjeđe"
+    },
+    {
+      "name_hr": "",
+      "name_la": "corrugator supercilii",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići vjeđe"
+    },
+    {
+      "name_hr": "",
+      "name_la": "depressor supercilii",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići vjeđe"
+    },
+    {
+      "name_hr": "",
+      "name_la": "procerus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići vjeđe"
+    },
+    {
+      "name_hr": "Mišić oglavine",
+      "name_la": "m. epicranius",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići lubanjskog svoda"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. occipitofrontalis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići lubanjskog svoda"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. temporoparietalis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Potkožni mišići lubanjskog svoda"
+    },
+    {
+      "name_hr": "Medijalni ravni mišić",
+      "name_la": "m. rectus medialis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Lateralni ravni mišić",
+      "name_la": "m. rectus lateralis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Gornji ravni mišić",
+      "name_la": "m. rectus superior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Donji ravni mišić",
+      "name_la": "m. rectus inferior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Gornji kosi mišić",
+      "name_la": "m. obliquus superior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Donji kosi mišić",
+      "name_la": "m. obliquus inferior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Mišić podizač gornje vjeđe",
+      "name_la": "m. levator palpebrae superior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Mišići pokretači očne jabučice (lat. mm. bulbi)"
+    },
+    {
+      "name_hr": "Žvakaći mišić",
+      "name_la": "m. masseter",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Žvačni mišići (lat. mm. masticatori)"
+    },
+    {
+      "name_hr": "Sljepoočni mišić",
+      "name_la": "m. temporalis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Žvačni mišići (lat. mm. masticatori)"
+    },
+    {
+      "name_hr": "Medijalni krilasti mišić",
+      "name_la": "m. pterygoideus medialis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Žvačni mišići (lat. mm. masticatori)"
+    },
+    {
+      "name_hr": "Lateralni krilasti mišić",
+      "name_la": "m. pterygoideus lateralis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići glave (lat. mm. capitis)",
+      "subgroup": "Žvačni mišići (lat. mm. masticatori)"
+    },
+    {
+      "name_hr": "Dvotrbušasti mišić",
+      "name_la": "m. digastricus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Kolčastopodjezični mišić",
+      "name_la": "m. stylohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Čeljusnopodjezični mišić",
+      "name_la": "m. mylohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Bradnopodjezični mišić",
+      "name_la": "m. geniohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Prsnopodjezični mišić",
+      "name_la": "m. sternohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Ramenopodjezični mišić",
+      "name_la": "m. omohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Prsnoštitasti mišić",
+      "name_la": "m. sternothyroideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Štitastopodjezični mišić",
+      "name_la": "m. tyrohyoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački vratni mišić",
+      "name_la": "m. longus colli",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački mišić glave",
+      "name_la": "m. capitis longus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Prednji ravni mišić glave",
+      "name_la": "m. rectus capitis anterior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Plosnati mišić",
+      "name_la": "platysma",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Prsnoključnosisasti mišić",
+      "name_la": "m. sternocleidomastoideus",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Prednji nakrivni mišić",
+      "name_la": "m. scalenus anterior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Srednji nakrivni mišić",
+      "name_la": "m. scalenus medius",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Stražnji nakrivni mišić",
+      "name_la": "m. scalenus posterior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. rectus capitis posterior major",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. rectus capitis posterior minor",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. obliquus capitis superior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. obliquus capitis inferior",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. splenius capitis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. splenius cervicis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. longissimus capitis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "mm. semispinalis capitis",
+      "region": "Mišići glave i vrata",
+      "group": "Mišići vrata",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Veliki prsni mišić",
+      "name_la": "m. pectoralis major",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Mali prsni mišić",
+      "name_la": "m. pectoralis minor",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Prednji nazupčani mišić",
+      "name_la": "m. serratus anterior",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Potključni mišić",
+      "name_la": "m. subclavius",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Vanjski međurebreni mišići",
+      "name_la": "mm. intercostales externi",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Nutarnji međurebreni mišići",
+      "name_la": "mm. intercostales interni",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "mm. intercostales intimi",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Podrebreni mišići",
+      "name_la": "mm. subcostales",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "mm. transversus thoracis",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Ošit",
+      "name_la": "Diaphragma",
+      "region": "Mišići trupa",
+      "group": "Prsni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Ravni trbušni mišić",
+      "name_la": "m. rectus abdominis",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Prednja i postranična skupina"
+    },
+    {
+      "name_hr": "Vanjski kosi trbušni mišić",
+      "name_la": "m. obliquus abdominis externus",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Prednja i postranična skupina"
+    },
+    {
+      "name_hr": "Nutarnji kosi trbušni mišić",
+      "name_la": "m. obliquus abdominis internus",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Prednja i postranična skupina"
+    },
+    {
+      "name_hr": "Poprečni trbušni mišić",
+      "name_la": "m. transversus abdominis",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Prednja i postranična skupina"
+    },
+    {
+      "name_hr": "Četverokutni slabinski mišić",
+      "name_la": "m. quadratus lumborum",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "mm. intertransversarii lumbales",
+      "region": "Mišići trupa",
+      "group": "Trbušni mišići",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Trapezni mišić",
+      "name_la": "m. trapezius",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Najširi leđni mišić",
+      "name_la": "m. latissimus dorsi",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Mišić podizač lopatice",
+      "name_la": "m. levator scapulae",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Veliki rombasti mišić",
+      "name_la": "m. rhomboideus major",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Mali rombasti mišić",
+      "name_la": "m. rhomboideus minor",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Donji stražnji nazupčani mišić",
+      "name_la": "m. serratus posterior inferior",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Gornji stražnji nazupčani mišić",
+      "name_la": "m. serratus posterior superior",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Površinska skupina"
+    },
+    {
+      "name_hr": "Bočnorebreni mišić",
+      "name_la": "m. ilicostalis",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. longissimus ( lat. ) mišić trnastih nastavaka",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Mišić trnastih nastavaka",
+      "name_la": "m. spinalis",
+      "region": "Mišići trupa",
+      "group": "Leđni mišići",
+      "subgroup": "Duboka skupina"
+    },
+    {
+      "name_hr": "Površinski mišić međice",
+      "name_la": "m. transversus perinei superficialis",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići mokraćnospolne pregrade"
+    },
+    {
+      "name_hr": "Sjednošupljikasti mišić",
+      "name_la": "m. ischiocavernosus",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići mokraćnospolne pregrade"
+    },
+    {
+      "name_hr": "Gomoljnospužvasti mišić",
+      "name_la": "m. bulbospongiosus",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići mokraćnospolne pregrade"
+    },
+    {
+      "name_hr": "Duboki mišić međice",
+      "name_la": "m. transversus perinei profundus",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići mokraćnospolne pregrade"
+    },
+    {
+      "name_hr": "Vanjski mišić zapirač mokraćne cijevi",
+      "name_la": "m. sphincter urethrae",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići mokraćnospolne pregrade"
+    },
+    {
+      "name_hr": "Mišić podizač čmara",
+      "name_la": "m. levator ani",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići zdjelične pregrade"
+    },
+    {
+      "name_hr": "Trtični mišić",
+      "name_la": "m. coccygeus",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići zdjelične pregrade"
+    },
+    {
+      "name_hr": "",
+      "name_la": "m. levator prostatae",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići zdjelične pregrade"
+    },
+    {
+      "name_hr": "Vanjski čmarni mišić podizač",
+      "name_la": "m. sphincter ani externus",
+      "region": "Mišići trupa",
+      "group": "Mišići dna male zdjelice",
+      "subgroup": "Mišići zdjelične pregrade"
+    },
+    {
+      "name_hr": "Deltoidni mišić",
+      "name_la": "m. deltoideus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Podlopatični mišić",
+      "name_la": "m. subscapularis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Nadgrebni mišić",
+      "name_la": "m. supraspinatus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Podgrebeni mišić",
+      "name_la": "m. infraspinatus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Veliki obli mišić",
+      "name_la": "m. teres major",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Mali obli mišić",
+      "name_la": "m. teres minor",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići ramena",
+      "subgroup": ""
+    },
+    {
+      "name_hr": "Kljunastonadlaktični mišić",
+      "name_la": "m. coracobrachialis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići nadlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dvoglavi nadlaktični mišić",
+      "name_la": "m. biceps brachii",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići nadlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Nadlaktični mišić",
+      "name_la": "m. brachialis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići nadlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Troglavi nadlaktični mišić",
+      "name_la": "m. triceps brachii",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići nadlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Obli pronator",
+      "name_la": "m. pronator teres",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Radijalni pregibač zapešća",
+      "name_la": "m. flexor carpi radialis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački dlanski mišić",
+      "name_la": "m. palmaris longus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Ulnarni pregibač zapešća",
+      "name_la": "m. flexor carpi ulnaris",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Duboki pregibač prstiju",
+      "name_la": "m. flexor digitorum profundus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački pregibač palca",
+      "name_la": "m. flexor pollicis longus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Četverokutni pronator",
+      "name_la": "m. pronator quadratus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Nadlaktičnopalčani mišić",
+      "name_la": "m. brachioradialis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Dugi radijalni ispružač zapešća",
+      "name_la": "m. extensor carpi radialis longus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Kratki radijalni ispružač zapešća",
+      "name_la": "m. extensor carpi radialis brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Supinacijski mišić",
+      "name_la": "m. supinator",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Ispružač prstiju",
+      "name_la": "m. extensor digitorum",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Ispružač malog prsta",
+      "name_la": "m. extensor digiti minimi",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Ulnarni ispružač zapešća",
+      "name_la": "m. extensor carpi ulnaris",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Lakatni mišić",
+      "name_la": "m. anconeus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Dugački odmicač palca",
+      "name_la": "m. abductor pollicis longus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Dugački ispružač palca",
+      "name_la": "m. extensor pollicis longus",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Kratki ispružač palca",
+      "name_la": "m. extensor pollicis brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Ispružač kažiprsta",
+      "name_la": "m. extensor indicis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići podlaktice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Glistoliki mišići",
+      "name_la": "mm. lumbricales",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići središnjeg dijela"
+    },
+    {
+      "name_hr": "Dlanski međukoštani mišić",
+      "name_la": "mm. interossei palmares",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići središnjeg dijela"
+    },
+    {
+      "name_hr": "Hrpteni međukoštani mišići",
+      "name_la": "mm. interossei dorsales",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići središnjeg dijela"
+    },
+    {
+      "name_hr": "Kratki odmicač palca",
+      "name_la": "m. abductor pollicis brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići tenara (lat. thenar)"
+    },
+    {
+      "name_hr": "Suprostavljač palca",
+      "name_la": "m. opponens pollicis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići tenara (lat. thenar)"
+    },
+    {
+      "name_hr": "Kratki pregibač palca",
+      "name_la": "m. flexor pollicis brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići tenara (lat. thenar)"
+    },
+    {
+      "name_hr": "Primicač palca",
+      "name_la": "m. adductor pollicis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići tenara (lat. thenar)"
+    },
+    {
+      "name_hr": "Kratki dlanski mišić",
+      "name_la": "m. palmaris brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići hipotenara (lat. hypothenar)"
+    },
+    {
+      "name_hr": "Kratki pregibač malog prsta",
+      "name_la": "m. flexor digiti minimi brevis",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići hipotenara (lat. hypothenar)"
+    },
+    {
+      "name_hr": "Odmicač malog prsta",
+      "name_la": "m. abductor digiti minimi",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići hipotenara (lat. hypothenar)"
+    },
+    {
+      "name_hr": "Suprostavljač malog prsta",
+      "name_la": "m. opponens digiti minimi",
+      "region": "Mišići gornjeg uda",
+      "group": "Mišići šake",
+      "subgroup": "Mišići hipotenara (lat. hypothenar)"
+    },
+    {
+      "name_hr": "Najveći stražnjični mišić",
+      "name_la": "m. gluteus maximus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Mišić natezač široke fascije",
+      "name_la": "m. tensor fasciae latae",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Srednji stražnjični mišić",
+      "name_la": "m. gluteus medius",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Najmanji stražnjični mišić",
+      "name_la": "m. gluteus minimus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Kruškoliki mišić",
+      "name_la": "m. piriformis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Nutarnji zaptivni mišić",
+      "name_la": "m. obturatorius internus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Vanjski zaptivni mišić",
+      "name_la": "m. obturatorius externus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Gornji blizanački mišić",
+      "name_la": "Musclus gemellus superior",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Donji blizanački mišić",
+      "name_la": "Musclus gemellus inferior",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Četverokutni bedreni mišić",
+      "name_la": "m. quadratus femoris",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Vanjska skupina (mišići glutealne regije)"
+    },
+    {
+      "name_hr": "Bočni mišić",
+      "name_la": "m. iliacus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Veliki slabinski mišić",
+      "name_la": "m. psoas major",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Mali slabinski mišić",
+      "name_la": "m. psoas minor",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići zdjelice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Krojački mišić",
+      "name_la": "m. sartorius",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Četveroglavi bedreni mišić",
+      "name_la": "m. quadriceps femoris",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Grebenski mišić",
+      "name_la": "m. pectineus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Dugački mišić primicač",
+      "name_la": "m. adductor longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Vitki mišić",
+      "name_la": "m. gracilis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Kratki mišić primicač",
+      "name_la": "m. adductor brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Veliki mišić primicač",
+      "name_la": "m. adductor magnus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Unutarnja skupina"
+    },
+    {
+      "name_hr": "Polutetivni mišić",
+      "name_la": "m. semitendinosus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Poluopnasti mišić",
+      "name_la": "m. semimembranosus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Dvoglavi bedreni mišić",
+      "name_la": "m. biceps femoris",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići natkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Prednji goljenični mišić",
+      "name_la": "m. tibialis anterior",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački ispružač prstiju",
+      "name_la": "m. extensor digitorum longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački ispružač palca",
+      "name_la": "m. extensor hallucis longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Treći lisni mišić",
+      "name_la": "m. peroneus tertius",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Prednja skupina"
+    },
+    {
+      "name_hr": "Dugački lisni mišić",
+      "name_la": "m. peroneus seu fibularis longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "Kratki lisni mišić",
+      "name_la": "m. peroneus seu fibularis brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Postranična skupina"
+    },
+    {
+      "name_hr": "trbušasti mišić lista",
+      "name_la": "m. gastrocnemius",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "široki listoliki mišić",
+      "name_la": "m. soleus )",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Tabanski mišić",
+      "name_la": "m. plantaris",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Zakoljeni mišić",
+      "name_la": "m. popliteus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Dugački pregibač prstiju",
+      "name_la": "m. flexor digitorum longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Stražnji goljenični mišić",
+      "name_la": "m. tibialis posterior",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Dugački pregibač palca",
+      "name_la": "m. flexor hallucis longus",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići potkoljenice",
+      "subgroup": "Stražnja skupina"
+    },
+    {
+      "name_hr": "Kratki ispružač palca",
+      "name_la": "m. extensor hallucis brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići dorzuma stopala"
+    },
+    {
+      "name_hr": "Kratki ispružač prstiju",
+      "name_la": "m. extensor digitorum brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići dorzuma stopala"
+    },
+    {
+      "name_hr": "Odmicač palca",
+      "name_la": "m. abductor hallucis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Kratki pregibač palca",
+      "name_la": "m. flexor hallucis brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Primicač palca",
+      "name_la": "m. adductor hallucis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Odmicač maloga prsta",
+      "name_la": "m. abductor digiti minimi",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Kratki pregibač maloga prsta",
+      "name_la": "m. flexor digiti minimi brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Kratki pregibač prstiju",
+      "name_la": "m. flexor digitorum brevis",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Četverokutni tabanski mišić",
+      "name_la": "m. quadratus plantae",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Glistoliki mišići",
+      "name_la": "mm. lumbricales",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "Tabanski međukoštani mišići",
+      "name_la": "mm. interossei plantares",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    },
+    {
+      "name_hr": "hrpteni međukoštani mišići",
+      "name_la": "mm. interossei dorsales",
+      "region": "Mišići donjeg uda",
+      "group": "Mišići stopala",
+      "subgroup": "Mišići plante stopala"
+    }
+  ],
+  "meta": {
+    "title": "Mišići ljudskog tijela - Free Download",
+    "description": "Popis mišića ljudskog tijela s hrvatskim i latinskim nazivima, razvrstan po dijelovima tijela i skupinama mišića. Contains 179 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mišići ljudskog tijela | ListBase",
+    "seo_description": "Download Mišići ljudskog tijela — 179 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 179 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Dodatak%3APopis_mi%C5%A1i%C4%87a_ljudskog_tijela"
+    ]
+  }
+}
