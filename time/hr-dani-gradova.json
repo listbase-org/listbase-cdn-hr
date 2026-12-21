@@ -1,0 +1,676 @@
+{
+  "id": "hr-dani-gradova",
+  "name": "Dani gradova u Hrvatskoj",
+  "title": "Dani gradova u Hrvatskoj",
+  "description": "Popis dana gradova u Hrvatskoj s datumom i povodom obilježavanja.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 127,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "occasion",
+      "label": "Occasion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2. siječnja",
+      "city": "Cres",
+      "occasion": "dan zaštitnika sv. Izidora (Sidara)"
+    },
+    {
+      "date": "6. siječnja",
+      "city": "Novi Vinodolski",
+      "occasion": "sastavljen Vinodolski zakonik (1288.)"
+    },
+    {
+      "date": "15. siječnja",
+      "city": "Biograd na Moru",
+      "occasion": "dan zaštitnice sv. Stošije"
+    },
+    {
+      "date": "17. siječnja",
+      "city": "Garešnica",
+      "occasion": ""
+    },
+    {
+      "date": "20. siječnja",
+      "city": "Otočac",
+      "occasion": "dan zaštitnika sv. Fabijana i Sebastijana"
+    },
+    {
+      "date": "3. veljače",
+      "city": "Dubrovnik",
+      "occasion": "dan zaštitnika sv. Vlaha"
+    },
+    {
+      "date": "4. ožujka",
+      "city": "Kaštela",
+      "occasion": "prvi spomen imena Hrvat u Trpimirovoj darovnici (852.)"
+    },
+    {
+      "date": "12. ožujka",
+      "city": "Požega",
+      "occasion": "pobjeda nad Turcima (1688.)"
+    },
+    {
+      "date": "14. ožujka",
+      "city": "Vrbovsko",
+      "occasion": "kraljevsko trgovište poveljom cara Josipa II. (1785.)"
+    },
+    {
+      "date": "19. ožujka",
+      "city": "Ludbreg",
+      "occasion": "proštenište (hodočasničko mjesto) poveljom pape Lava X. (1513.)"
+    },
+    {
+      "date": "19. ožujka",
+      "city": "Obrovac",
+      "occasion": "dan zaštitnika sv. Josipa"
+    },
+    {
+      "date": "19. ožujka",
+      "city": "Pakrac",
+      "occasion": "dan zaštitnika sv. Josipa"
+    },
+    {
+      "date": "30. ožujka",
+      "city": "Pag",
+      "occasion": "slobodni kraljevski grad poveljom Bele IV. (1244.)"
+    },
+    {
+      "date": "23. travnja",
+      "city": "Đurđevac",
+      "occasion": "dan zaštitnika sv. Jurja"
+    },
+    {
+      "date": "23. travnja",
+      "city": "Senj",
+      "occasion": "dan zaštitnika sv. Jurja"
+    },
+    {
+      "date": "23. travnja",
+      "city": "Vis",
+      "occasion": "dan zaštitnika sv. Jurja"
+    },
+    {
+      "date": "24. travnja",
+      "city": "Križevci",
+      "occasion": "slobodni kraljevski grad poveljom bana Stjepana (1252.)"
+    },
+    {
+      "date": "27. travnja",
+      "city": "Zlatar",
+      "occasion": "prvo zasjedanje Gradskog vijeća (1993.)"
+    },
+    {
+      "date": "30. travnja",
+      "city": "Ozalj",
+      "occasion": "pogubljenje Zrinskih i Frankopana (1671.)"
+    },
+    {
+      "date": "30. travnja",
+      "city": "Poreč",
+      "occasion": "oslobođenje od fašističke okupacije (1945.)"
+    },
+    {
+      "date": "1. svibnja",
+      "city": "Belišće",
+      "occasion": "dan zaštitnika sv. Josipa Radnika"
+    },
+    {
+      "date": "3. svibnja",
+      "city": "Orahovica",
+      "occasion": "blagdan Našašća sv. Križa"
+    },
+    {
+      "date": "3. svibnja",
+      "city": "Vodice",
+      "occasion": "dan zaštitnice sv. Jelene (Jeline)"
+    },
+    {
+      "date": "3. svibnja",
+      "city": "Vukovar",
+      "occasion": "dan zaštitnika sv. Filipa i Jakova"
+    },
+    {
+      "date": "4. svibnja",
+      "city": "Klanjec",
+      "occasion": "dan zaštitnika sv. Florijana"
+    },
+    {
+      "date": "5. svibnja",
+      "city": "Pula",
+      "occasion": "oslobođenje od fašističke okupacije (1945.)"
+    },
+    {
+      "date": "6. svibnja",
+      "city": "Umag",
+      "occasion": "oslobođenje od fašističke okupacije (1945.)"
+    },
+    {
+      "date": "7. svibnja",
+      "city": "Split",
+      "occasion": "dan zaštitnika sv. Dujma (Duje)"
+    },
+    {
+      "date": "8. svibnja",
+      "city": "Đakovo",
+      "occasion": "najstariji dokaz imena grada, zahvalnica biskupa Ponsa papi Inocentu IV. (1252.)"
+    },
+    {
+      "date": "9. svibnja",
+      "city": "Rab",
+      "occasion": "pobjeda nad italskim Normanima (1075.)"
+    },
+    {
+      "date": "14. svibnja",
+      "city": "Mursko Središće",
+      "occasion": ""
+    },
+    {
+      "date": "16. svibnja",
+      "city": "Omiš",
+      "occasion": "dan zaštitnika sv. Ivana Nepomuka"
+    },
+    {
+      "date": "16. svibnja",
+      "city": "Slavonski Brod",
+      "occasion": "dan zaštitnika sv. Ivana Nepomuka"
+    },
+    {
+      "date": "18. svibnja",
+      "city": "Donja Stubica",
+      "occasion": "blagdan Presvetog Trojstva"
+    },
+    {
+      "date": "29. svibnja",
+      "city": "Čakovec",
+      "occasion": "trgovište poveljom Jurja IV. Zrinskog (1579.)"
+    },
+    {
+      "date": "22. svibnja",
+      "city": "Zabok",
+      "occasion": "dan zaštitnice sv. Jelene"
+    },
+    {
+      "date": "31. svibnja",
+      "city": "Zagreb",
+      "occasion": "dan zaštitnice Majke Božje od Kamenitih vrata"
+    },
+    {
+      "date": "2. lipnja",
+      "city": "Pazin",
+      "occasion": "prvi spomen imena u darovnici cara Otona II. (983.)"
+    },
+    {
+      "date": "4. lipnja",
+      "city": "Krk",
+      "occasion": "dan zaštitnika sv. Kvirina"
+    },
+    {
+      "date": "4. lipnja",
+      "city": "Sisak",
+      "occasion": "dan zaštitnika sv. Kvirina"
+    },
+    {
+      "date": "5. lipnja",
+      "city": "Daruvar",
+      "occasion": ""
+    },
+    {
+      "date": "6. lipnja",
+      "city": "Kastav",
+      "occasion": "strijeljanje civila od strane fašista (1942.)"
+    },
+    {
+      "date": "6. lipnja",
+      "city": "Sveta Nedelja",
+      "occasion": "blagdan Presvetog Trojstva"
+    },
+    {
+      "date": "7. lipnja",
+      "city": "Nin",
+      "occasion": "Hrvatska prvi put priznata pismom pape Ivana VIII. (879.)"
+    },
+    {
+      "date": "8. lipnja",
+      "city": "Ivanić-Grad",
+      "occasion": "grad odlukom cara Franje Josipa (1871.)"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Benkovac",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Hrvatska Kostajnica",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Knin",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Našice",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Novalja",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "13. lipnja",
+      "city": "Novi Marof",
+      "occasion": "dan zaštitnika sv. Antuna Padovanskog"
+    },
+    {
+      "date": "15. lipnja",
+      "city": "Rijeka",
+      "occasion": "dan zaštitnika sv. Vida"
+    },
+    {
+      "date": "15. lipnja",
+      "city": "Vrbovec",
+      "occasion": "dan zaštitnika sv. Vida"
+    },
+    {
+      "date": "22. lipnja",
+      "city": "Ivanec",
+      "occasion": "prvi spomen imena u ispravi Ivana Paližane (1396.)"
+    },
+    {
+      "date": "24. lipnja",
+      "city": "Delnice",
+      "occasion": "dan zaštitnika sv. Ivana Krstitelja"
+    },
+    {
+      "date": "24. lipnja",
+      "city": "Sveti Ivan Zelina",
+      "occasion": "dan zaštitnika sv. Ivana Krstitelja"
+    },
+    {
+      "date": "29. lipnja",
+      "city": "Duga Resa",
+      "occasion": "dan zaštitnika sv. Petra"
+    },
+    {
+      "date": "29. lipnja",
+      "city": "Supetar",
+      "occasion": "dan zaštitnika sv. Petra i Pavla"
+    },
+    {
+      "date": "29. lipnja",
+      "city": "Vrgorac",
+      "occasion": "dan zaštitnika sv. Petra i Pavla"
+    },
+    {
+      "date": "13. srpnja",
+      "city": "Bakar",
+      "occasion": "dan zaštitnice sv. Margarete"
+    },
+    {
+      "date": "13. srpnja",
+      "city": "Karlovac",
+      "occasion": "osnutak grada (1579.)"
+    },
+    {
+      "date": "13. srpnja",
+      "city": "Otok",
+      "occasion": "status odlukom Hrvatskog sabora (2006.)"
+    },
+    {
+      "date": "20. srpnja",
+      "city": "Vinkovci",
+      "occasion": "dan zaštitnika sv. Ilije"
+    },
+    {
+      "date": "20. srpnja",
+      "city": "Metković",
+      "occasion": "dan zaštitnika sv. Ilije"
+    },
+    {
+      "date": "22. srpnja",
+      "city": "Čazma",
+      "occasion": "dan zaštitnice sv. Marije Magdalene"
+    },
+    {
+      "date": "22. srpnja",
+      "city": "Gospić",
+      "occasion": "dan zaštitnice sv. Marije Magdalene"
+    },
+    {
+      "date": "25. srpnja",
+      "city": "Opatija",
+      "occasion": "dan zaštitnika sv. Jakova"
+    },
+    {
+      "date": "29. srpnja",
+      "city": "Korčula",
+      "occasion": "dan zaštitnika sv. Todora"
+    },
+    {
+      "date": "2. kolovoza",
+      "city": "Imotski",
+      "occasion": "dan zaštitnice Gospe od Anđela"
+    },
+    {
+      "date": "3. kolovoza",
+      "city": "Opuzen",
+      "occasion": "dan zaštitnika sv. Stjepana Prvomučenika"
+    },
+    {
+      "date": "6. kolovoza",
+      "city": "Glina",
+      "occasion": "oslobođenje od okupacije JNA (1995.)"
+    },
+    {
+      "date": "6. kolovoza",
+      "city": "Slunj",
+      "occasion": "oslobođenje od okupacije JNA (1995.)"
+    },
+    {
+      "date": "10. kolovoza",
+      "city": "Petrinja",
+      "occasion": "dan zaštitnika sv. Lovre"
+    },
+    {
+      "date": "10. kolovoza",
+      "city": "Varaždinske Toplice",
+      "occasion": "dan zaštitnika sv. Lovra"
+    },
+    {
+      "date": "10. kolovoza",
+      "city": "Vodnjan",
+      "occasion": "dan zaštitnika sv. Lovre (Lorenzo)"
+    },
+    {
+      "date": "14. kolovoza",
+      "city": "Crikvenica",
+      "occasion": "prvi spomen imena u darovnici kneza Nikole IV. Frankopana (1412.)"
+    },
+    {
+      "date": "15. kolovoza",
+      "city": "Oroslavje",
+      "occasion": ""
+    },
+    {
+      "date": "15. kolovoza",
+      "city": "Sinj",
+      "occasion": "dan zaštitnice Gospe Sinjske"
+    },
+    {
+      "date": "16. kolovoza",
+      "city": "Drniš",
+      "occasion": "dan zaštitnika sv. Roka"
+    },
+    {
+      "date": "16. kolovoza",
+      "city": "Stari Grad",
+      "occasion": "dan zaštitnika sv. Roka"
+    },
+    {
+      "date": "16. kolovoza",
+      "city": "Virovitica",
+      "occasion": "dan zaštitnika sv. Roka"
+    },
+    {
+      "date": "17. kolovoza",
+      "city": "Labin",
+      "occasion": "donešen Statut (1341.)"
+    },
+    {
+      "date": "24. kolovoza",
+      "city": "Mali Lošinj",
+      "occasion": ""
+    },
+    {
+      "date": "28. kolovoza",
+      "city": "Novigrad",
+      "occasion": "dan zaštitnika sv. Pelagija"
+    },
+    {
+      "date": "29. kolovoza",
+      "city": "Županja",
+      "occasion": "dan zaštitnika sv. Ivana Krstitelja"
+    },
+    {
+      "date": "1. rujna",
+      "city": "Slatina",
+      "occasion": "prvi spomen imena u ispravi zagrebačkog biskupa Mihovila (1297.)"
+    },
+    {
+      "date": "8. rujna",
+      "city": "Buje",
+      "occasion": ""
+    },
+    {
+      "date": "8. rujna",
+      "city": "Kutjevo",
+      "occasion": "blagdan Male Gospe"
+    },
+    {
+      "date": "8. rujna",
+      "city": "Solin",
+      "occasion": "blagdan Male Gospe"
+    },
+    {
+      "date": "subota iza 8. rujna",
+      "city": "Buzet",
+      "occasion": "tradicijsko pučko slavlje (Subotina)"
+    },
+    {
+      "date": "12. rujna",
+      "city": "Čabar",
+      "occasion": "povratak interniraca iz fašističkih logora (1943.)"
+    },
+    {
+      "date": "14. rujna",
+      "city": "Ogulin",
+      "occasion": "blagdan Uzvišenja svetog Križa"
+    },
+    {
+      "date": "14. rujna",
+      "city": "Ploče",
+      "occasion": "oslobođenje od okupacije JNA (1991.)"
+    },
+    {
+      "date": "16. rujna",
+      "city": "Rovinj",
+      "occasion": "dan zaštitnice sv. Eufemije"
+    },
+    {
+      "date": "29. rujna",
+      "city": "Donji Miholjac",
+      "occasion": "dan zaštitnika sv. Mihovila (Mihaela)"
+    },
+    {
+      "date": "29. rujna",
+      "city": "Šibenik",
+      "occasion": "dan zaštitnika sv. Mihovila"
+    },
+    {
+      "date": "29. rujna",
+      "city": "Trilj",
+      "occasion": "dan zaštitnika sv. Mihovila"
+    },
+    {
+      "date": "29. rujna",
+      "city": "Bjelovar",
+      "occasion": "oslobođenje od okupacije JNA (1991.)"
+    },
+    {
+      "date": "30. rujna",
+      "city": "Skradin",
+      "occasion": "dan zaštitnika sv. Jeronima (Jere)"
+    },
+    {
+      "date": "2. listopada",
+      "city": "Hvar",
+      "occasion": "dan zaštitnika sv. Stjepan I., papa i mučenik"
+    },
+    {
+      "date": "4. listopada",
+      "city": "Lipik",
+      "occasion": "dan zaštitnika sv. Franje Asiškoga"
+    },
+    {
+      "date": "16. listopada",
+      "city": "Zaprešić",
+      "occasion": "dan rođenja bana Josipa Jelačića (1801.)"
+    },
+    {
+      "date": "18. listopada",
+      "city": "Novska",
+      "occasion": "dan zaštitnika sv. Luke"
+    },
+    {
+      "date": "23. listopada",
+      "city": "Ilok",
+      "occasion": "dan zaštitnika sv. Ivana Kapistrana"
+    },
+    {
+      "date": "24. listopada",
+      "city": "Makarska",
+      "occasion": "hrvatski jezik proglašen službenim (1865.)"
+    },
+    {
+      "date": "treća subota u listopadu",
+      "city": "Samobor",
+      "occasion": "dan proglašenja slobodnog kraljevskog trgovišta"
+    },
+    {
+      "date": "4. studenog",
+      "city": "Koprivnica",
+      "occasion": "slobodni kraljevski grad poveljom kralja Ludovika I. Anžuvinca (1356.)"
+    },
+    {
+      "date": "4. studenog",
+      "city": "Grubišno Polje",
+      "occasion": "oslobođenje od okupacije JNA (1991.)"
+    },
+    {
+      "date": "10. studenog",
+      "city": "Kutina",
+      "occasion": "prvi spomen imena u povelji kralja Bele IV. (1256.)"
+    },
+    {
+      "date": "11. studenog",
+      "city": "Beli Manastir",
+      "occasion": "dan zaštitnika sv. Martina"
+    },
+    {
+      "date": "11. studenog",
+      "city": "Dugo Selo",
+      "occasion": "dan zaštitnika sv. Martina"
+    },
+    {
+      "date": "13. studenog",
+      "city": "Jastrebarsko",
+      "occasion": "oslobođenje od okupacije JNA (1991.)"
+    },
+    {
+      "date": "14. studenog",
+      "city": "Trogir",
+      "occasion": "dan zaštitnika sv. Ivana Trogirskog"
+    },
+    {
+      "date": "24. studenog",
+      "city": "Zadar",
+      "occasion": "dan zaštitnika sv. Krševana"
+    },
+    {
+      "date": "2. prosinca",
+      "city": "Osijek",
+      "occasion": "ujedinjenje Tvrđe , Gornjeg i Donjeg grada (1786.)"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Komiža",
+      "occasion": "dan zaštitnika sv. Nikole"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Kraljevica",
+      "occasion": "dan zaštitnika sv. Nikole"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Krapina",
+      "occasion": "dan zaštitnika sv. Nikole"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Pleternica",
+      "occasion": "dan zaštitnika sv. Nikole"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Prelog",
+      "occasion": "prvi spomen imena u povelji bana Rolanda od Ratolda (1264.)"
+    },
+    {
+      "date": "6. prosinca",
+      "city": "Varaždin",
+      "occasion": "dan zaštitnika sv. Nikole"
+    },
+    {
+      "date": "8. prosinca",
+      "city": "Lepoglava",
+      "occasion": ""
+    },
+    {
+      "date": "8. prosinca",
+      "city": "Nova Gradiška",
+      "occasion": "osnutak grada (1748.)"
+    },
+    {
+      "date": "8. prosinca",
+      "city": "Valpovo",
+      "occasion": "blagdan Bezgrešnog začeća Blažene Djevice Marije"
+    },
+    {
+      "date": "13. prosinca",
+      "city": "Velika Gorica",
+      "occasion": "dan zaštitnice sv. Lucije"
+    },
+    {
+      "date": "prva nedjelja nakon Uskrsa (Bijela nedjelja)",
+      "city": "Pregrada",
+      "occasion": "početak gradnje župne crkve blagoslovom zagrebačkog biskupa Maksimilijana Vrhovca (1803.)"
+    },
+    {
+      "date": "prva nedjelja u listopadu",
+      "city": "Vrlika",
+      "occasion": "dan zaštitnice Gospe od Ružarija"
+    }
+  ],
+  "meta": {
+    "title": "Dani gradova u Hrvatskoj - Free Download",
+    "description": "Popis dana gradova u Hrvatskoj s datumom i povodom obilježavanja. Contains 127 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dani gradova u Hrvatskoj | ListBase",
+    "seo_description": "Download Dani gradova u Hrvatskoj — 127 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 127 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

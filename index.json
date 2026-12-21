@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-20T02:13:14.264Z",
-  "total_datasets": 581,
-  "total_records": 838281,
+  "generated": "2026-12-21T02:18:03.457Z",
+  "total_datasets": 582,
+  "total_records": 838408,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -14123,6 +14123,30 @@
         "xlsx": {
           "name": "hr-blagdani-multijezicni_HR.xlsx",
           "size": 19335
+        }
+      }
+    },
+    {
+      "id": "hr-dani-gradova",
+      "name": "Dani gradova u Hrvatskoj",
+      "category": "time",
+      "record_count": 127,
+      "columns": [
+        "date",
+        "city",
+        "occasion"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16814,
+      "files": {
+        "csv": {
+          "name": "hr-dani-gradova_HR.csv",
+          "size": 7945
+        },
+        "xlsx": {
+          "name": "hr-dani-gradova_HR.xlsx",
+          "size": 11250
         }
       }
     },
