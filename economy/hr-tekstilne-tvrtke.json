@@ -1,0 +1,546 @@
+{
+  "id": "hr-tekstilne-tvrtke",
+  "name": "Hrvatske tekstilne tvrtke",
+  "title": "Hrvatske tekstilne tvrtke",
+  "description": "Abecedni popis hrvatskih tvrtki primarne tekstilne i odjevne industrije s mjestom sjedišta i statusom.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 101,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "town",
+      "label": "Town",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Amadeus M.A.J.",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Arena - modna kuća",
+      "town": "Pula",
+      "status": "prestala postojati"
+    },
+    {
+      "name": "Astrea",
+      "town": "Čakovec",
+      "status": ""
+    },
+    {
+      "name": "Benetton tekstil",
+      "town": "Labin",
+      "status": ""
+    },
+    {
+      "name": "Biokovka",
+      "town": "Zagvozd",
+      "status": "prestala postojati"
+    },
+    {
+      "name": "Bra.Pag",
+      "town": "Osijek",
+      "status": ""
+    },
+    {
+      "name": "Brod pamuk",
+      "town": "Slavonski Brod",
+      "status": ""
+    },
+    {
+      "name": "B.tex",
+      "town": "Belica",
+      "status": ""
+    },
+    {
+      "name": "Centar",
+      "town": "Andrijaševci",
+      "status": ""
+    },
+    {
+      "name": "Cheming",
+      "town": "Zabok",
+      "status": ""
+    },
+    {
+      "name": "Comprom plus",
+      "town": "Varaždin",
+      "status": ""
+    },
+    {
+      "name": "Čateks",
+      "town": "Čakovec",
+      "status": ""
+    },
+    {
+      "name": "Dalmatinka",
+      "town": "Sinj",
+      "status": "prestala postojati"
+    },
+    {
+      "name": "Darteks",
+      "town": "Daruvar",
+      "status": ""
+    },
+    {
+      "name": "Diadema",
+      "town": "Sesvete",
+      "status": ""
+    },
+    {
+      "name": "Digesta",
+      "town": "Mursko Središće",
+      "status": ""
+    },
+    {
+      "name": "DTR",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Endi line",
+      "town": "Sveti Ivan Zelina",
+      "status": ""
+    },
+    {
+      "name": "Entity",
+      "town": "Kamanje",
+      "status": ""
+    },
+    {
+      "name": "Erion",
+      "town": "Buje",
+      "status": ""
+    },
+    {
+      "name": "Estare culto",
+      "town": "Valpovo",
+      "status": ""
+    },
+    {
+      "name": "Eurotenda",
+      "town": "Vinkovci",
+      "status": ""
+    },
+    {
+      "name": "Fashion Stars",
+      "town": "Čakovec",
+      "status": ""
+    },
+    {
+      "name": "Fotex",
+      "town": "Nedeljanec",
+      "status": ""
+    },
+    {
+      "name": "Fi.Al.Gr.",
+      "town": "Krapina",
+      "status": ""
+    },
+    {
+      "name": "Freco",
+      "town": "Kutina",
+      "status": ""
+    },
+    {
+      "name": "Galeb",
+      "town": "Omiš",
+      "status": ""
+    },
+    {
+      "name": "Gerok",
+      "town": "Đakovo",
+      "status": ""
+    },
+    {
+      "name": "Helson",
+      "town": "Đakovo",
+      "status": ""
+    },
+    {
+      "name": "Hemco",
+      "town": "Đakovo",
+      "status": ""
+    },
+    {
+      "name": "Hrastovčanka",
+      "town": "Garešnica",
+      "status": ""
+    },
+    {
+      "name": "Inkop koža",
+      "town": "Poznanovec",
+      "status": ""
+    },
+    {
+      "name": "Intinova",
+      "town": "Majerje",
+      "status": ""
+    },
+    {
+      "name": "Isabela",
+      "town": "Grubišno Polje",
+      "status": ""
+    },
+    {
+      "name": "Iva tekstil",
+      "town": "Ivanec",
+      "status": ""
+    },
+    {
+      "name": "Jadran",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Katex",
+      "town": "Čakovec",
+      "status": ""
+    },
+    {
+      "name": "Kelteks",
+      "town": "Karlovac",
+      "status": ""
+    },
+    {
+      "name": "Konfeks",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Konoplja",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Kotka",
+      "town": "Krapina",
+      "status": ""
+    },
+    {
+      "name": "Krateks",
+      "town": "Krapina",
+      "status": ""
+    },
+    {
+      "name": "Krokoteks",
+      "town": "Vukovar",
+      "status": ""
+    },
+    {
+      "name": "Kunateks",
+      "town": "Pregrada",
+      "status": ""
+    },
+    {
+      "name": "Laba",
+      "town": "Vukovar",
+      "status": ""
+    },
+    {
+      "name": "Labin tekstil",
+      "town": "Rijeka",
+      "status": ""
+    },
+    {
+      "name": "Lateks",
+      "town": "Šenkovec (Brdovec)",
+      "status": ""
+    },
+    {
+      "name": "Leonarda",
+      "town": "Daruvar",
+      "status": ""
+    },
+    {
+      "name": "Lola Ribar",
+      "town": "Karlovac",
+      "status": ""
+    },
+    {
+      "name": "Luxe Moda",
+      "town": "Osijek",
+      "status": ""
+    },
+    {
+      "name": "Mako",
+      "town": "Osijek",
+      "status": ""
+    },
+    {
+      "name": "Mativo",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Mediateks d.o.o.",
+      "town": "Gornja Batina",
+      "status": ""
+    },
+    {
+      "name": "Modea Nova",
+      "town": "Garešnica",
+      "status": ""
+    },
+    {
+      "name": "Moding",
+      "town": "Nova Gradiška",
+      "status": ""
+    },
+    {
+      "name": "MTČ d.d.",
+      "town": "Čakovec",
+      "status": "prestao postojati"
+    },
+    {
+      "name": "MTČ Tvornica trikotaže",
+      "town": "Štrigova",
+      "status": ""
+    },
+    {
+      "name": "Multiplet",
+      "town": "Zadar",
+      "status": ""
+    },
+    {
+      "name": "Neda Senj",
+      "town": "Senj",
+      "status": ""
+    },
+    {
+      "name": "Nestor",
+      "town": "Prelog",
+      "status": ""
+    },
+    {
+      "name": "Nostro",
+      "town": "Slemenice",
+      "status": ""
+    },
+    {
+      "name": "Nova konfekcija",
+      "town": "Beli Manastir",
+      "status": ""
+    },
+    {
+      "name": "Nird",
+      "town": "Kaštel Lukšić",
+      "status": ""
+    },
+    {
+      "name": "Nirs",
+      "town": "Split",
+      "status": ""
+    },
+    {
+      "name": "Ontario trgovina doo Zagreb - dječja odjeća/WorkWeare",
+      "town": "",
+      "status": ""
+    },
+    {
+      "name": "Orljava",
+      "town": "Požega",
+      "status": "u stečaju"
+    },
+    {
+      "name": "Pamučna industrija u stečaju",
+      "town": "Duga Resa",
+      "status": "prestala postojati"
+    },
+    {
+      "name": "Pamučna predionica",
+      "town": "Glina",
+      "status": ""
+    },
+    {
+      "name": "Penić tekstil",
+      "town": "Garešnica",
+      "status": ""
+    },
+    {
+      "name": "Pletenina Iris",
+      "town": "Kukuljanovo",
+      "status": ""
+    },
+    {
+      "name": "Pletix",
+      "town": "Kamanje",
+      "status": ""
+    },
+    {
+      "name": "P-m.t.č.",
+      "town": "Mursko Središće",
+      "status": ""
+    },
+    {
+      "name": "Pola textile",
+      "town": "Pula",
+      "status": "ne postoji"
+    },
+    {
+      "name": "Potomac",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Pounje",
+      "town": "Hrvatska Kostajnica",
+      "status": ""
+    },
+    {
+      "name": "Predionica Klanjec",
+      "town": "Klanjec",
+      "status": ""
+    },
+    {
+      "name": "Protega tekstil",
+      "town": "Prelog",
+      "status": ""
+    },
+    {
+      "name": "Regeneracija",
+      "town": "Zabok",
+      "status": ""
+    },
+    {
+      "name": "Renotex",
+      "town": "Koprivnica",
+      "status": ""
+    },
+    {
+      "name": "RIO",
+      "town": "Rijeka",
+      "status": ""
+    },
+    {
+      "name": "Siton-tex",
+      "town": "Lepoglava",
+      "status": ""
+    },
+    {
+      "name": "Smid",
+      "town": "Sinj",
+      "status": ""
+    },
+    {
+      "name": "Smiv-tekstil",
+      "town": "Ivanec",
+      "status": ""
+    },
+    {
+      "name": "STM",
+      "town": "Gornji Hrašćan",
+      "status": ""
+    },
+    {
+      "name": "Tekstil-LIO",
+      "town": "Osijek",
+      "status": ""
+    },
+    {
+      "name": "Tekstilna industrija Brod",
+      "town": "Slavonski Brod",
+      "status": ""
+    },
+    {
+      "name": "Tekspro d.o.o.",
+      "town": "Gornja Batina",
+      "status": ""
+    },
+    {
+      "name": "TKZ",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Triko",
+      "town": "Ilok",
+      "status": ""
+    },
+    {
+      "name": "Tubla",
+      "town": "Čakovec",
+      "status": ""
+    },
+    {
+      "name": "Tvornica mreža",
+      "town": "Biograd na Moru",
+      "status": ""
+    },
+    {
+      "name": "Tvornica tekstila Trgovišće",
+      "town": "Veliko Trgovišće",
+      "status": ""
+    },
+    {
+      "name": "Unitas",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "URIHO",
+      "town": "Zagreb",
+      "status": ""
+    },
+    {
+      "name": "Varteks",
+      "town": "Varaždin",
+      "status": "prestao postojati"
+    },
+    {
+      "name": "Vesna - tekstilna industrija",
+      "town": "Daruvar",
+      "status": ""
+    },
+    {
+      "name": "Vesta",
+      "town": "Đakovo",
+      "status": ""
+    },
+    {
+      "name": "VIS",
+      "town": "Varaždin",
+      "status": ""
+    },
+    {
+      "name": "Vuteks feniks u stečaju",
+      "town": "Vinkovci",
+      "status": ""
+    },
+    {
+      "name": "Zelinka u stečaju",
+      "town": "Sveti Ivan Zelina",
+      "status": ""
+    },
+    {
+      "name": "Zlatna igla - Siscia",
+      "town": "Sisak",
+      "status": ""
+    }
+  ],
+  "meta": {
+    "title": "Hrvatske tekstilne tvrtke - Free Download",
+    "description": "Abecedni popis hrvatskih tvrtki primarne tekstilne i odjevne industrije s mjestom sjedišta i statusom. Contains 101 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hrvatske tekstilne tvrtke | ListBase",
+    "seo_description": "Download Hrvatske tekstilne tvrtke — 101 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 101 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

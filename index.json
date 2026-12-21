@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-21T02:18:03.457Z",
-  "total_datasets": 582,
-  "total_records": 838408,
+  "generated": "2026-12-21T02:18:12.038Z",
+  "total_datasets": 583,
+  "total_records": 838509,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1237,6 +1237,30 @@
         "xlsx": {
           "name": "hr-stopa-registrirane-nezaposlenosti-po-zupanijama_HR.xlsx",
           "size": 7724
+        }
+      }
+    },
+    {
+      "id": "hr-tekstilne-tvrtke",
+      "name": "Hrvatske tekstilne tvrtke",
+      "category": "economy",
+      "record_count": 101,
+      "columns": [
+        "name",
+        "town",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10087,
+      "files": {
+        "csv": {
+          "name": "hr-tekstilne-tvrtke_HR.csv",
+          "size": 2922
+        },
+        "xlsx": {
+          "name": "hr-tekstilne-tvrtke_HR.xlsx",
+          "size": 9430
         }
       }
     },
