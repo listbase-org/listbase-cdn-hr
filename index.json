@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-22T02:08:48.600Z",
-  "total_datasets": 585,
-  "total_records": 838549,
+  "generated": "2026-12-22T02:08:53.072Z",
+  "total_datasets": 586,
+  "total_records": 838596,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -4801,6 +4801,29 @@
         "xlsx": {
           "name": "hr-gramatike-hrvatskoga-jezika_HR.xlsx",
           "size": 15124
+        }
+      }
+    },
+    {
+      "id": "hr-hrvatski-rjecnici",
+      "name": "Hrvatski rječnici – kronološki popis",
+      "category": "language",
+      "record_count": 47,
+      "columns": [
+        "year",
+        "description"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Hrvatski_rje%C4%8Dnici",
+      "updated": "2026-12",
+      "size": 14101,
+      "files": {
+        "csv": {
+          "name": "hr-hrvatski-rjecnici_HR.csv",
+          "size": 10434
+        },
+        "xlsx": {
+          "name": "hr-hrvatski-rjecnici_HR.xlsx",
+          "size": 12232
         }
       }
     },
