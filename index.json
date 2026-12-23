@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-23T02:19:35.773Z",
-  "total_datasets": 588,
-  "total_records": 838631,
+  "generated": "2026-12-23T02:19:44.831Z",
+  "total_datasets": 589,
+  "total_records": 838669,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13014,6 +13014,28 @@
         "xlsx": {
           "name": "hr-filozofi_HR.xlsx",
           "size": 9053
+        }
+      }
+    },
+    {
+      "id": "hr-fizicari",
+      "name": "Poznati hrvatski fizičari",
+      "category": "science",
+      "record_count": 38,
+      "columns": [
+        "ime"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2611,
+      "files": {
+        "csv": {
+          "name": "hr-fizicari_HR.csv",
+          "size": 709
+        },
+        "xlsx": {
+          "name": "hr-fizicari_HR.xlsx",
+          "size": 7379
         }
       }
     },
