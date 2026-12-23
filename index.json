@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-23T02:19:26.094Z",
-  "total_datasets": 587,
-  "total_records": 838617,
+  "generated": "2026-12-23T02:19:35.773Z",
+  "total_datasets": 588,
+  "total_records": 838631,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -14266,6 +14266,29 @@
         "xlsx": {
           "name": "hr-dani-kvartali-ere_HR.xlsx",
           "size": 7544
+        }
+      }
+    },
+    {
+      "id": "hr-dani-zalosti",
+      "name": "Dani žalosti u Republici Hrvatskoj",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "datum",
+        "povodom"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3411,
+      "files": {
+        "csv": {
+          "name": "hr-dani-zalosti_HR.csv",
+          "size": 1629
+        },
+        "xlsx": {
+          "name": "hr-dani-zalosti_HR.xlsx",
+          "size": 7565
         }
       }
     },
