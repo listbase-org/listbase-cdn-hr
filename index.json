@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-22T02:08:53.072Z",
-  "total_datasets": 586,
-  "total_records": 838596,
+  "generated": "2026-12-23T02:19:26.094Z",
+  "total_datasets": 587,
+  "total_records": 838617,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -14410,6 +14410,30 @@
         "xlsx": {
           "name": "hr-mjeseci-po-kalendarima_HR.xlsx",
           "size": 9155
+        }
+      }
+    },
+    {
+      "id": "hr-nacionalni-dani",
+      "name": "Nacionalni dani u Hrvatskoj",
+      "category": "time",
+      "record_count": 21,
+      "columns": [
+        "datum",
+        "naziv",
+        "od_godine"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3868,
+      "files": {
+        "csv": {
+          "name": "hr-nacionalni-dani_HR.csv",
+          "size": 1335
+        },
+        "xlsx": {
+          "name": "hr-nacionalni-dani_HR.xlsx",
+          "size": 7633
         }
       }
     },

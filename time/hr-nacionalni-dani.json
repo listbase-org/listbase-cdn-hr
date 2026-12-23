@@ -1,0 +1,146 @@
+{
+  "id": "hr-nacionalni-dani",
+  "name": "Nacionalni dani u Hrvatskoj",
+  "title": "Nacionalni dani u Hrvatskoj",
+  "description": "Popis nacionalnih dana i spomendana u Republici Hrvatskoj s datumom i godinom proglašenja.",
+  "category": "time",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "string"
+    },
+    {
+      "key": "naziv",
+      "label": "Naziv",
+      "type": "string"
+    },
+    {
+      "key": "od_godine",
+      "label": "Od Godine",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "datum": "9. siječnja",
+      "naziv": "Dan donošenja Rezolucije o odcjepljenju Međimurja od mađarske države",
+      "od_godine": ""
+    },
+    {
+      "datum": "15. siječnja",
+      "naziv": "Dan međunarodnog priznanja Republike Hrvatske",
+      "od_godine": ""
+    },
+    {
+      "datum": "21. siječnja",
+      "naziv": "Dan socijalnog partnerstva",
+      "od_godine": "2008"
+    },
+    {
+      "datum": "14. veljače",
+      "naziv": "Nacionalni dan oboljelih od epilepsije",
+      "od_godine": "2009"
+    },
+    {
+      "datum": "15. veljače",
+      "naziv": "Nacionalni dan djeteta oboljelog od maligne bolesti",
+      "od_godine": "2007"
+    },
+    {
+      "datum": "1. ožujka",
+      "naziv": "Dan civilne zaštite",
+      "od_godine": "1992"
+    },
+    {
+      "datum": "14. ožujka",
+      "naziv": "Nacionalni dan psihologa",
+      "od_godine": "2025"
+    },
+    {
+      "datum": "21. ožujka",
+      "naziv": "Nacionalni dan invalida rada",
+      "od_godine": "2009"
+    },
+    {
+      "datum": "22. travnja",
+      "naziv": "Dan hrvatske knjige",
+      "od_godine": "1996"
+    },
+    {
+      "datum": "28. travnja",
+      "naziv": "Nacionalni dan zaštite na radu",
+      "od_godine": "2008"
+    },
+    {
+      "datum": "17. svibnja",
+      "naziv": "Dan službi nacionalne sigurnosti",
+      "od_godine": "1997"
+    },
+    {
+      "datum": "26. svibnja",
+      "naziv": "Nacionalni dan darivanja i presađivanja organa i tkiva",
+      "od_godine": "2007"
+    },
+    {
+      "datum": "7. lipnja",
+      "naziv": "Dan hrvatske diplomacije",
+      "od_godine": ""
+    },
+    {
+      "datum": "11. srpnja",
+      "naziv": "Dan sjećanja na genocid u Srebrenici",
+      "od_godine": "2009"
+    },
+    {
+      "datum": "14. kolovoza",
+      "naziv": "Dan sjećanja na zatočenike neprijateljskih logora tijekom Domovinskog rata",
+      "od_godine": "2010"
+    },
+    {
+      "datum": "22. rujna",
+      "naziv": "Nacionalni dan borbe protiv nasilja nad ženama",
+      "od_godine": "2005"
+    },
+    {
+      "datum": "25. rujna",
+      "naziv": "Dan donošenja Odluke o sjedinjenju Istre, Rijeke, Zadra i otoka s maticom zemljom Hrvatskom",
+      "od_godine": ""
+    },
+    {
+      "datum": "7. listopada",
+      "naziv": "Nacionalni dan borbe protiv raka dojke",
+      "od_godine": "2007"
+    },
+    {
+      "datum": "15. listopada",
+      "naziv": "Dan bijelog štapa",
+      "od_godine": "1996"
+    },
+    {
+      "datum": "18. listopada",
+      "naziv": "Dan kravate",
+      "od_godine": "2008"
+    },
+    {
+      "datum": "22. listopada",
+      "naziv": "Dan svjesnosti o mucanju",
+      "od_godine": "2009"
+    }
+  ],
+  "meta": {
+    "title": "Nacionalni dani u Hrvatskoj - Free Download",
+    "description": "Popis nacionalnih dana i spomendana u Republici Hrvatskoj s datumom i godinom proglašenja. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nacionalni dani u Hrvatskoj | ListBase",
+    "seo_description": "Download Nacionalni dani u Hrvatskoj — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
