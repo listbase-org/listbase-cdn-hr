@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-23T02:19:44.831Z",
-  "total_datasets": 589,
-  "total_records": 838669,
+  "generated": "2026-12-24T02:21:00.854Z",
+  "total_datasets": 590,
+  "total_records": 838726,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3250,6 +3250,31 @@
         "xlsx": {
           "name": "hr-jela-hrvatske-kuhinje_HR.xlsx",
           "size": 8972
+        }
+      }
+    },
+    {
+      "id": "hr-jela-regionalnih-kuhinja",
+      "name": "Jela regionalnih kuhinja Hrvatske",
+      "category": "food",
+      "record_count": 57,
+      "columns": [
+        "jelo",
+        "razlikovanje",
+        "regionalna_kuhinja",
+        "clanak"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Kategorija:Hrvatska_kuhinja",
+      "updated": "2026-12",
+      "size": 9697,
+      "files": {
+        "csv": {
+          "name": "hr-jela-regionalnih-kuhinja_HR.csv",
+          "size": 2681
+        },
+        "xlsx": {
+          "name": "hr-jela-regionalnih-kuhinja_HR.xlsx",
+          "size": 8269
         }
       }
     },

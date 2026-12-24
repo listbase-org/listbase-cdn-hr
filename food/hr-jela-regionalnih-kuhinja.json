@@ -1,0 +1,388 @@
+{
+  "id": "hr-jela-regionalnih-kuhinja",
+  "name": "Jela regionalnih kuhinja Hrvatske",
+  "title": "Jela regionalnih kuhinja Hrvatske",
+  "description": "Jela i proizvodi dalmatinske, istarske, međimurske i slavonske kuhinje prema regionalnim kategorijama hrvatske Wikipedije.",
+  "category": "food",
+  "source": "https://hr.wikipedia.org/wiki/Kategorija:Hrvatska_kuhinja",
+  "source_url": "https://hr.wikipedia.org/wiki/Kategorija:Hrvatska_kuhinja",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "jelo",
+      "label": "Jelo",
+      "type": "string"
+    },
+    {
+      "key": "razlikovanje",
+      "label": "Razlikovanje",
+      "type": "string"
+    },
+    {
+      "key": "regionalna_kuhinja",
+      "label": "Regionalna Kuhinja",
+      "type": "string"
+    },
+    {
+      "key": "clanak",
+      "label": "Clanak",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "jelo": "Bakalar na bijelo",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Bakalar na bijelo"
+    },
+    {
+      "jelo": "Bele čurke",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Bele čurke"
+    },
+    {
+      "jelo": "Bikla",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Bikla"
+    },
+    {
+      "jelo": "Biska",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Biska"
+    },
+    {
+      "jelo": "Bobići",
+      "razlikovanje": "slastica",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Bobići (slastica)"
+    },
+    {
+      "jelo": "Brački varenik",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Brački varenik"
+    },
+    {
+      "jelo": "Brački vitalac",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Brački vitalac"
+    },
+    {
+      "jelo": "Brodet",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Brodet"
+    },
+    {
+      "jelo": "Buzara",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska; Istarska",
+      "clanak": "Buzara"
+    },
+    {
+      "jelo": "Dalmatinska panceta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Dalmatinska panceta"
+    },
+    {
+      "jelo": "Dalmatinska peka",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Dalmatinska peka"
+    },
+    {
+      "jelo": "Dalmatinska pečenica",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Dalmatinska pečenica"
+    },
+    {
+      "jelo": "Dalmatinski pršut",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Dalmatinski pršut"
+    },
+    {
+      "jelo": "Fritaja",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Fritaja"
+    },
+    {
+      "jelo": "Fritule",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Fritule"
+    },
+    {
+      "jelo": "Fuži",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Fuži"
+    },
+    {
+      "jelo": "Gregada",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Gregada"
+    },
+    {
+      "jelo": "Imotska torta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Imotska torta"
+    },
+    {
+      "jelo": "Istarska jota",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Istarska jota"
+    },
+    {
+      "jelo": "Istarska supa",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Istarska supa"
+    },
+    {
+      "jelo": "Istarski pršut",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Istarski pršut"
+    },
+    {
+      "jelo": "Kroštule",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska; Istarska",
+      "clanak": "Kroštule"
+    },
+    {
+      "jelo": "Lumblija",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Lumblija"
+    },
+    {
+      "jelo": "Maneštra",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Maneštra"
+    },
+    {
+      "jelo": "Mađarica",
+      "razlikovanje": "kolač",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Mađarica (kolač)"
+    },
+    {
+      "jelo": "Medica",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Medica"
+    },
+    {
+      "jelo": "Meso z tiblice",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Meso z tiblice"
+    },
+    {
+      "jelo": "Međimurska gibanica",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Međimurska gibanica"
+    },
+    {
+      "jelo": "Odrezak barun Trenk",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Odrezak barun Trenk"
+    },
+    {
+      "jelo": "Osječka knedla",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Osječka knedla"
+    },
+    {
+      "jelo": "Palenta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Istarska",
+      "clanak": "Palenta"
+    },
+    {
+      "jelo": "Paški sir",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Paški sir"
+    },
+    {
+      "jelo": "Pašticada",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Pašticada"
+    },
+    {
+      "jelo": "Pretepena juha",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Pretepena juha"
+    },
+    {
+      "jelo": "Pretepeni grah",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Pretepeni grah"
+    },
+    {
+      "jelo": "Pura z mlinci",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Pura z mlinci"
+    },
+    {
+      "jelo": "Pušipel",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Pušipel"
+    },
+    {
+      "jelo": "Rapska torta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Rapska torta"
+    },
+    {
+      "jelo": "Riblji paprikaš",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Riblji paprikaš"
+    },
+    {
+      "jelo": "Rožata",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Rožata"
+    },
+    {
+      "jelo": "Salenjaci",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Salenjaci"
+    },
+    {
+      "jelo": "Sataraš",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Sataraš"
+    },
+    {
+      "jelo": "Sinjski arambaši",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Sinjski arambaši"
+    },
+    {
+      "jelo": "Slavonski kulen",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Slavonski kulen"
+    },
+    {
+      "jelo": "Slavonski čobanac",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Slavonski čobanac"
+    },
+    {
+      "jelo": "Soparnik",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Soparnik"
+    },
+    {
+      "jelo": "Splitska torta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Splitska torta"
+    },
+    {
+      "jelo": "Stonska torta",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Stonska torta"
+    },
+    {
+      "jelo": "Tiritli",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Tiritli"
+    },
+    {
+      "jelo": "Turoš",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Turoš"
+    },
+    {
+      "jelo": "Zelena menestra",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Zelena menestra"
+    },
+    {
+      "jelo": "Zlijevka",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Međimurska",
+      "clanak": "Zlijevka"
+    },
+    {
+      "jelo": "Ćupter",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Ćupter"
+    },
+    {
+      "jelo": "Čvarci",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Čvarci"
+    },
+    {
+      "jelo": "Čvarkuše",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Čvarkuše"
+    },
+    {
+      "jelo": "Šaran na rašljama",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Slavonska",
+      "clanak": "Šaran na rašljama"
+    },
+    {
+      "jelo": "Šporki makaruli",
+      "razlikovanje": "",
+      "regionalna_kuhinja": "Dalmatinska",
+      "clanak": "Šporki makaruli"
+    }
+  ],
+  "meta": {
+    "title": "Jela regionalnih kuhinja Hrvatske - Free Download",
+    "description": "Jela i proizvodi dalmatinske, istarske, međimurske i slavonske kuhinje prema regionalnim kategorijama hrvatske Wikipedije. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Jela regionalnih kuhinja Hrvatske | ListBase",
+    "seo_description": "Download Jela regionalnih kuhinja Hrvatske — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Kategorija:Hrvatska_kuhinja"
+    ]
+  }
+}
