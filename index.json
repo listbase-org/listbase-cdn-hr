@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-24T02:21:00.854Z",
-  "total_datasets": 590,
-  "total_records": 838726,
+  "generated": "2026-12-24T02:21:09.309Z",
+  "total_datasets": 591,
+  "total_records": 838817,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -4513,6 +4513,29 @@
         "xlsx": {
           "name": "hr-dvorci-po-zupanijama_HR.xlsx",
           "size": 10385
+        }
+      }
+    },
+    {
+      "id": "hr-generali",
+      "name": "Hrvatski generali",
+      "category": "history",
+      "record_count": 91,
+      "columns": [
+        "ime_i_prezime",
+        "slovo"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak:Popis_hrvatskih_generala",
+      "updated": "2026-12",
+      "size": 8112,
+      "files": {
+        "csv": {
+          "name": "hr-generali_HR.csv",
+          "size": 2046
+        },
+        "xlsx": {
+          "name": "hr-generali_HR.xlsx",
+          "size": 8648
         }
       }
     },
