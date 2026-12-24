@@ -1,0 +1,241 @@
+{
+  "id": "hr-skijalista",
+  "name": "Skijališta u Hrvatskoj",
+  "title": "Skijališta u Hrvatskoj",
+  "description": "Alpska skijališta u Hrvatskoj te nekadašnja skijališta i skijališta s ograničenim radom: mjesto, duljina staza, nadmorska visina, broj žičara i napomene.",
+  "category": "sports",
+  "source": "https://hr.wikipedia.org/wiki/Popis_skijališta_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/Popis_skijališta_u_Hrvatskoj",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "skijaliste",
+      "label": "Skijaliste",
+      "type": "string"
+    },
+    {
+      "key": "mjesto_ili_podrucje",
+      "label": "Mjesto Ili Podrucje",
+      "type": "string"
+    },
+    {
+      "key": "duljina_staza_m",
+      "label": "Duljina Staza M",
+      "type": "number"
+    },
+    {
+      "key": "nadmorska_visina_m",
+      "label": "Nadmorska Visina M",
+      "type": "string"
+    },
+    {
+      "key": "broj_zicara_vucnica_traka",
+      "label": "Broj Zicara Vucnica Traka",
+      "type": "number"
+    },
+    {
+      "key": "napomene",
+      "label": "Napomene",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Platak",
+      "mjesto_ili_podrucje": "Soboli (Čavle)",
+      "duljina_staza_m": "6500",
+      "nadmorska_visina_m": "1100 – 1363",
+      "broj_zicara_vucnica_traka": "7",
+      "napomene": "Dvije sjedežnice, dvije vučnice i tri pokretne trake. Dio staza ima umjetno zasnježenje."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Sljeme – Medvednica",
+      "mjesto_ili_podrucje": "Zagreb",
+      "duljina_staza_m": "4045",
+      "nadmorska_visina_m": "730 – 1030",
+      "broj_zicara_vucnica_traka": "3",
+      "napomene": "Pet staza prema upravitelju. Na stazama su jedna trosjedežnica i dvije vučnice."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Čelimbaša",
+      "mjesto_ili_podrucje": "Mrkopalj",
+      "duljina_staza_m": "2850",
+      "nadmorska_visina_m": "832 – 1084",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Tri alpske staze. Pokretna traka na sanjkalištu zaseban je sadržaj."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Krasno",
+      "mjesto_ili_podrucje": "Krasno",
+      "duljina_staza_m": "1600",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Tri staze prema podatcima županijske turističke zajednice. Skijanje.hr opisuje jednu vučnicu."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Mukinje",
+      "mjesto_ili_podrucje": "Mukinje (Plitvička Jezera)",
+      "duljina_staza_m": "1500",
+      "nadmorska_visina_m": "640 – 693",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Skijalište u Nacionalnom parku Plitvička jezera."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Velebno",
+      "mjesto_ili_podrucje": "Baške Oštarije",
+      "duljina_staza_m": "1300",
+      "nadmorska_visina_m": "923 – 1030",
+      "broj_zicara_vucnica_traka": "2",
+      "napomene": "Podatci o stazama i vučnicama iz registra. Skijalište je bilo dio ponude hotela Velebno."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Jarki",
+      "mjesto_ili_podrucje": "Prigorec (Ivanec)",
+      "duljina_staza_m": "500",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Približna duljina staze prema prijedlogu plana upravljanja."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Vučići",
+      "mjesto_ili_podrucje": "Ogulin",
+      "duljina_staza_m": "450",
+      "nadmorska_visina_m": "326 – 400",
+      "broj_zicara_vucnica_traka": "2",
+      "napomene": "Podatci o duljini i vučnicama prema klubu koji upravlja skijalištem. Staza ima rasvjetu i umjetno zasnježenje."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Planinski centar Petehovac",
+      "mjesto_ili_podrucje": "Delnice",
+      "duljina_staza_m": "410",
+      "nadmorska_visina_m": "968 – 1015",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Duljina staze prema gradskom dokumentu."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Rezovačke Krčevine",
+      "mjesto_ili_podrucje": "Rezovačke Krčevine (Virovitica)",
+      "duljina_staza_m": "400",
+      "nadmorska_visina_m": "152 – 193",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Približna duljina glavne staze prema Gradu Virovitici."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Tominac",
+      "mjesto_ili_podrucje": "Slatina",
+      "duljina_staza_m": "250",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Duljina glavne staze. Grad je 2025. evidentirao skijalište kao javni športsko-rekreacijski prostor."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Omanovac",
+      "mjesto_ili_podrucje": "Pakrac",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Staza je opremljena rasvjetom i vučnicom."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Petrov vrh",
+      "mjesto_ili_podrucje": "Daruvar",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Staza s vučnicom uz planinarski dom."
+    },
+    {
+      "status": "Alpsko skijalište",
+      "skijaliste": "Vujnovići",
+      "mjesto_ili_podrucje": "Vrbovsko",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Mini skijalište sa sanjkalištem. Vučnica je duga 200 m."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "HOC Bjelolasica",
+      "mjesto_ili_podrucje": "Jasenak kod Ogulina",
+      "duljina_staza_m": "6000",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "6",
+      "napomene": "Osam staza, tri žičare i tri vučnice prema Hrvatskoj enciklopediji. Kompleks je napušten nakon požara 2011."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "Rudnik",
+      "mjesto_ili_podrucje": "Tršće (Čabar)",
+      "duljina_staza_m": "2000",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "2",
+      "napomene": "Povijesni podatci za dvije alpske staze. Stare naprave propale su, a na lokaciji je postavljena pokretna traka i u sezoni 2024./25. ponovno je održana škola skijanja."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "Klobučarev vrh",
+      "mjesto_ili_podrucje": "Begovo Razdolje",
+      "duljina_staza_m": "400",
+      "nadmorska_visina_m": "1065 – 1160",
+      "broj_zicara_vucnica_traka": "1",
+      "napomene": "Nekadašnje skijalište uz hotel Jastreb."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "Jankovac",
+      "mjesto_ili_podrucje": "Papuk",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "",
+      "napomene": "Prostorni plan Parka prirode Papuk opisuje skijalište kao zapušteno."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "Nevoljaš",
+      "mjesto_ili_podrucje": "Papuk",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "",
+      "napomene": "Prostorni plan Parka prirode Papuk opisuje skijalište kao zapušteno."
+    },
+    {
+      "status": "Nekadašnje ili ograničeno",
+      "skijaliste": "Zvečevo",
+      "mjesto_ili_podrucje": "Papuk",
+      "duljina_staza_m": "",
+      "nadmorska_visina_m": "",
+      "broj_zicara_vucnica_traka": "",
+      "napomene": "Prostorni plan Parka prirode Papuk opisuje skijalište kao zapušteno."
+    }
+  ],
+  "meta": {
+    "title": "Skijališta u Hrvatskoj - Free Download",
+    "description": "Alpska skijališta u Hrvatskoj te nekadašnja skijališta i skijališta s ograničenim radom: mjesto, duljina staza, nadmorska visina, broj žičara i napomene. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Skijališta u Hrvatskoj | ListBase",
+    "seo_description": "Download Skijališta u Hrvatskoj — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Popis_skijališta_u_Hrvatskoj"
+    ]
+  }
+}

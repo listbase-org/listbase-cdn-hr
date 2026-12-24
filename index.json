@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-24T02:21:09.309Z",
-  "total_datasets": 591,
-  "total_records": 838817,
+  "generated": "2026-12-24T02:21:19.310Z",
+  "total_datasets": 592,
+  "total_records": 838837,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -13799,6 +13799,34 @@
         "xlsx": {
           "name": "hr-sahovski-velemajstori_HR.xlsx",
           "size": 8805
+        }
+      }
+    },
+    {
+      "id": "hr-skijalista",
+      "name": "Skijališta u Hrvatskoj",
+      "category": "sports",
+      "record_count": 20,
+      "columns": [
+        "status",
+        "skijaliste",
+        "mjesto_ili_podrucje",
+        "duljina_staza_m",
+        "nadmorska_visina_m",
+        "broj_zicara_vucnica_traka",
+        "napomene"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Popis_skijališta_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 8722,
+      "files": {
+        "csv": {
+          "name": "hr-skijalista_HR.csv",
+          "size": 3092
+        },
+        "xlsx": {
+          "name": "hr-skijalista_HR.xlsx",
+          "size": 8597
         }
       }
     },
