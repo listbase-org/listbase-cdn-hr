@@ -1,0 +1,456 @@
+{
+  "id": "hr-potresi-u-hrvatskoj",
+  "name": "Potresi u Hrvatskoj – epicentralna područja, jačina i datumi",
+  "title": "Potresi u Hrvatskoj – epicentralna područja, jačina i datumi",
+  "description": "Popis značajnih potresa u Hrvatskoj s epicentralnim područjem, intenzitetom, magnitudom, dubinom hipocentra, brojem poginulih i datumom.",
+  "category": "science",
+  "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_potresa_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_potresa_u_Hrvatskoj",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "epicentral_area",
+      "label": "Epicentral Area",
+      "type": "string"
+    },
+    {
+      "key": "mercalli_intensity",
+      "label": "Mercalli Intensity",
+      "type": "string"
+    },
+    {
+      "key": "magnitude",
+      "label": "Magnitude",
+      "type": "string"
+    },
+    {
+      "key": "hypocenter_depth_km",
+      "label": "Hypocenter Depth Km",
+      "type": "string"
+    },
+    {
+      "key": "fault",
+      "label": "Fault",
+      "type": "string"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "string"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "X",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "2000-3000",
+      "date": "6. travanj 1667.",
+      "notes": "Kamenje se kotrljalo sa Srđa prema gradu."
+    },
+    {
+      "epicentral_area": "Virovitica",
+      "mercalli_intensity": "IX-X",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "lipanj 1757.",
+      "notes": "Radilo se o dva potresa."
+    },
+    {
+      "epicentral_area": "Slunj",
+      "mercalli_intensity": "IX-X",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "1511.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Pag",
+      "mercalli_intensity": "IX-X",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "361.",
+      "notes": "Grad Cissa na otoku Pagu propao je u more."
+    },
+    {
+      "epicentral_area": "Imotski / Imotsko polje",
+      "mercalli_intensity": "IX",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "29. prosinac 1942.",
+      "notes": "Velik dio zapadnog zida Crvenog jezera se urušio. Glavno vrelo rijeke Vrlike, Jauk, smanjilo je dotok vode u korito rijeke na nekoliko sati. Kamene gromade obrušavale su se s Biokova."
+    },
+    {
+      "epicentral_area": "Ston - Metković",
+      "mercalli_intensity": "IX",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "1479.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "IX",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "srpanj 1516.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Sinjsko polje, Trilj",
+      "mercalli_intensity": "IX",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "srpanj 1898.",
+      "notes": "To je prvi potres iz Hrvatske koji je zapisan seizmografima (na talijanskim, njemačkim, britanskim, ukrajinskim, ruskim i slovenskim postajama)."
+    },
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "IX",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "svibanj 1520.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Makarska",
+      "mercalli_intensity": "VIII-IX",
+      "magnitude": "6,1/6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "11. siječanj 1962.",
+      "notes": "Kamene gromade s Biokova obrušavale su se na grad. U prvom udaru ozbiljno je napukla makarska riva u duljini 700-tinjak metara."
+    },
+    {
+      "epicentral_area": "Makarska",
+      "mercalli_intensity": "",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "7. siječanj 1962.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Hvarski kanal",
+      "mercalli_intensity": "VIII-IX",
+      "magnitude": "6,1",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "11. siječanj 1962.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Pokupsko / Pokuplje",
+      "mercalli_intensity": "VIII-IX",
+      "magnitude": "5,8/6,0",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "rujan 1909.",
+      "notes": "Potres je proučavao Mohorovičić i otkrio plohu diskontinuiteta ."
+    },
+    {
+      "epicentral_area": "Zagreb , Medvednica",
+      "mercalli_intensity": "VIII",
+      "magnitude": "6,3",
+      "hypocenter_depth_km": "",
+      "fault": "Kašinski",
+      "deaths": "2",
+      "date": "9. studeni 1880.",
+      "notes": "Dva dana kasnije dogodio se još jedan malo slabiji udar."
+    },
+    {
+      "epicentral_area": "Dilj gora",
+      "mercalli_intensity": "VIII",
+      "magnitude": "6,2/5,7",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "travanj 1964.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Ston - Slano",
+      "mercalli_intensity": "VIII",
+      "magnitude": "5,9/6,0",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "rujan 1996.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Hvarski kanal",
+      "mercalli_intensity": "VIII",
+      "magnitude": "5,9",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "7. siječanj 1962.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Vinodol",
+      "mercalli_intensity": "VIII",
+      "magnitude": "5,8",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "ožujak 1916.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Novigrad Podravski",
+      "mercalli_intensity": "VIII",
+      "magnitude": "5,6",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "ožujak 1938.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Promina",
+      "mercalli_intensity": "VIII",
+      "magnitude": "5,5",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "rujan 1970.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Zagreb , Medvednica",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "26. ožujak 1502.",
+      "notes": "Srušio toranj crkve Sv. Marka."
+    },
+    {
+      "epicentral_area": "Sinjsko polje",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "svibanj 1899.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Ploče - Metković",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "siječanj 1473.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "veljača 1481.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "studeni 1504.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Dubrovnik",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "svibanj 1516.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Sinjsko polje",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "studeni 1769.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Mosor",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "ožujak 1844.",
+      "notes": "S Mosora su padale kamene gromade."
+    },
+    {
+      "epicentral_area": "Ston",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "travanj 1850.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Sinjsko polje",
+      "mercalli_intensity": "VIII",
+      "magnitude": "",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "svibanj 1907.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Zagreb, Kašina",
+      "mercalli_intensity": "",
+      "magnitude": "6,1/6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "siječanj 1906.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Knin",
+      "mercalli_intensity": "",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "svibanj 1925.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Jelsa ( Hvar )",
+      "mercalli_intensity": "",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "srpanj 1937.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Bilogora",
+      "mercalli_intensity": "",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "ožujak 1938.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Podgora ( Biokovo )",
+      "mercalli_intensity": "",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "siječanj 1962.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Petrinja",
+      "mercalli_intensity": "",
+      "magnitude": "6,2",
+      "hypocenter_depth_km": "6-7",
+      "fault": "Pokupski",
+      "deaths": "7",
+      "date": "29. prosinca 2020.",
+      "notes": "Između Petrinje i Hrvatske Kostajnice uočeno je tridesetak rupa nastalih zbog propadanja tla, ponajviše ih je u selu Mečenčani pored Petrinje - najveća je široka 25m i duboka 13m. Rupe se šire te se njihov broj povećava s naknadnim podrhtavanjima tla."
+    },
+    {
+      "epicentral_area": "Vis",
+      "mercalli_intensity": "VII-VIII",
+      "magnitude": "5,8",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "kolovoz 1956.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Knin",
+      "mercalli_intensity": "VII-VIII",
+      "magnitude": "5,5",
+      "hypocenter_depth_km": "",
+      "fault": "",
+      "deaths": "",
+      "date": "studeni 1986.",
+      "notes": ""
+    },
+    {
+      "epicentral_area": "Zagreb, Miroševec i Markuševec",
+      "mercalli_intensity": "VII-VIII",
+      "magnitude": "5,5",
+      "hypocenter_depth_km": "10",
+      "fault": "Sjevernomedvednički",
+      "deaths": "1",
+      "date": "22. ožujka 2020.",
+      "notes": "Potres je udario u rano jutro u nedjelju za vrijeme karantene zbog koronavirusa , što je vjerojatno uvelike smanjilo broj žrtava. Najveće štete bile su u epicentralnom području na sjeveroistoku grada i u staroj gradskoj jezgri. Materijalna šteta procijenjena je na 86 mlrd. kn."
+    }
+  ],
+  "meta": {
+    "title": "Potresi u Hrvatskoj – epicentralna područja, jačina i datumi - Free Download",
+    "description": "Popis značajnih potresa u Hrvatskoj s epicentralnim područjem, intenzitetom, magnitudom, dubinom hipocentra, brojem poginulih i datumom. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Potresi u Hrvatskoj – epicentralna područja, jačina i datumi | ListBase",
+    "seo_description": "Download Potresi u Hrvatskoj – epicentralna područja, jačina i datumi — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Dodatak%3APopis_potresa_u_Hrvatskoj"
+    ]
+  }
+}

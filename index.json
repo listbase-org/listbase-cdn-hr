@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-24T02:21:19.310Z",
-  "total_datasets": 592,
-  "total_records": 838837,
+  "generated": "2026-12-25T02:18:32.808Z",
+  "total_datasets": 593,
+  "total_records": 838876,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -13217,6 +13217,35 @@
         "xlsx": {
           "name": "hr-paleontoloska-nalazista_HR.xlsx",
           "size": 21505
+        }
+      }
+    },
+    {
+      "id": "hr-potresi-u-hrvatskoj",
+      "name": "Potresi u Hrvatskoj – epicentralna područja, jačina i datumi",
+      "category": "science",
+      "record_count": 39,
+      "columns": [
+        "epicentral_area",
+        "mercalli_intensity",
+        "magnitude",
+        "hypocenter_depth_km",
+        "fault",
+        "deaths",
+        "date",
+        "notes"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_potresa_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 12719,
+      "files": {
+        "csv": {
+          "name": "hr-potresi-u-hrvatskoj_HR.csv",
+          "size": 3592
+        },
+        "xlsx": {
+          "name": "hr-potresi-u-hrvatskoj_HR.xlsx",
+          "size": 9404
         }
       }
     },
