@@ -1,0 +1,548 @@
+{
+  "id": "hr-gradonacelnici-gradova",
+  "name": "Gradonačelnici hrvatskih gradova",
+  "title": "Gradonačelnici hrvatskih gradova",
+  "description": "Popis gradonačelnika gradova u Hrvatskoj prema popisu na hrvatskoj Wikipediji.",
+  "category": "politics",
+  "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_gradona%C4%8Delnika_hrvatskih_gradova",
+  "source_url": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_gradona%C4%8Delnika_hrvatskih_gradova",
+  "updated": "2026-12",
+  "record_count": 128,
+  "columns": [
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "mayor",
+      "label": "Mayor",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "city": "Bakar",
+      "mayor": "Tomislav Klarić"
+    },
+    {
+      "city": "Beli Manastir",
+      "mayor": "Tomislav Rob"
+    },
+    {
+      "city": "Belišće",
+      "mayor": "Ljerka Vučković (vršitelj dužnosti)"
+    },
+    {
+      "city": "Benkovac",
+      "mayor": "Tomislav Bulić"
+    },
+    {
+      "city": "Biograd na Moru",
+      "mayor": "Ivan Knez"
+    },
+    {
+      "city": "Bjelovar",
+      "mayor": "Dario Hrebak"
+    },
+    {
+      "city": "Buje",
+      "mayor": "Edi Andreašić"
+    },
+    {
+      "city": "Buzet",
+      "mayor": "Fabrizio Vižintin"
+    },
+    {
+      "city": "Cres",
+      "mayor": "Marin Gregorović"
+    },
+    {
+      "city": "Crikvenica",
+      "mayor": "Damir Rukavina"
+    },
+    {
+      "city": "Čabar",
+      "mayor": "Antonio Dražović"
+    },
+    {
+      "city": "Čakovec",
+      "mayor": "Ljerka Cividini"
+    },
+    {
+      "city": "Čazma",
+      "mayor": "Valentina Čanađija"
+    },
+    {
+      "city": "Daruvar",
+      "mayor": "Damir Lneniček"
+    },
+    {
+      "city": "Delnice",
+      "mayor": "Katarina Mihelčić"
+    },
+    {
+      "city": "Donja Stubica",
+      "mayor": "Nikola Gospočić"
+    },
+    {
+      "city": "Donji Miholjac",
+      "mayor": "Goran Aladić"
+    },
+    {
+      "city": "Drniš",
+      "mayor": "Josip Begonja"
+    },
+    {
+      "city": "Dubrovnik",
+      "mayor": "Mato Franković"
+    },
+    {
+      "city": "Duga Resa",
+      "mayor": "Tomislav Boljar"
+    },
+    {
+      "city": "Dugo Selo",
+      "mayor": "Nenad Panian"
+    },
+    {
+      "city": "Đakovo",
+      "mayor": "Zoran Vinković"
+    },
+    {
+      "city": "Đurđevac",
+      "mayor": "Hrvoje Janči"
+    },
+    {
+      "city": "Garešnica",
+      "mayor": "Josip Bilandžija"
+    },
+    {
+      "city": "Glina",
+      "mayor": "Ivan Janković"
+    },
+    {
+      "city": "Gospić",
+      "mayor": "Karlo Starčević"
+    },
+    {
+      "city": "Grubišno Polje",
+      "mayor": "Zlatko Mađeruh"
+    },
+    {
+      "city": "Hrvatska Kostajnica",
+      "mayor": "Dalibor Bišćan"
+    },
+    {
+      "city": "Hvar",
+      "mayor": "Rikardo Novak"
+    },
+    {
+      "city": "Ilok",
+      "mayor": "Marina Budimir"
+    },
+    {
+      "city": "Imotski",
+      "mayor": "Ivan Budalić"
+    },
+    {
+      "city": "Ivanec",
+      "mayor": "Milorad Batinić"
+    },
+    {
+      "city": "Ivanić-Grad",
+      "mayor": "Javor Bojan Leš"
+    },
+    {
+      "city": "Jastrebarsko",
+      "mayor": "Zvonimir Novosel"
+    },
+    {
+      "city": "Karlovac",
+      "mayor": "Damir Mandić"
+    },
+    {
+      "city": "Kastav",
+      "mayor": "Matej Mostarac"
+    },
+    {
+      "city": "Kaštela",
+      "mayor": "Josip Berket"
+    },
+    {
+      "city": "Klanjec",
+      "mayor": "Zlatko Brlek"
+    },
+    {
+      "city": "Knin",
+      "mayor": "Mario Ćaćić"
+    },
+    {
+      "city": "Komiža",
+      "mayor": "Tonka Ivčević"
+    },
+    {
+      "city": "Koprivnica",
+      "mayor": "Mišel Jakšić"
+    },
+    {
+      "city": "Korčula",
+      "mayor": "Nika Silić Maroević"
+    },
+    {
+      "city": "Kraljevica",
+      "mayor": "Dalibor Čandrlić"
+    },
+    {
+      "city": "Krapina",
+      "mayor": "Zoran Gregurović"
+    },
+    {
+      "city": "Križevci",
+      "mayor": "Mario Rajn"
+    },
+    {
+      "city": "Krk",
+      "mayor": "Darijo Vasilić"
+    },
+    {
+      "city": "Kutina",
+      "mayor": "Zlatko Babić"
+    },
+    {
+      "city": "Kutjevo",
+      "mayor": "Josip Budimir"
+    },
+    {
+      "city": "Labin",
+      "mayor": "Valter Glavičić"
+    },
+    {
+      "city": "Lepoglava",
+      "mayor": "Marijan Škvarić"
+    },
+    {
+      "city": "Lipik",
+      "mayor": "Vinko Kasana"
+    },
+    {
+      "city": "Ludbreg",
+      "mayor": "Dubravko Bilić"
+    },
+    {
+      "city": "Makarska",
+      "mayor": "Zoran Paunović"
+    },
+    {
+      "city": "Mali Lošinj",
+      "mayor": "Ana Kučić"
+    },
+    {
+      "city": "Medulin",
+      "mayor": "Ivan Kirac"
+    },
+    {
+      "city": "Metković",
+      "mayor": "Dalibor Milan"
+    },
+    {
+      "city": "Mursko Središće",
+      "mayor": "Dražen Srpak"
+    },
+    {
+      "city": "Našice",
+      "mayor": "Krešimir Kašuba"
+    },
+    {
+      "city": "Nin",
+      "mayor": "Emil Ćurko"
+    },
+    {
+      "city": "Nova Gradiška",
+      "mayor": "Vinko Grgić"
+    },
+    {
+      "city": "Novalja",
+      "mayor": "Ivan Dabo"
+    },
+    {
+      "city": "Novi Marof",
+      "mayor": "Siniša Jenkač"
+    },
+    {
+      "city": "Novi Vinodolski",
+      "mayor": "Tomislav Cvitković"
+    },
+    {
+      "city": "Novigrad",
+      "mayor": "Anteo Milos"
+    },
+    {
+      "city": "Novska",
+      "mayor": "Marija Kušmiš"
+    },
+    {
+      "city": "Obrovac",
+      "mayor": "Ante Župan"
+    },
+    {
+      "city": "Ogulin",
+      "mayor": "Nikola Magdić"
+    },
+    {
+      "city": "Omiš",
+      "mayor": "Zvonko Močić"
+    },
+    {
+      "city": "Opatija",
+      "mayor": "Fernando Kirigin"
+    },
+    {
+      "city": "Opuzen",
+      "mayor": "Ivan Mataga"
+    },
+    {
+      "city": "Orahovica",
+      "mayor": "Saša Rister"
+    },
+    {
+      "city": "Oroslavje",
+      "mayor": "Viktor Šimunić"
+    },
+    {
+      "city": "Osijek",
+      "mayor": "Ivan Radić"
+    },
+    {
+      "city": "Otočac",
+      "mayor": "Goran Bukovac"
+    },
+    {
+      "city": "Otok",
+      "mayor": "Slavko Grgić"
+    },
+    {
+      "city": "Ozalj",
+      "mayor": "Lidija Bošnjak"
+    },
+    {
+      "city": "Pag",
+      "mayor": "Ante Fabijanić-Njekulin"
+    },
+    {
+      "city": "Pakrac",
+      "mayor": "Anamarija Blažević"
+    },
+    {
+      "city": "Pazin",
+      "mayor": "Suzana Jašić"
+    },
+    {
+      "city": "Petrinja",
+      "mayor": "Magdalena Komes"
+    },
+    {
+      "city": "Pleternica",
+      "mayor": "Marija Šarić"
+    },
+    {
+      "city": "Ploče",
+      "mayor": "Mišo Krstičević"
+    },
+    {
+      "city": "Poreč",
+      "mayor": "Loris Peršurić"
+    },
+    {
+      "city": "Požega",
+      "mayor": "Željko Glavić"
+    },
+    {
+      "city": "Pregrada",
+      "mayor": "Marko Vešligaj"
+    },
+    {
+      "city": "Prelog",
+      "mayor": "Ljubomir Kolarek"
+    },
+    {
+      "city": "Pula",
+      "mayor": "Peđa Grbin"
+    },
+    {
+      "city": "Rab",
+      "mayor": "Nikola Grgurić"
+    },
+    {
+      "city": "Rijeka",
+      "mayor": "Marko Filipović"
+    },
+    {
+      "city": "Rovinj",
+      "mayor": "Marko Paliaga"
+    },
+    {
+      "city": "Samobor",
+      "mayor": "Petra Škrbot"
+    },
+    {
+      "city": "Senj",
+      "mayor": "Jurica Tomljanović"
+    },
+    {
+      "city": "Sinj",
+      "mayor": "Miro Bulj"
+    },
+    {
+      "city": "Sisak",
+      "mayor": "Kristina Ikić Baniček"
+    },
+    {
+      "city": "Skradin",
+      "mayor": "Antonijo Brajković"
+    },
+    {
+      "city": "Slatina",
+      "mayor": "Denis Ostrošić"
+    },
+    {
+      "city": "Slavonski Brod",
+      "mayor": "Mirko Duspara"
+    },
+    {
+      "city": "Slunj",
+      "mayor": "Mirjana Puškarić"
+    },
+    {
+      "city": "Solin",
+      "mayor": "Dalibor Ninčević"
+    },
+    {
+      "city": "Split",
+      "mayor": "Tomislav Šuta"
+    },
+    {
+      "city": "Stari Grad",
+      "mayor": "Antonio Škarpa"
+    },
+    {
+      "city": "Supetar",
+      "mayor": "Ivana Marković"
+    },
+    {
+      "city": "Sveta Nedelja",
+      "mayor": "Dario Zurovec"
+    },
+    {
+      "city": "Sveti Ivan Zelina",
+      "mayor": "Hrvoje Košćec"
+    },
+    {
+      "city": "Šibenik",
+      "mayor": "Željko Burić"
+    },
+    {
+      "city": "Trilj",
+      "mayor": "Ivan Bugarin"
+    },
+    {
+      "city": "Trogir",
+      "mayor": "Ante Bilić"
+    },
+    {
+      "city": "Umag",
+      "mayor": "Vili Bassanese"
+    },
+    {
+      "city": "Valpovo",
+      "mayor": "Matko Šutalo"
+    },
+    {
+      "city": "Varaždin",
+      "mayor": "Neven Bosilj"
+    },
+    {
+      "city": "Varaždinske Toplice",
+      "mayor": "Dragica Ratković"
+    },
+    {
+      "city": "Velika Gorica",
+      "mayor": "Krešimir Ačkar"
+    },
+    {
+      "city": "Vinkovci",
+      "mayor": "Ivan Bosančić"
+    },
+    {
+      "city": "Virovitica",
+      "mayor": "Ivica Kirin"
+    },
+    {
+      "city": "Vis",
+      "mayor": "Ivo Radica"
+    },
+    {
+      "city": "Vodice",
+      "mayor": "Ante Cukrov"
+    },
+    {
+      "city": "Vodnjan",
+      "mayor": "Edi Pastrovicchio"
+    },
+    {
+      "city": "Vrbovec",
+      "mayor": "Denis Kralj"
+    },
+    {
+      "city": "Vrbovsko",
+      "mayor": "Dražen Mufić"
+    },
+    {
+      "city": "Vrgorac",
+      "mayor": "Mile Herceg"
+    },
+    {
+      "city": "Vrlika",
+      "mayor": "Jure Plazonić"
+    },
+    {
+      "city": "Vukovar",
+      "mayor": "Ivan Penava"
+    },
+    {
+      "city": "Zabok",
+      "mayor": "Ivan Hanžek"
+    },
+    {
+      "city": "Zadar",
+      "mayor": "Šime Erlić"
+    },
+    {
+      "city": "Zagreb",
+      "mayor": "Tomislav Tomašević"
+    },
+    {
+      "city": "Zaprešić",
+      "mayor": "Željko Turk"
+    },
+    {
+      "city": "Zlatar",
+      "mayor": "Jasenka Auguštan-Pentek"
+    },
+    {
+      "city": "Županja",
+      "mayor": "Damir Juzbačić"
+    }
+  ],
+  "meta": {
+    "title": "Gradonačelnici hrvatskih gradova - Free Download",
+    "description": "Popis gradonačelnika gradova u Hrvatskoj prema popisu na hrvatskoj Wikipediji. Contains 128 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gradonačelnici hrvatskih gradova | ListBase",
+    "seo_description": "Download Gradonačelnici hrvatskih gradova — 128 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 128 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Dodatak%3APopis_gradona%C4%8Delnika_hrvatskih_gradova"
+    ]
+  }
+}

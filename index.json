@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-25T02:18:41.765Z",
-  "total_datasets": 594,
-  "total_records": 838882,
+  "generated": "2026-12-25T02:18:50.937Z",
+  "total_datasets": 595,
+  "total_records": 839010,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -5784,6 +5784,29 @@
         "xlsx": {
           "name": "hr-zagrebacki-festival-pobjednici_HR.xlsx",
           "size": 10959
+        }
+      }
+    },
+    {
+      "id": "hr-gradonacelnici-gradova",
+      "name": "Gradonačelnici hrvatskih gradova",
+      "category": "politics",
+      "record_count": 128,
+      "columns": [
+        "city",
+        "mayor"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_gradona%C4%8Delnika_hrvatskih_gradova",
+      "updated": "2026-12",
+      "size": 10534,
+      "files": {
+        "csv": {
+          "name": "hr-gradonacelnici-gradova_HR.csv",
+          "size": 3659
+        },
+        "xlsx": {
+          "name": "hr-gradonacelnici-gradova_HR.xlsx",
+          "size": 10082
         }
       }
     },
