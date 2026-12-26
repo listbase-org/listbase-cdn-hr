@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-26T02:25:05.895Z",
-  "total_datasets": 597,
-  "total_records": 839347,
+  "generated": "2026-12-26T02:25:15.393Z",
+  "total_datasets": 598,
+  "total_records": 839382,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1289,6 +1289,29 @@
         "xlsx": {
           "name": "hr-tekstilne-tvrtke_HR.xlsx",
           "size": 9430
+        }
+      }
+    },
+    {
+      "id": "hr-tvrtke-kozarske-industrije",
+      "name": "Tvrtke kožarske industrije u Hrvatskoj",
+      "category": "economy",
+      "record_count": 35,
+      "columns": [
+        "tvrtka",
+        "mjesto"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_tvrtki_ko%C5%BEarske_industrije_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 3961,
+      "files": {
+        "csv": {
+          "name": "hr-tvrtke-kozarske-industrije_HR.csv",
+          "size": 930
+        },
+        "xlsx": {
+          "name": "hr-tvrtke-kozarske-industrije_HR.xlsx",
+          "size": 7617
         }
       }
     },
