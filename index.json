@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-26T02:24:56.908Z",
-  "total_datasets": 596,
-  "total_records": 839332,
+  "generated": "2026-12-26T02:25:05.895Z",
+  "total_datasets": 597,
+  "total_records": 839347,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -5484,6 +5484,29 @@
         "xlsx": {
           "name": "hr-zatvori-i-kaznionice_HR.xlsx",
           "size": 7790
+        }
+      }
+    },
+    {
+      "id": "hr-zupanijski-sudovi",
+      "name": "Županijski sudovi u Hrvatskoj",
+      "category": "law",
+      "record_count": 15,
+      "columns": [
+        "sud",
+        "sjediste"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/%C5%BDupanijski_sudovi_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 2669,
+      "files": {
+        "csv": {
+          "name": "hr-zupanijski-sudovi_HR.csv",
+          "size": 645
+        },
+        "xlsx": {
+          "name": "hr-zupanijski-sudovi_HR.xlsx",
+          "size": 7038
         }
       }
     },

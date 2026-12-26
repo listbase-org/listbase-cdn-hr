@@ -1,0 +1,96 @@
+{
+  "id": "hr-zupanijski-sudovi",
+  "name": "Županijski sudovi u Hrvatskoj",
+  "title": "Županijski sudovi u Hrvatskoj",
+  "description": "Popis 15 županijskih sudova u Republici Hrvatskoj koji djeluju od 30. prosinca 2010., s njihovim sjedištima.",
+  "category": "law",
+  "source": "https://hr.wikipedia.org/wiki/%C5%BDupanijski_sudovi_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/%C5%BDupanijski_sudovi_u_Hrvatskoj",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "sud",
+      "label": "Sud",
+      "type": "string"
+    },
+    {
+      "key": "sjediste",
+      "label": "Sjediste",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sud": "Županijski sud u Bjelovaru",
+      "sjediste": "Bjelovaru"
+    },
+    {
+      "sud": "Županijski sud u Dubrovniku",
+      "sjediste": "Dubrovniku"
+    },
+    {
+      "sud": "Županijski sud u Karlovcu",
+      "sjediste": "Karlovcu"
+    },
+    {
+      "sud": "Županijski sud u Osijeku",
+      "sjediste": "Osijeku"
+    },
+    {
+      "sud": "Županijski sud u Puli – Pola",
+      "sjediste": "Puli – Pola"
+    },
+    {
+      "sud": "Županijski sud u Rijeci",
+      "sjediste": "Rijeci"
+    },
+    {
+      "sud": "Županijski sud u Slavonskom Brodu",
+      "sjediste": "Slavonskom Brodu"
+    },
+    {
+      "sud": "Županijski sud u Sisku",
+      "sjediste": "Sisku"
+    },
+    {
+      "sud": "Županijski sud u Splitu",
+      "sjediste": "Splitu"
+    },
+    {
+      "sud": "Županijski sud u Šibeniku",
+      "sjediste": "Šibeniku"
+    },
+    {
+      "sud": "Županijski sud u Varaždinu",
+      "sjediste": "Varaždinu"
+    },
+    {
+      "sud": "Županijski sud u Velikoj Gorici",
+      "sjediste": "Velikoj Gorici"
+    },
+    {
+      "sud": "Županijski sud u Vukovaru",
+      "sjediste": "Vukovaru"
+    },
+    {
+      "sud": "Županijski sud u Zadru",
+      "sjediste": "Zadru"
+    },
+    {
+      "sud": "Županijski sud u Zagrebu",
+      "sjediste": "Zagrebu"
+    }
+  ],
+  "meta": {
+    "title": "Županijski sudovi u Hrvatskoj - Free Download",
+    "description": "Popis 15 županijskih sudova u Republici Hrvatskoj koji djeluju od 30. prosinca 2010., s njihovim sjedištima. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Županijski sudovi u Hrvatskoj | ListBase",
+    "seo_description": "Download Županijski sudovi u Hrvatskoj — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/%C5%BDupanijski_sudovi_u_Hrvatskoj"
+    ]
+  }
+}
