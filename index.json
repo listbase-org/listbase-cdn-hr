@@ -1,12 +1,12 @@
 {
   "lang": "hr",
-  "generated": "2026-12-25T02:18:50.937Z",
-  "total_datasets": 595,
-  "total_records": 839010,
+  "generated": "2026-12-26T02:24:56.908Z",
+  "total_datasets": 596,
+  "total_records": 839332,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -127,6 +127,34 @@
         "xlsx": {
           "name": "hr-ekoloska-poljoprivredna-povrsina-po-zupanijama-2025_HR.xlsx",
           "size": 7937
+        }
+      }
+    },
+    {
+      "id": "hr-kravlje-mlijeko-po-opcini-2023",
+      "name": "Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.)",
+      "category": "agriculture",
+      "record_count": 322,
+      "columns": [
+        "zupanija",
+        "opcina_grad",
+        "broj_isporucitelja",
+        "kolicina_isporucenog_mlijeka_kg",
+        "broj_gospodarstava_izravna_prodaja_prerada",
+        "kolicina_izravno_prodano_preradjeno_kg",
+        "ukupna_kolicina_kg"
+      ],
+      "source": "https://data.gov.hr/ckan/dataset/brojno-stanje-domacih-zivotinja-i-kolicine-proizvedenog-mlijeka",
+      "updated": "2026-12",
+      "size": 102296,
+      "files": {
+        "csv": {
+          "name": "hr-kravlje-mlijeko-po-opcini-2023_HR.csv",
+          "size": 20229
+        },
+        "xlsx": {
+          "name": "hr-kravlje-mlijeko-po-opcini-2023_HR.xlsx",
+          "size": 20042
         }
       }
     },

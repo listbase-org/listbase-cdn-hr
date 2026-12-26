@@ -1,0 +1,2959 @@
+{
+  "id": "hr-kravlje-mlijeko-po-opcini-2023",
+  "name": "Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.)",
+  "title": "Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.)",
+  "description": "Broj isporučitelja i količine isporučenog, izravno prodanog i na gospodarstvu prerađenog kravljeg mlijeka po općinama i gradovima Republike Hrvatske tijekom 2023. godine (JRDŽ).",
+  "category": "agriculture",
+  "source": "https://data.gov.hr/ckan/dataset/brojno-stanje-domacih-zivotinja-i-kolicine-proizvedenog-mlijeka",
+  "source_url": "https://data.gov.hr/ckan/dataset/brojno-stanje-domacih-zivotinja-i-kolicine-proizvedenog-mlijeka",
+  "updated": "2026-12",
+  "record_count": 322,
+  "columns": [
+    {
+      "key": "zupanija",
+      "label": "Zupanija",
+      "type": "string"
+    },
+    {
+      "key": "opcina_grad",
+      "label": "Opcina Grad",
+      "type": "string"
+    },
+    {
+      "key": "broj_isporucitelja",
+      "label": "Broj Isporucitelja",
+      "type": "number"
+    },
+    {
+      "key": "kolicina_isporucenog_mlijeka_kg",
+      "label": "Kolicina Isporucenog Mlijeka Kg",
+      "type": "number"
+    },
+    {
+      "key": "broj_gospodarstava_izravna_prodaja_prerada",
+      "label": "Broj Gospodarstava Izravna Prodaja Prerada",
+      "type": "number"
+    },
+    {
+      "key": "kolicina_izravno_prodano_preradjeno_kg",
+      "label": "Kolicina Izravno Prodano Preradjeno Kg",
+      "type": "number"
+    },
+    {
+      "key": "ukupna_kolicina_kg",
+      "label": "Ukupna Kolicina Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "BEREK",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 739985,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 739985
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "BJELOVAR",
+      "broj_isporucitelja": 46,
+      "kolicina_isporucenog_mlijeka_kg": 4553237,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4553237
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ČAZMA",
+      "broj_isporucitelja": 17,
+      "kolicina_isporucenog_mlijeka_kg": 10356547,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 10356547
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "DARUVAR",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 191573,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 235,
+      "ukupna_kolicina_kg": 191808
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "DEŽANOVAC",
+      "broj_isporucitelja": 47,
+      "kolicina_isporucenog_mlijeka_kg": 2297567,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 171060,
+      "ukupna_kolicina_kg": 2468627
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ĐULOVAC",
+      "broj_isporucitelja": 26,
+      "kolicina_isporucenog_mlijeka_kg": 1913639,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1913639
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "GAREŠNICA",
+      "broj_isporucitelja": 25,
+      "kolicina_isporucenog_mlijeka_kg": 1482196,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1482196
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "GRUBIŠNO POLJE",
+      "broj_isporucitelja": 48,
+      "kolicina_isporucenog_mlijeka_kg": 9314834,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 9314834
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "HERCEGOVAC",
+      "broj_isporucitelja": 23,
+      "kolicina_isporucenog_mlijeka_kg": 3078720,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3078720
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "IVANSKA",
+      "broj_isporucitelja": 41,
+      "kolicina_isporucenog_mlijeka_kg": 3483411,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3483411
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "KAPELA",
+      "broj_isporucitelja": 28,
+      "kolicina_isporucenog_mlijeka_kg": 1830363,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1830363
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "KONČANICA",
+      "broj_isporucitelja": 21,
+      "kolicina_isporucenog_mlijeka_kg": 810272,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 810272
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "NOVA RAČA",
+      "broj_isporucitelja": 59,
+      "kolicina_isporucenog_mlijeka_kg": 3056385,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3056385
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ROVIŠĆE",
+      "broj_isporucitelja": 30,
+      "kolicina_isporucenog_mlijeka_kg": 2328875,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 134457,
+      "ukupna_kolicina_kg": 2463332
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "SEVERIN",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 43220,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 43220
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "SIRAČ",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 192478,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 192478
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ŠANDROVAC",
+      "broj_isporucitelja": 23,
+      "kolicina_isporucenog_mlijeka_kg": 950576,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 950576
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ŠTEFANJE",
+      "broj_isporucitelja": 27,
+      "kolicina_isporucenog_mlijeka_kg": 2614650,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2614650
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "VELIKA PISANICA",
+      "broj_isporucitelja": 26,
+      "kolicina_isporucenog_mlijeka_kg": 1125525,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1125525
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "VELIKA TRNOVITICA",
+      "broj_isporucitelja": 22,
+      "kolicina_isporucenog_mlijeka_kg": 1187272,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1187272
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "VELIKI GRĐEVAC",
+      "broj_isporucitelja": 52,
+      "kolicina_isporucenog_mlijeka_kg": 2646911,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2646911
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "VELIKO TROJSTVO",
+      "broj_isporucitelja": 16,
+      "kolicina_isporucenog_mlijeka_kg": 476297,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 32076,
+      "ukupna_kolicina_kg": 508373
+    },
+    {
+      "zupanija": "BJELOVARSKO-BILOGORSKA",
+      "opcina_grad": "ZRINSKI TOPOLOVAC",
+      "broj_isporucitelja": 15,
+      "kolicina_isporucenog_mlijeka_kg": 1218811,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1218811
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "CERNIK",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 285689,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 24659,
+      "ukupna_kolicina_kg": 310348
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "DONJI ANDRIJEVCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 57083,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 57083
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "GARČIN",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 29947,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 29947
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "GORNJI BOGIĆEVCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 22705,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 22705
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "GUNDINCI",
+      "broj_isporucitelja": 23,
+      "kolicina_isporucenog_mlijeka_kg": 3136472,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3136472
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "KLAKAR",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 181111,
+      "broj_gospodarstava_izravna_prodaja_prerada": 6,
+      "kolicina_izravno_prodano_preradjeno_kg": 102018,
+      "ukupna_kolicina_kg": 283129
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "NOVA GRADIŠKA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 129321,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 129321
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "OPRISAVCI",
+      "broj_isporucitelja": 18,
+      "kolicina_isporucenog_mlijeka_kg": 885674,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 885674
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "ORIOVAC",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 105896,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 23800,
+      "ukupna_kolicina_kg": 129696
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "SIBINJ",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 5326,
+      "ukupna_kolicina_kg": 5326
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "SIKIREVCI",
+      "broj_isporucitelja": 24,
+      "kolicina_isporucenog_mlijeka_kg": 1715022,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1715022
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "SLAVONSKI ŠAMAC",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 409955,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 409955
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "STARA GRADIŠKA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 92119,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 92119
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "STARO PETROVO SELO",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 1063987,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 158340,
+      "ukupna_kolicina_kg": 1222327
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "VELIKA KOPANICA",
+      "broj_isporucitelja": 14,
+      "kolicina_isporucenog_mlijeka_kg": 2297109,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2297109
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "VRBJE",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 81164,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 81164
+    },
+    {
+      "zupanija": "BRODSKO-POSAVSKA",
+      "opcina_grad": "VRPOLJE",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 456436,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 456436
+    },
+    {
+      "zupanija": "GRAD ZAGREB",
+      "opcina_grad": "GRAD ZAGREB",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 1251851,
+      "broj_gospodarstava_izravna_prodaja_prerada": 24,
+      "kolicina_izravno_prodano_preradjeno_kg": 636968,
+      "ukupna_kolicina_kg": 1888819
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "BRTONIGLA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 180782,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 180782
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "BUJE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 90901,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 90901
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "BUZET",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 16655,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 203629,
+      "ukupna_kolicina_kg": 220284
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "CEROVLJE",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 802375,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 802375
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "GROŽNJAN",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 86829,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 86829
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "KRŠAN",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 2485224,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 499888,
+      "ukupna_kolicina_kg": 2985112
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "LUPOGLAV",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 70572,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 398222,
+      "ukupna_kolicina_kg": 468794
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "MARČANA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 60564,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 60564
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "NOVIGRAD",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 37780,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 37780
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "PAZIN",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 232796,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 485260,
+      "ukupna_kolicina_kg": 718056
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "PULA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 885760,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 246479,
+      "ukupna_kolicina_kg": 1132239
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "VODNJAN",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 278891,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 278891
+    },
+    {
+      "zupanija": "ISTARSKA",
+      "opcina_grad": "ŽMINJ",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 58458,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 67228,
+      "ukupna_kolicina_kg": 125686
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "BARILOVIĆI",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 539492,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 539492
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "CETINGRAD",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 846157,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 846157
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "DRAGANIĆ",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 428243,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 428243
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "DUGA RESA",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 489204,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 489204
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "JOSIPDOL",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 62123,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 155008,
+      "ukupna_kolicina_kg": 217131
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "KARLOVAC",
+      "broj_isporucitelja": 22,
+      "kolicina_isporucenog_mlijeka_kg": 1189777,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 61176,
+      "ukupna_kolicina_kg": 1250953
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "KRNJAK",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 791336,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 57853,
+      "ukupna_kolicina_kg": 849189
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "LASINJA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 279947,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 20968,
+      "ukupna_kolicina_kg": 300915
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "NETRETIĆ",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 525542,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 525542
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "OGULIN",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 393507,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 30338,
+      "ukupna_kolicina_kg": 423845
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "OZALJ",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 585903,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 8040,
+      "ukupna_kolicina_kg": 593943
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "RAKOVICA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 6759650,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 135968,
+      "ukupna_kolicina_kg": 6895618
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "RIBNIK",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 1399,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1399
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "SLUNJ",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 923458,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 923458
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "VOJNIĆ",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 631260,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 631260
+    },
+    {
+      "zupanija": "KARLOVAČKA",
+      "opcina_grad": "ŽAKANJE",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 175111,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 175111
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "DRNJE",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 953131,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 953131
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "ĐELEKOVEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 194228,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 194228
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "ĐURĐEVAC",
+      "broj_isporucitelja": 12,
+      "kolicina_isporucenog_mlijeka_kg": 483730,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 33751,
+      "ukupna_kolicina_kg": 517481
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "FERDINANDOVAC",
+      "broj_isporucitelja": 38,
+      "kolicina_isporucenog_mlijeka_kg": 2728757,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 419418,
+      "ukupna_kolicina_kg": 3148175
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "GOLA",
+      "broj_isporucitelja": 110,
+      "kolicina_isporucenog_mlijeka_kg": 6628894,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 26978,
+      "ukupna_kolicina_kg": 6655872
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "GORNJA RIJEKA",
+      "broj_isporucitelja": 12,
+      "kolicina_isporucenog_mlijeka_kg": 500113,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 51745,
+      "ukupna_kolicina_kg": 551858
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "HLEBINE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 8877,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 8877
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KALINOVAC",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 245536,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 245536
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KALNIK",
+      "broj_isporucitelja": 26,
+      "kolicina_isporucenog_mlijeka_kg": 1156571,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 39192,
+      "ukupna_kolicina_kg": 1195763
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KLOŠTAR PODRAVSKI",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 821834,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 821834
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KOPRIVNICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 885752,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 8355,
+      "ukupna_kolicina_kg": 894107
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KOPRIVNIČKI BREGI",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 392631,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 25235,
+      "ukupna_kolicina_kg": 417866
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KOPRIVNIČKI IVANEC",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 613828,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 613828
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "KRIŽEVCI",
+      "broj_isporucitelja": 134,
+      "kolicina_isporucenog_mlijeka_kg": 5819778,
+      "broj_gospodarstava_izravna_prodaja_prerada": 27,
+      "kolicina_izravno_prodano_preradjeno_kg": 681864,
+      "ukupna_kolicina_kg": 6501642
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "MOLVE",
+      "broj_isporucitelja": 35,
+      "kolicina_isporucenog_mlijeka_kg": 2868006,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2868006
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "NOVIGRAD PODRAVSKI",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 124458,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 124458
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "NOVO VIRJE",
+      "broj_isporucitelja": 48,
+      "kolicina_isporucenog_mlijeka_kg": 2469528,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2469528
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "PETERANEC",
+      "broj_isporucitelja": 20,
+      "kolicina_isporucenog_mlijeka_kg": 1113662,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1113662
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "PODRAVSKE SESVETE",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 492599,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 492599
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "RASINJA",
+      "broj_isporucitelja": 29,
+      "kolicina_isporucenog_mlijeka_kg": 3949171,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3949171
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "SOKOLOVAC",
+      "broj_isporucitelja": 29,
+      "kolicina_isporucenog_mlijeka_kg": 2150629,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2150629
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "SVETI IVAN ŽABNO",
+      "broj_isporucitelja": 82,
+      "kolicina_isporucenog_mlijeka_kg": 6456136,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 68901,
+      "ukupna_kolicina_kg": 6525037
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "SVETI PETAR OREHOVEC",
+      "broj_isporucitelja": 125,
+      "kolicina_isporucenog_mlijeka_kg": 4598733,
+      "broj_gospodarstava_izravna_prodaja_prerada": 49,
+      "kolicina_izravno_prodano_preradjeno_kg": 1480294,
+      "ukupna_kolicina_kg": 6079027
+    },
+    {
+      "zupanija": "KOPRIVNIČKO-KRIŽEVAČKA",
+      "opcina_grad": "VIRJE",
+      "broj_isporucitelja": 30,
+      "kolicina_isporucenog_mlijeka_kg": 939902,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 53612,
+      "ukupna_kolicina_kg": 993514
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "BEDEKOVČINA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 35085,
+      "ukupna_kolicina_kg": 35085
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "BUDINŠČINA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 208415,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 208415
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "DESINIĆ",
+      "broj_isporucitelja": 19,
+      "kolicina_isporucenog_mlijeka_kg": 845919,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 161209,
+      "ukupna_kolicina_kg": 1007128
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "GORNJA STUBICA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 891011,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 35350,
+      "ukupna_kolicina_kg": 926361
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "HRAŠĆINA",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 270331,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 270331
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "HUM NA SUTLI",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 229829,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 229829
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KLANJEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 13597,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 13597
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KONJŠČINA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 36158,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 36158
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KRALJEVEC NA SUTLI",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 140838,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 140838
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KRAPINA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 249310,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 11204,
+      "ukupna_kolicina_kg": 260514
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KRAPINSKE TOPLICE",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 30372,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 69725,
+      "ukupna_kolicina_kg": 100097
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "KUMROVEC",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 94913,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 94913
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "LOBOR",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 542962,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 542962
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "MAČE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 14899,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 14899
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "MARIJA BISTRICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 186010,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 186010
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "MIHOVLJAN",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 24400,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 52187,
+      "ukupna_kolicina_kg": 76587
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "OROSLAVJE",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 5946,
+      "ukupna_kolicina_kg": 5946
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "PETROVSKO",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 4218,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4218
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "PREGRADA",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 31029,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 31029
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "RADOBOJ",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 6699,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 6699
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "SVETI KRIŽ ZAČRETJE",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 6416,
+      "broj_gospodarstava_izravna_prodaja_prerada": 5,
+      "kolicina_izravno_prodano_preradjeno_kg": 218439,
+      "ukupna_kolicina_kg": 224855
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "TUHELJ",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 32253,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 32253
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "VELIKO TRGOVIŠĆE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 12389,
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 292025,
+      "ukupna_kolicina_kg": 304414
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "ZABOK",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 23490,
+      "ukupna_kolicina_kg": 23490
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "ZAGORSKA SELA",
+      "broj_isporucitelja": 16,
+      "kolicina_isporucenog_mlijeka_kg": 819018,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 3705,
+      "ukupna_kolicina_kg": 822723
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "ZLATAR",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 1023932,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 59718,
+      "ukupna_kolicina_kg": 1083650
+    },
+    {
+      "zupanija": "KRAPINSKO-ZAGORSKA",
+      "opcina_grad": "ZLATAR-BISTRICA",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 100353,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 100353
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "BRINJE",
+      "broj_isporucitelja": 57,
+      "kolicina_isporucenog_mlijeka_kg": 521592,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 521592
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "GOSPIĆ",
+      "broj_isporucitelja": 33,
+      "kolicina_isporucenog_mlijeka_kg": 465321,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 195277,
+      "ukupna_kolicina_kg": 660598
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "KARLOBAG",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 153917,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 165919,
+      "ukupna_kolicina_kg": 319836
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "OTOČAC",
+      "broj_isporucitelja": 42,
+      "kolicina_isporucenog_mlijeka_kg": 1103525,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1103525
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "PERUŠIĆ",
+      "broj_isporucitelja": 11,
+      "kolicina_isporucenog_mlijeka_kg": 158014,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 158014
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "SENJ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 57945,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 79726,
+      "ukupna_kolicina_kg": 137671
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "UDBINA",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 115773,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 5867,
+      "ukupna_kolicina_kg": 121640
+    },
+    {
+      "zupanija": "LIČKO-SENJSKA",
+      "opcina_grad": "VRHOVINE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 2332,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2332
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "BELICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 178279,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 170390,
+      "ukupna_kolicina_kg": 348669
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "ČAKOVEC",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 1367006,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1367006
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "DOMAŠINEC",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 665966,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 4236,
+      "ukupna_kolicina_kg": 670202
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "DONJI KRALJEVEC",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 364355,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 364355
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "DONJI VIDOVEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 32187,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 32187
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "GORNJI MIHALJEVEC",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 553044,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 9370,
+      "ukupna_kolicina_kg": 562414
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "MALA SUBOTICA",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 314596,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 314596
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "NEDELIŠĆE",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 985408,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 32025,
+      "ukupna_kolicina_kg": 1017433
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "OREHOVICA",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 429938,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 429938
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "PODTUREN",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 1908621,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1908621
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "PRELOG",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 498936,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 34441,
+      "ukupna_kolicina_kg": 533377
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "SELNICA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 527240,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 527240
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "SVETA MARIJA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 14940,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 14940
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "SVETI JURAJ NA BREGU",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 456961,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 456961
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "SVETI MARTIN NA MURI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 43658,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 43658
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "ŠENKOVEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 68782,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 68782
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "ŠTRIGOVA",
+      "broj_isporucitelja": 22,
+      "kolicina_isporucenog_mlijeka_kg": 1377332,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1377332
+    },
+    {
+      "zupanija": "MEĐIMURSKA",
+      "opcina_grad": "VRATIŠINEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 312601,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 312601
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ANTUNOVAC",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 7776034,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 7776034
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "BELIŠĆE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 51910,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 51910
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "BIZOVAC",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 2297794,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2297794
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ČEMINAC",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 177906,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 177906
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ČEPIN",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 275376,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 111763,
+      "ukupna_kolicina_kg": 387139
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "DARDA",
+      "broj_isporucitelja": 20,
+      "kolicina_isporucenog_mlijeka_kg": 36580268,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 36580268
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "DONJI MIHOLJAC",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 4734477,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4734477
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "DRAŽ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 719470,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 128620,
+      "ukupna_kolicina_kg": 848090
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "DRENJE",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 2642642,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2642642
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ĐAKOVO",
+      "broj_isporucitelja": 27,
+      "kolicina_isporucenog_mlijeka_kg": 12280672,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 10795,
+      "ukupna_kolicina_kg": 12291467
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ĐURĐENOVAC",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 180637,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 180637
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ERDUT",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 233608,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 233608
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "FERIČANCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 4796601,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4796601
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "GORJANI",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 502035,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 502035
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "JAGODNJAK",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 397320,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 397320
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "KNEŽEVI VINOGRADI",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 111892,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 111892
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "KOŠKA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 12308713,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 12308713
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "LEVANJSKA VAROŠ",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 256854,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 256854
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "MAGADENOVAC",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 23054,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 23054
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "MARIJANCI",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 4593345,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4593345
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "NAŠICE",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 45565,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 48700,
+      "ukupna_kolicina_kg": 94265
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "OSIJEK",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 7788052,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 7788052
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "PETLOVAC",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 404246,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 404246
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "PODGORAČ",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 94714,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 4911,
+      "ukupna_kolicina_kg": 99625
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "PODRAVSKA MOSLAVINA",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 142203,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 142203
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "POPOVAC",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 237655,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 237655
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "PUNITOVCI",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 4723644,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 4723644
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "SATNICA ĐAKOVAČKA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 115747,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 115747
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "SEMELJCI",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 17048407,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 17048407
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "ŠODOLOVCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 10690,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 156096,
+      "ukupna_kolicina_kg": 166786
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "TRNAVA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 228229,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 228229
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "VALPOVO",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 1283168,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1283168
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "VILJEVO",
+      "broj_isporucitelja": 14,
+      "kolicina_isporucenog_mlijeka_kg": 3649563,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3649563
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "VIŠKOVCI",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 1837404,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1837404
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "VLADISLAVCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 355896,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 355896
+    },
+    {
+      "zupanija": "OSJEČKO-BARANJSKA",
+      "opcina_grad": "VUKA",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 1467054,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1467054
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "BRESTOVAC",
+      "broj_isporucitelja": 11,
+      "kolicina_isporucenog_mlijeka_kg": 829620,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 829620
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "ČAGLIN",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 640883,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 640883
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "JAKŠIĆ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 450260,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 450260
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "KAPTOL",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 687939,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 687939
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "KUTJEVO",
+      "broj_isporucitelja": 14,
+      "kolicina_isporucenog_mlijeka_kg": 1457932,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 134292,
+      "ukupna_kolicina_kg": 1592224
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "LIPIK",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 239789,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 239789
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "PAKRAC",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 231264,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 231264
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "PLETERNICA",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 779643,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 779643
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "POŽEGA",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 324044,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 324044
+    },
+    {
+      "zupanija": "POŽEŠKO-SLAVONSKA",
+      "opcina_grad": "VELIKA",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 423948,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 70090,
+      "ukupna_kolicina_kg": 494038
+    },
+    {
+      "zupanija": "PRIMORSKO-GORANSKA",
+      "opcina_grad": "ČABAR",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 95588,
+      "ukupna_kolicina_kg": 95588
+    },
+    {
+      "zupanija": "PRIMORSKO-GORANSKA",
+      "opcina_grad": "MRKOPALJ",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 162538,
+      "ukupna_kolicina_kg": 162538
+    },
+    {
+      "zupanija": "PRIMORSKO-GORANSKA",
+      "opcina_grad": "VRBOVSKO",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 104080,
+      "ukupna_kolicina_kg": 104080
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "DVOR",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 63580,
+      "ukupna_kolicina_kg": 63580
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "GLINA",
+      "broj_isporucitelja": 14,
+      "kolicina_isporucenog_mlijeka_kg": 804858,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 33460,
+      "ukupna_kolicina_kg": 838318
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "GVOZD",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 636975,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 636975
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "HRVATSKA DUBICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 149343,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 97523,
+      "ukupna_kolicina_kg": 246866
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "HRVATSKA KOSTAJNICA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 14229,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 14229
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "JASENOVAC",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 17980,
+      "ukupna_kolicina_kg": 17980
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "KUTINA",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 1314722,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1314722
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "LEKENIK",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 36934,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 21671,
+      "ukupna_kolicina_kg": 58605
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "LIPOVLJANI",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 959499,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 959499
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "MAJUR",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 77151,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 5600,
+      "ukupna_kolicina_kg": 82751
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "MARTINSKA VES",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 381705,
+      "broj_gospodarstava_izravna_prodaja_prerada": 8,
+      "kolicina_izravno_prodano_preradjeno_kg": 198795,
+      "ukupna_kolicina_kg": 580500
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "NOVSKA",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 573384,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 573384
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "PETRINJA",
+      "broj_isporucitelja": 38,
+      "kolicina_isporucenog_mlijeka_kg": 1768106,
+      "broj_gospodarstava_izravna_prodaja_prerada": 12,
+      "kolicina_izravno_prodano_preradjeno_kg": 408940,
+      "ukupna_kolicina_kg": 2177046
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "POPOVAČA",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 579147,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 579147
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "SISAK",
+      "broj_isporucitelja": 22,
+      "kolicina_isporucenog_mlijeka_kg": 1152777,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 152540,
+      "ukupna_kolicina_kg": 1305317
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "SUNJA",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 528632,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 48587,
+      "ukupna_kolicina_kg": 577219
+    },
+    {
+      "zupanija": "SISAČKO-MOSLAVAČKA",
+      "opcina_grad": "VELIKA LUDINA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 342515,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 342515
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "HRVACE",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 18236,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 18236
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "KLIS",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 173456,
+      "ukupna_kolicina_kg": 173456
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "LOKVIČIĆI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 24737,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 24737
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "LOVREĆ",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 109278,
+      "ukupna_kolicina_kg": 109278
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "OTOK",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 152625,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 39035,
+      "ukupna_kolicina_kg": 191660
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "SINJ",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 492596,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 41480,
+      "ukupna_kolicina_kg": 534076
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "TRILJ",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 31613,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 49241,
+      "ukupna_kolicina_kg": 80854
+    },
+    {
+      "zupanija": "SPLITSKO-DALMATINSKA",
+      "opcina_grad": "VRLIKA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 71620,
+      "ukupna_kolicina_kg": 71620
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "BISKUPIJA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 2441,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2441
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "DRNIŠ",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 174419,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 174419
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "ERVENIK",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 35771,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 35771
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "PROMINA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 104752,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 104752
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "RUŽIĆ",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 84000,
+      "ukupna_kolicina_kg": 84000
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "ŠIBENIK",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 36000,
+      "ukupna_kolicina_kg": 36000
+    },
+    {
+      "zupanija": "ŠIBENSKO-KNINSKA",
+      "opcina_grad": "VODICE",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 27500,
+      "ukupna_kolicina_kg": 27500
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "BEDNJA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 124174,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 4950,
+      "ukupna_kolicina_kg": 129124
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "BERETINEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 23300,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 23300
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "BREZNICA",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 243873,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 243873
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "BREZNIČKI HUM",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 131035,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 131035
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "CESTICA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 580748,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 580748
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "DONJA VOĆA",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 205412,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 54865,
+      "ukupna_kolicina_kg": 260277
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "DONJI MARTIJANEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 67697,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 67697
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "JALŽABET",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 689834,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 689834
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "LEPOGLAVA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 62092,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 62092
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "LUDBREG",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 64502,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 64502
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "MALI BUKOVEC",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 68376,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 11730,
+      "ukupna_kolicina_kg": 80106
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "MARUŠEVEC",
+      "broj_isporucitelja": 12,
+      "kolicina_isporucenog_mlijeka_kg": 743052,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 22800,
+      "ukupna_kolicina_kg": 765852
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "NOVI MAROF",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 107039,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 107039
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "PETRIJANEC",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 900431,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 45396,
+      "ukupna_kolicina_kg": 945827
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "SVETI ĐURĐ",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 356136,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 13437,
+      "ukupna_kolicina_kg": 369573
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "SVETI ILIJA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 2831,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 655,
+      "ukupna_kolicina_kg": 3486
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "VARAŽDINSKE TOPLICE",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 108090,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 108090
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "VIDOVEC",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 10498,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 42740,
+      "ukupna_kolicina_kg": 53238
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "VINICA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 77598,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 77598
+    },
+    {
+      "zupanija": "VARAŽDINSKA",
+      "opcina_grad": "VISOKO",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 174374,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 123218,
+      "ukupna_kolicina_kg": 297592
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "CRNAC",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 101309,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 101309
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "ČAČINCI",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 252476,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 252476
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "ČAĐAVICA",
+      "broj_isporucitelja": 11,
+      "kolicina_isporucenog_mlijeka_kg": 766113,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 766113
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "GRADINA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 1086195,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1086195
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "LUKAČ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 1217877,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 32934,
+      "ukupna_kolicina_kg": 1250811
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "MIKLEUŠ",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 90417,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 90417
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "ORAHOVICA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 189050,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 189050
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "PITOMAČA",
+      "broj_isporucitelja": 16,
+      "kolicina_isporucenog_mlijeka_kg": 1480298,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 49735,
+      "ukupna_kolicina_kg": 1530033
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "SOPJE",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 536066,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 536066
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "SUHOPOLJE",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 409405,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 409405
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "ŠPIŠIĆ BUKOVICA",
+      "broj_isporucitelja": 11,
+      "kolicina_isporucenog_mlijeka_kg": 1221076,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 2870,
+      "ukupna_kolicina_kg": 1223946
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "VIROVITICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 540786,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 15954,
+      "ukupna_kolicina_kg": 556740
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "VOĆIN",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 174297,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 174297
+    },
+    {
+      "zupanija": "VIROVITIČKO-PODRAVSKA",
+      "opcina_grad": "ZDENCI",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 109053,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 109053
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "BABINA GREDA",
+      "broj_isporucitelja": 40,
+      "kolicina_isporucenog_mlijeka_kg": 2460726,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 6809,
+      "ukupna_kolicina_kg": 2467535
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "BOGDANOVCI",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 69464,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 69464
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "BOROVO",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 124001,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 124001
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "BOŠNJACI",
+      "broj_isporucitelja": 9,
+      "kolicina_isporucenog_mlijeka_kg": 569758,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 569758
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "CERNA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 980866,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 980866
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "DRENOVCI",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 514943,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 598180,
+      "ukupna_kolicina_kg": 1113123
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "GRADIŠTE",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 31931,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 31931
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "GUNJA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 36604,
+      "ukupna_kolicina_kg": 36604
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "ILOK",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 413929,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 413929
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "IVANKOVO",
+      "broj_isporucitelja": 7,
+      "kolicina_isporucenog_mlijeka_kg": 22038931,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 22038931
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "LOVAS",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 3110545,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3110545
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "MARKUŠICA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 406923,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 24215,
+      "ukupna_kolicina_kg": 431138
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "NEGOSLAVCI",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 2539331,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2539331
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "NIJEMCI",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 291293,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 37835,
+      "ukupna_kolicina_kg": 329128
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "NUŠTAR",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 44211,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 44211
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "OTOK",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 37087,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 37087
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "PRIVLAKA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 12959,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 51185,
+      "ukupna_kolicina_kg": 64144
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "STARI MIKANOVCI",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 204211,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 204211
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "ŠTITAR",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 71625,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 14604,
+      "ukupna_kolicina_kg": 86229
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "TOMPOJEVCI",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 789593,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 789593
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "TORDINCI",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 1546571,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1546571
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "TRPINJA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 218779,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 63862,
+      "ukupna_kolicina_kg": 282641
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "VINKOVCI",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 171075,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 171075
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "VRBANJA",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 372730,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 372730
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "VUKOVAR",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 9416558,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 9416558
+    },
+    {
+      "zupanija": "VUKOVARSKO-SRIJEMSKA",
+      "opcina_grad": "ŽUPANJA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 47113,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 47113
+    },
+    {
+      "zupanija": "ZADARSKA",
+      "opcina_grad": "BIOGRAD NA MORU",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 1828366,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1828366
+    },
+    {
+      "zupanija": "ZADARSKA",
+      "opcina_grad": "GRAČAC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 696,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 696
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "BEDENICA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 91478,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 27629,
+      "ukupna_kolicina_kg": 119107
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "BRCKOVLJANI",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 264796,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 85970,
+      "ukupna_kolicina_kg": 350766
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "BRDOVEC",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 19971,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 502454,
+      "ukupna_kolicina_kg": 522425
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "DUBRAVA",
+      "broj_isporucitelja": 18,
+      "kolicina_isporucenog_mlijeka_kg": 3019961,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 3019961
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "DUBRAVICA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 185084,
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 216101,
+      "ukupna_kolicina_kg": 401185
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "DUGO SELO",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 95968,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 95968
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "FARKAŠEVAC",
+      "broj_isporucitelja": 17,
+      "kolicina_isporucenog_mlijeka_kg": 2188010,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 2188010
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "GRADEC",
+      "broj_isporucitelja": 10,
+      "kolicina_isporucenog_mlijeka_kg": 351873,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 57980,
+      "ukupna_kolicina_kg": 409853
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "IVANIĆ-GRAD",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 167470,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 167470
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "JAKOVLJE",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 106000,
+      "ukupna_kolicina_kg": 106000
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "JASTREBARSKO",
+      "broj_isporucitelja": 3,
+      "kolicina_isporucenog_mlijeka_kg": 183911,
+      "broj_gospodarstava_izravna_prodaja_prerada": 6,
+      "kolicina_izravno_prodano_preradjeno_kg": 127311,
+      "ukupna_kolicina_kg": 311222
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "KLINČA SELA",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 622343,
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 80861,
+      "ukupna_kolicina_kg": 703204
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "KLOŠTAR IVANIĆ",
+      "broj_isporucitelja": 6,
+      "kolicina_isporucenog_mlijeka_kg": 713191,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 10500,
+      "ukupna_kolicina_kg": 723691
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "KRAŠIĆ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 174399,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 89420,
+      "ukupna_kolicina_kg": 263819
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "KRAVARSKO",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 30640,
+      "ukupna_kolicina_kg": 30640
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "KRIŽ",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 1682289,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 1682289
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "LUKA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 3,
+      "kolicina_izravno_prodano_preradjeno_kg": 473230,
+      "ukupna_kolicina_kg": 473230
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "MARIJA GORICA",
+      "broj_isporucitelja": 2,
+      "kolicina_isporucenog_mlijeka_kg": 87354,
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 187170,
+      "ukupna_kolicina_kg": 274524
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "ORLE",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 106883,
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 87965,
+      "ukupna_kolicina_kg": 194848
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "PISAROVINA",
+      "broj_isporucitelja": 13,
+      "kolicina_isporucenog_mlijeka_kg": 784539,
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 80959,
+      "ukupna_kolicina_kg": 865498
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "POKUPSKO",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 30419,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 89920,
+      "ukupna_kolicina_kg": 120339
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "PRESEKA",
+      "broj_isporucitelja": 8,
+      "kolicina_isporucenog_mlijeka_kg": 377801,
+      "broj_gospodarstava_izravna_prodaja_prerada": "",
+      "kolicina_izravno_prodano_preradjeno_kg": "",
+      "ukupna_kolicina_kg": 377801
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "PUŠĆA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 29610,
+      "ukupna_kolicina_kg": 29610
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "RAKOVEC",
+      "broj_isporucitelja": 5,
+      "kolicina_isporucenog_mlijeka_kg": 265288,
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 106628,
+      "ukupna_kolicina_kg": 371916
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "RUGVICA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 57606,
+      "ukupna_kolicina_kg": 57606
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "SAMOBOR",
+      "broj_isporucitelja": 1,
+      "kolicina_isporucenog_mlijeka_kg": 146579,
+      "broj_gospodarstava_izravna_prodaja_prerada": 2,
+      "kolicina_izravno_prodano_preradjeno_kg": 164080,
+      "ukupna_kolicina_kg": 310659
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "STUPNIK",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 59590,
+      "ukupna_kolicina_kg": 59590
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "SVETA NEDJELJA",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 1,
+      "kolicina_izravno_prodano_preradjeno_kg": 37040,
+      "ukupna_kolicina_kg": 37040
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "SVETI IVAN ZELINA",
+      "broj_isporucitelja": 27,
+      "kolicina_isporucenog_mlijeka_kg": 1870265,
+      "broj_gospodarstava_izravna_prodaja_prerada": 14,
+      "kolicina_izravno_prodano_preradjeno_kg": 323425,
+      "ukupna_kolicina_kg": 2193690
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "VELIKA GORICA",
+      "broj_isporucitelja": 4,
+      "kolicina_isporucenog_mlijeka_kg": 169677,
+      "broj_gospodarstava_izravna_prodaja_prerada": 5,
+      "kolicina_izravno_prodano_preradjeno_kg": 145736,
+      "ukupna_kolicina_kg": 315413
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "VRBOVEC",
+      "broj_isporucitelja": 31,
+      "kolicina_isporucenog_mlijeka_kg": 2261170,
+      "broj_gospodarstava_izravna_prodaja_prerada": 7,
+      "kolicina_izravno_prodano_preradjeno_kg": 185167,
+      "ukupna_kolicina_kg": 2446337
+    },
+    {
+      "zupanija": "ZAGREBAČKA",
+      "opcina_grad": "ZAPREŠIĆ",
+      "broj_isporucitelja": "",
+      "kolicina_isporucenog_mlijeka_kg": "",
+      "broj_gospodarstava_izravna_prodaja_prerada": 4,
+      "kolicina_izravno_prodano_preradjeno_kg": 55058,
+      "ukupna_kolicina_kg": 55058
+    }
+  ],
+  "meta": {
+    "title": "Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.) - Free Download",
+    "description": "Broj isporučitelja i količine isporučenog, izravno prodanog i na gospodarstvu prerađenog kravljeg mlijeka po općinama i gradovima Republike Hrvatske tijekom 2023. godine (JRDŽ). Contains 322 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.) | ListBase",
+    "seo_description": "Download Količina kravljeg mlijeka po općinama i gradovima u Hrvatskoj (2023.) — 322 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 322 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.hr/ckan/dataset/brojno-stanje-domacih-zivotinja-i-kolicine-proizvedenog-mlijeka"
+    ]
+  }
+}
