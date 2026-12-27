@@ -1,0 +1,3514 @@
+{
+  "id": "hr-elektronicke-publikacije",
+  "name": "Upisnik pružatelja elektroničkih publikacija u Hrvatskoj",
+  "title": "Upisnik pružatelja elektroničkih publikacija u Hrvatskoj",
+  "description": "Elektroničke publikacije upisane u Upisnik pružatelja medijskih usluga Agencije za elektroničke medije, s nazivom pružatelja, mrežnom stranicom i statusom neprofitnosti.",
+  "category": "tech",
+  "source": "https://data.gov.hr/ckan/dataset/upisnik-pruzatelja-elektronickih-publikacija",
+  "source_url": "https://data.gov.hr/ckan/dataset/upisnik-pruzatelja-elektronickih-publikacija",
+  "updated": "2026-12",
+  "record_count": 578,
+  "columns": [
+    {
+      "key": "publication",
+      "label": "Publication",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "type": "string"
+    },
+    {
+      "key": "nonprofit_status",
+      "label": "Nonprofit Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "publication": "Bitno.net",
+      "publisher": "Centar za cjeloviti razvoj",
+      "website": "https://bitno.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "CroL - LGBT News portal",
+      "publisher": "CroL - Udruga za medijski aktivizam",
+      "website": "www.crol.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Forum.tm",
+      "publisher": "Dom kulture Zagreb",
+      "website": "www.forum.tm",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Infovodice.com",
+      "publisher": "HORSE\" Vodice vl. Petar Grgurev",
+      "website": "www.infovodice.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "5portal.hr",
+      "publisher": "I.A. MEDIA\" OBRT ZA PROMIDŽBU I OGLAŠAVANJE, VLASNIK IVANA AHMIČEVIĆ",
+      "website": "https://5portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kronike Velike Gorice",
+      "publisher": "MEDIAM\" VIDEO PRODUKCIJA, VL. MARIO ŽILEC, GRADIĆI, DALMATINSKA 7",
+      "website": "www.kronikevg.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SINJSKA RERA",
+      "publisher": "Sinjski vitezovi\" - Rera",
+      "website": "https://sinjskarera.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "vigilare.info",
+      "publisher": "VIGILARE\", UDRUGA ZA PROMICANJE SUDJELOVANJA GRAĐANA U CIVILNIM I POLITIČKIM SEKTORIMA DRUŠTVA I OČUVANJE DOSTOJANSTVA I PRAVA POJEDINCA, OBITELJI I",
+      "website": "https://vigilare.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "01Portal",
+      "publisher": "01Portal j.d.o.o.",
+      "website": "www.01portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "044Portal",
+      "publisher": "01Portal j.d.o.o.",
+      "website": "www.044portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Buro.Croatia",
+      "publisher": "247 STUDIO d.o.o.",
+      "website": "www.buro247.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "24sata.hr",
+      "publisher": "24sata d.o.o.",
+      "website": "www.24sata.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Express.hr",
+      "publisher": "24sata d.o.o.",
+      "website": "www.express.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "www.33515.net",
+      "publisher": "33515",
+      "website": "https://33515.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Cosmopolitan",
+      "publisher": "Adria Media Zagreb d.o.o. u stečaju",
+      "website": "www.cosmopolitan.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "After5",
+      "publisher": "AFTER 5 d.o.o. za savjetovanje",
+      "website": "www.after5.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kronika Požeško-slavonska, internet izdanje tjednika",
+      "publisher": "AGENCIJA \"KRUNA\", vl. Kruna Protić",
+      "website": "www.pozeska-kronika.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Agroklub.com - Poljoprivredni portal",
+      "publisher": "Agroklub d.o.o.",
+      "website": "www.agroklub.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "VGradu",
+      "publisher": "Alter-Media d.o.o.",
+      "website": "https://vgradu.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sinj news",
+      "publisher": "ANGELUS KOMUNIKACIJE, obrt za usluge, vl. Marija Knežević Gusić",
+      "website": "https://sinj-news.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Antena Zadar",
+      "publisher": "Antenna d.o.o.",
+      "website": "www.antenazadar.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Arhivanalitika - ekonomski lab",
+      "publisher": "Arhivanalitika d.o.o.",
+      "website": "www.arhivanalitika.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "NovaGradiška.EU",
+      "publisher": "ARIES MEDIA, vl. Dejan Ivanković",
+      "website": "https://novagradiska.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Basketball.hr",
+      "publisher": "Arileo, obrt za javno informiranje i marketing, vl. Branko Tabak",
+      "website": "https://basketball.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Istra Terra Magica",
+      "publisher": "ARTICOLO, obrt za internetski portal, vl. Tanja Kocijančić",
+      "website": "www.istriaterramagica.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Miholjština.info",
+      "publisher": "AUVID d.o.o.",
+      "website": "www.miholjstina.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ja Trgovac",
+      "publisher": "B2B Global d.o.o.",
+      "website": "www.jatrgovac.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radnička prava",
+      "publisher": "Baza za radničku inicijativu i demokratizaciju",
+      "website": "http://radnickaprava.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal BBZ INFO",
+      "publisher": "BBZ INFO j.d.o.o.",
+      "website": "https://bbzinfo.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "LifeBuzz.hr",
+      "publisher": "Berlinka, vl Edita Misirić Vrkljan",
+      "website": "https://lifebuzz.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagreb moj grad",
+      "publisher": "Bibra izdavaštvo d.o.o.",
+      "website": "www.zagrebmojgrad.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Bjelovarac.hr",
+      "publisher": "Bioviro d.o.o.",
+      "website": "https://bjelovarac.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Regionalni internetski portal Bjelovar.live",
+      "publisher": "BJELOVAR LIVE d.o.o.",
+      "website": "www.bjelovar.live",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Bjelovar.info",
+      "publisher": "BJELOVAR-INFO MEDIJ, vl. Branka Sobodić",
+      "website": "www.bjelovar.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "034portal.hr",
+      "publisher": "BlackRock j.d.o.o.",
+      "website": "https://www.034portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Boje zemlje",
+      "publisher": "Boje zemlje, obrt za proizvodnju multimedijskog sadržaja, vl. Kristina Macuka",
+      "website": "www.bojezemlje.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Stijena.info",
+      "publisher": "BOLJE MOŽEMO",
+      "website": "https://stijena.info/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "bonton",
+      "publisher": "Bonton Media",
+      "website": "https://bonton.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sportokracija",
+      "publisher": "BORMIO, vl. BORIS MIOČIĆ",
+      "website": "https://sportokracija.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "TCN Total Croatia News",
+      "publisher": "Bradbury d.o.o.",
+      "website": "www.total-croatia-news.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal - Veterani",
+      "publisher": "Braniteljska zadruga Osječki veterani",
+      "website": "https://portal-veterani.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "poslovniFM",
+      "publisher": "BREND FORUM, obrt za medijsku komunikaciju i internet portale, vl. Darko Buković",
+      "website": "www.poslovnifm.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mixmag Adria",
+      "publisher": "BSMP d.o.o.",
+      "website": "https://mixmagadria.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ZGnogomet",
+      "publisher": "BUNA obrt za Web i Marketing vl. Bojan Bursać",
+      "website": "zgnogomet.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "BURA",
+      "publisher": "BURA, Rovinj",
+      "website": "",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mali veliki",
+      "publisher": "Business Labs d.o.o.",
+      "website": "https://www.mali-veliki.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Zdravlje",
+      "publisher": "Byline j.d.o.o.",
+      "website": "https://portalzdravlje.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "CAJTuNG",
+      "publisher": "CAJTUNG-LIPIČANIN-STOJAKOVIĆ vl. LEA LIPIČANIN STOJAKOVIĆ, NOVA GRADIŠKA, TRG KRALJA TOMISLAVA 5",
+      "website": "www.cajtung.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "glazba.hr",
+      "publisher": "CANTUS d.o.o.",
+      "website": "https://glazba.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Croatian Aviation",
+      "publisher": "C-AVIATION, VL.GOJKO MAVRINAC",
+      "website": "https://www.croatianaviation.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ZADAR News",
+      "publisher": "Centar za istraživačko novinarstvo Zadar",
+      "website": "https://www.zadarnews.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ludbreske-novine",
+      "publisher": "Centar za kulturu i informiranje Dragutin Novak Ludbreg",
+      "website": "https://ludbreske-novine.com.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "PRESS 032",
+      "publisher": "Centar za kulturu medija",
+      "website": "http://press032.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Turizam365.hr",
+      "publisher": "Centar za kulturu medija",
+      "website": "www.turizam365.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Poslovni savjetnik",
+      "publisher": "Centar za management i savjetovanja d.o.o.",
+      "website": "www.poslovni-savjetnik.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PortOs",
+      "publisher": "Centar za medijsku komunikaciju i kulturu PortOs",
+      "website": "https://www.portos.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Centar za rani razvoj",
+      "publisher": "Centar za rani razvoj",
+      "website": "https://ranirazvoj.org/portal",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "B media",
+      "publisher": "Centar za razvoj i ulaganja d.o.o.",
+      "website": "www.b-media.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Komunal.hr",
+      "publisher": "Centar za razvoj i ulaganja d.o.o.",
+      "website": "https://www.komunal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Studentski.hr",
+      "publisher": "CENTAR ZA RAZVOJ MLADIH",
+      "website": "http://www.studentski.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Libela - portal o rodu, spolu i demokraciji",
+      "publisher": "CESI - Centar za edukaciju, savjetovanje i istraživanje",
+      "website": "www.libela.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Blaga i misterije",
+      "publisher": "Citadela Invicta d.o.o.",
+      "website": "www.blagamisterije.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Gradonačelnik.hr",
+      "publisher": "Ciudad d.o.o.",
+      "website": "www.gradonacelnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Evo priče",
+      "publisher": "COBRA DIGITAL, vl. Miroslav Šantek",
+      "website": "https://evoprice.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Cover.style",
+      "publisher": "COVER MARKETING d.o.o.",
+      "website": "https://coverstyle.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Metkovic NEWS",
+      "publisher": "Creative studio j.d.o.o.",
+      "website": "https://metkovic-news.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Karlobag.eu",
+      "publisher": "CRODODO, vl Domagoj Skledar",
+      "website": "https://karlobag.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "CYBERMED",
+      "publisher": "Cybermed d.o.o.",
+      "website": "www.cybermed.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dalmacija Danas",
+      "publisher": "DALMACIJA DANAS d.o.o.",
+      "website": "www.dalmacijadanas.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Thebestshop.hr",
+      "publisher": "DAN D KONZULTANTI d.o.o.",
+      "website": "https://thebestshop.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Danica.hr",
+      "publisher": "Danica digital d.o.o.",
+      "website": "www.danica.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Budica.info",
+      "publisher": "DB MEDIA, obrt za internetske usluge, vl. Damir Begović",
+      "website": "www.budica.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Uj Magyar Kepes Ujsag",
+      "publisher": "Demokratska zajednica Mađara Hrvatske",
+      "website": "https://kepesujsag.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Hrvatska uživo",
+      "publisher": "DEMOS MEDIA",
+      "website": "https://hrvatskauzivo.com/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Istok.hr",
+      "publisher": "Deus Media, obrt za odnose s javnošću i promidžbu",
+      "website": "https://istok.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "EU projekti.hr",
+      "publisher": "DIGITALD, obrt za marketing i promidžbu",
+      "website": "https://euprojekti.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "RabDanas.hr",
+      "publisher": "DIGITALITY d.o.o.",
+      "website": "https://rabdanas.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Urbano.hr",
+      "publisher": "DIGITALITY d.o.o.",
+      "website": "www.urbano.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal NacionalnoPlus.hr",
+      "publisher": "Digtrare, vl. Petar Duvnjak",
+      "website": "https://nacionalnoplus.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Cro East",
+      "publisher": "Direkt, vl. Doris Recher",
+      "website": "https://www.cro-east.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Djecjaposla.com",
+      "publisher": "Dječja posla, obrt za usluge, vl. Stjepan Bubalo",
+      "website": "www.djecjaposla.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dokumentarni.net",
+      "publisher": "Dokumetar",
+      "website": "www.dokumentarni.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "RivijeraNews, news portal za društvena zbivanja",
+      "publisher": "Dotcom j.d.o.o.",
+      "website": "www.rivijeranews.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Trčanje.hr",
+      "publisher": "DRUŠTVO ŠPORTSKE REKREACIJE AKTIVAN ŽIVOT",
+      "website": "https://www.trcanje.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Dubrovački dnevnik",
+      "publisher": "Dubrovački dnevnik j.d.o.o.",
+      "website": "www.dubrovackidnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dubrovački vjesnik portal",
+      "publisher": "DUBROVAČKI VJESNIK d.o.o.",
+      "website": "https://dubrovacki.slobodnadalmacija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dubrovnik INsider",
+      "publisher": "Dubrovnik Insider d.o.o.",
+      "website": "www.dubrovnikinsider.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "DU Sportivo",
+      "publisher": "DUBROVNIK SPORTIVO d.o.o.",
+      "website": "https://du-sportivo.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dulist.hr",
+      "publisher": "dulist d.o.o.",
+      "website": "www.dulist.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Tiramola news portal",
+      "publisher": "Đornal j.d.o.o.",
+      "website": "https://www.tiramola-media.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Poreština.info",
+      "publisher": "Edcom d.o.o.",
+      "website": "https://porestina.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "La Voce del Popolo",
+      "publisher": "EDIT RIJEKA novinsko - izdavačka ustanova",
+      "website": "https://lavoce.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Autoportal.hr",
+      "publisher": "Ekspertni autoservis d.o.o.",
+      "website": "https://autoportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Naša Bujština",
+      "publisher": "Ekstremni marketing d.o.o.",
+      "website": "www.nasabujstina.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Televizija Križevci",
+      "publisher": "Elektro Jakov d.o.o.",
+      "website": "krizevci.tv",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "eZadar",
+      "publisher": "ELEKTRONSKI ZADAR d.o.o.",
+      "website": "https://ezadar.net.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Energetika-net",
+      "publisher": "Energetika marketing d.o.o.",
+      "website": "www.energetika-net.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Epoha - portal za kulturu komuniciranja",
+      "publisher": "Epoha, obrt za usluge, vl. Branko Pagon Pekica",
+      "website": "www.epoha.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "City portal",
+      "publisher": "E-RADIO d.o.o.",
+      "website": "www.cityportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Budi dobro",
+      "publisher": "Ether space j.d.o.o.",
+      "website": "https://budidobro.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kanal 5hr",
+      "publisher": "EURO GASTRO FESTIVAL j.d.o.o.",
+      "website": "https://kanal5.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ZADARSKI PORTAL",
+      "publisher": "Exercitus j.d.o.o.",
+      "website": "www.zadarskiportal.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Regional Express",
+      "publisher": "Express agencija d.o.o.",
+      "website": "www.regionalexpress.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Faktograf.hr",
+      "publisher": "Faktograf - udruga za informiranu javnost",
+      "website": "https://faktograf.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Klimatski portal",
+      "publisher": "Faktograf - udruga za informiranu javnost",
+      "website": "www.klimatski.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Volim Ivanić",
+      "publisher": "Ferotehnik d.o.o.",
+      "website": "www.volimivanic.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "MedjimurjePress",
+      "publisher": "FEST PRESS j.d.o.o.",
+      "website": "www.medjimurjepress.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "green.hr",
+      "publisher": "FHR d.o.o. za usluge i dizajn",
+      "website": "www.green.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal.hr - Portal grada Kaštela",
+      "publisher": "FIKRO d.o.o.",
+      "website": "https://www.portal.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SportCom.hr",
+      "publisher": "Filina, obrt za internetske portale",
+      "website": "www.sportcom.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Cool.hr",
+      "publisher": "Filip Media d.o.o.",
+      "website": "https://cool.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Burin",
+      "publisher": "FIVE MEDIA j.d.o.o.",
+      "website": "https://burin.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Libar",
+      "publisher": "Fortitudo development d.o.o.",
+      "website": "https://www.libar.media",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dubrovniknet.hr",
+      "publisher": "Foton d.o.o.",
+      "website": "www.dubrovniknet.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zapadno.hr",
+      "publisher": "FourSource d.o.o.",
+      "website": "https://zapadno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "bebe.hr",
+      "publisher": "Future4you d.o.o.",
+      "website": "www.bebe.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Super portal",
+      "publisher": "GALEA d.o.o.",
+      "website": "www.superportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "podstrana.info",
+      "publisher": "Galop media j.d.o.o.",
+      "website": "https://podstrana.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "eVaraždin",
+      "publisher": "GARA Civitas d.o.o.",
+      "website": "https://evarazdin.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Generacija.hr",
+      "publisher": "Generacija.hr - Udruga za promicanje medijske kulture, međugeneracijske solidarnosti i zaštite prava mladih, obitelji i umirovljenika",
+      "website": "www.generacija.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Germanijak",
+      "publisher": "GERMANIA SPORT d.o.o.",
+      "website": "www.germanijak.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dobar život",
+      "publisher": "Geromar d.o.o.",
+      "website": "www.dobarzivot.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Nautička patrola",
+      "publisher": "Geromar d.o.o.",
+      "website": "www.nauticka-patrola.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Glas Podravine",
+      "publisher": "GLAS PODRAVINE d.o.o.",
+      "website": "www.glaspodravine.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Glas Slavonije",
+      "publisher": "GLAS SLAVONIJE d.d.",
+      "website": "www.glas-slavonije.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Županet",
+      "publisher": "GOLDEN WAY, vl. Danijela Arbanasin",
+      "website": "https://zupanet.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "gong.hr",
+      "publisher": "GONG",
+      "website": "www.gong.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Gorske novosti",
+      "publisher": "Gorske novosti, vl. Nensi Tatar",
+      "website": "https://gorskenovosti.net/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Moja Rijeka",
+      "publisher": "Grad Rijeka",
+      "website": "http://www.mojarijeka.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kodex.hr",
+      "publisher": "GRANDE MEDIA d.o.o.",
+      "website": "https://kodex.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Nasice.com",
+      "publisher": "HALL j.d.o.o.",
+      "website": "www.nasice.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Inverzija.net",
+      "publisher": "Hangar 7 d.o.o.",
+      "website": "www.inverzija.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Fightsite",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.fightsite.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Gloria",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.gloria.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "GLORIA GLAM PORTAL",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.gloriaglam.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Jutarnji list portal",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.jutarnji.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Slobodna Dalmacija portal",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.slobodnadalmacija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sportske novosti",
+      "publisher": "Hanza media d.o.o.",
+      "website": "http://sportske.jutarnji.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Šibenski list",
+      "publisher": "Hanza media d.o.o.",
+      "website": "https://sibenski.slobodnadalmacija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zadarski.hr portal",
+      "publisher": "Hanza media d.o.o.",
+      "website": "https://zadarski.slobodnadalmacija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Živim.hr",
+      "publisher": "Hanza media d.o.o.",
+      "website": "www.zivim.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PoslovniPuls",
+      "publisher": "HashNET d.o.o.",
+      "website": "www.poslovnipuls.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Haus",
+      "publisher": "Haus Media j.d.o.o.",
+      "website": "https://haus.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Nacionalno",
+      "publisher": "HD7 CONSULTING d.o.o.",
+      "website": "www.nacionalno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Bloomberg Adria",
+      "publisher": "HD-WIN ARENA SPORT d.o.o.",
+      "website": "hr.bloombergadria.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Combatplus",
+      "publisher": "Health and Living, obrt za usluge, vl, Matej Babić",
+      "website": "www.combatplus.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ferata",
+      "publisher": "HIT RADIO d.o.o.",
+      "website": "www.ferata.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PCChip",
+      "publisher": "HIT SOURCE j.d.o.o.",
+      "website": "http://pcchip.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "HINA",
+      "publisher": "Hrvatska izvještajna novinska agencija",
+      "website": "www.hina.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "HRTweb",
+      "publisher": "Hrvatska radiotelevizija",
+      "website": "www.hrt.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagrebi",
+      "publisher": "Hrvatski centar za istraživačko novinarstvo i slobodu medija",
+      "website": "www.zagrebi.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Hrvatski-glasnik.com",
+      "publisher": "Hrvatski glasnik",
+      "website": "https://www.hrvatski-glasnik.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "promente-empathica.hr",
+      "publisher": "HRVATSKI INSTITUT ZA ISTRAŽIVANJE I EDUKACIJU O MENTALNOM ZDRAVLJU",
+      "website": "http://www.promente-empathica.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Hrvatska katolička mreža",
+      "publisher": "HRVATSKI KATOLIČKI RADIO",
+      "website": "www.hkm.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Karlovački",
+      "publisher": "HRVATSKI RADIO KARLOVAC d.o.o.",
+      "website": "https://karlovacki.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "tportal",
+      "publisher": "Hrvatski telekom d.d.",
+      "website": "www.tportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dizajn.hr",
+      "publisher": "Hrvatsko dizajnersko društvo (HDD)",
+      "website": "www.dizajn.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Hrvatsko glumište",
+      "publisher": "Hrvatsko društvo dramskih umjetnika",
+      "website": "www.hrvatskoglumiste.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Kritika-hdp",
+      "publisher": "Hrvatsko društvo pisaca",
+      "website": "www.kritika-hdp.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Hrvatskoga kulturnog vijeća",
+      "publisher": "Hrvatsko kulturno vijeće",
+      "website": "www.hkv.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "HND.hr",
+      "publisher": "Hrvatsko novinarsko društvo (HND)",
+      "website": "www.hnd.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Advance.hr",
+      "publisher": "I-ADVANCE d.o.o. za usluge i trgovinu",
+      "website": "www.advance.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sisak.info",
+      "publisher": "Ideo d.o.o.",
+      "website": "https://www.sisak.info/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Savjeti.hr",
+      "publisher": "Imanas4 d.o.o.",
+      "website": "https://www.savjeti.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Imperijal.net",
+      "publisher": "Imperijal jučer danas sutra j.d.o.o.",
+      "website": "www.imperijal.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Varazdinski.hr",
+      "publisher": "IN Promocija d.o.o.",
+      "website": "https://varazdinski.net.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Incerummedia.hr",
+      "publisher": "INCERUM MEDIA vl. Kristina Šimić",
+      "website": "https://incerummedia.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Index istrage",
+      "publisher": "INDEX ISTRAGE",
+      "website": "www.istrage.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Internet portal Index.hr",
+      "publisher": "Index promocija d.o.o.",
+      "website": "www.index.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Scubalife",
+      "publisher": "Indux media d.o.o.",
+      "website": "www.scubalife.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Terra Croatia",
+      "publisher": "Info & print, vl. Kristijan Skočibušić",
+      "website": "www.terra-croatia.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Terra Vita",
+      "publisher": "Info & print, vl. Kristijan Skočibušić",
+      "website": "https://www.terra-vita.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "infozona.hr",
+      "publisher": "Info zona",
+      "website": "https://infozona.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "infopix.hr",
+      "publisher": "Infopix, vl Goran Ivezić",
+      "website": "https://infopix.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "INFORMATIVNA KATOLIČKA AGENCIJA",
+      "publisher": "INFORMATIVNA KATOLIČKA AGENCIJA (IKA)",
+      "website": "https://ika.hkm.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Internetski portal radio Virovitica i Virovitičkog lista",
+      "publisher": "INFORMATIVNI CENTAR VIROVITICA d.o.o.",
+      "website": "www.icv.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Požeški.hr",
+      "publisher": "INFOS MEDIA j. d. o. o.",
+      "website": "https://pozeski.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Trusty.hr",
+      "publisher": "Infotim j.d.o.o.",
+      "website": "www.trusty.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Instituta STINE",
+      "publisher": "Institut Saveza za tranzicijska istraživanja i nacionalnu edukaciju",
+      "website": "www.stina.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Juginfo",
+      "publisher": "INTERMEDIA GRUPA d.o.o.",
+      "website": "https://juginfo.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Stratego",
+      "publisher": "Intonacija j.d.o.o.",
+      "website": "www.stratego.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Reci",
+      "publisher": "Inventa - IR2 d.o.o.",
+      "website": "https://reci.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Agroistra",
+      "publisher": "Istarska novinska agencija d.o.o.",
+      "website": "www.agroistra.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Giornal",
+      "publisher": "Istarska novinska agencija d.o.o.",
+      "website": "www.giornal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Istarski.hr",
+      "publisher": "Istarski portal d.o.o.",
+      "website": "https://istarski.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "sociologija.hr",
+      "publisher": "Ivan Burić, obrt za intelektualne usluge",
+      "website": "https://sociologija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagrebancija.com",
+      "publisher": "Jabuka Televizija d.o.o.",
+      "website": "www.zagrebancija.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "POŽEGA PORTAL",
+      "publisher": "Javnost info d.o.o.",
+      "website": "www.pozega.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sbonline.net",
+      "publisher": "Javnost info d.o.o.",
+      "website": "http://sbonline.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Gric gric",
+      "publisher": "Jelovnik j.d.o.o.",
+      "website": "https://gric-gric.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Journal",
+      "publisher": "JOURNAL MEDIA d.o.o.",
+      "website": "www.journal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Hrturizam.hr",
+      "publisher": "JUKIĆ, obrt za promidžbu i usluge",
+      "website": "https://hrturizam.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Turistickeprice.hr",
+      "publisher": "JUKIĆ, obrt za promidžbu i usluge",
+      "website": "https://www.turistickeprice.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kalelarga info",
+      "publisher": "Kalelarga info d.o.o.",
+      "website": "www.kalelargainfo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PLAN.et magazin",
+      "publisher": "KA-Matrix-Udruga za društveni razvoj",
+      "website": "http://planetmagazin.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Zagreb.in",
+      "publisher": "Karydia d.o.o.",
+      "website": "www.zagreb.in",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Klikni.news",
+      "publisher": "KlikWin d.o.o.",
+      "website": "https://klikni.news/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Klikni.hr",
+      "publisher": "KLIX d.o.o.",
+      "website": "www.klikni.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Svijet sigurnosti",
+      "publisher": "Ključna točka d.o.o.",
+      "website": "www.svijetsigurnosti.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Huknet - Kninski news portal",
+      "publisher": "KNIN MEDIA, vl Ivica Šimić",
+      "website": "https://huknet1.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kodeks portal",
+      "publisher": "KODEKS KOMUNIKACIJE d.o.o.",
+      "website": "https://kodeksportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Šibenik News",
+      "publisher": "KOMUNIKACIJE društvo s ograničenom odgovornošću za medijske usluge",
+      "website": "www.mok.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zaštita",
+      "publisher": "Konfa media d.o.o.",
+      "website": "www.zastita.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ePodravina.hr",
+      "publisher": "KOSINUS, obrt za usluge, vl. Mario Kos",
+      "website": "www.epodravina.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "IstraSport",
+      "publisher": "Kova PR, vl. Elvis Uravić",
+      "website": "www.istrasport.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kampanja",
+      "publisher": "Kova PR, vl. Elvis Uravić",
+      "website": "www.kampanja.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Labinska Komuna",
+      "publisher": "Kova PR, vl. Elvis Uravić",
+      "website": "www.labinskakomuna.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "hou.hr",
+      "publisher": "KP Digital Media, vl. Krunoslav Pocrnić",
+      "website": "www.hou.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "KAportal.hr",
+      "publisher": "KRAFT DRAFT d.o.o.",
+      "website": "http://www.kaportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Music Box",
+      "publisher": "KREATIVNI NERED vl. Nikola Knežević",
+      "website": "www.music-box.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Srce Hrvatske",
+      "publisher": "Krijas d.o.o.",
+      "website": "https://srcehrvatske.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Šibenski portal",
+      "publisher": "KRUG ŠIBENIK d.o.o.",
+      "website": "www.sibenskiportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "KruGarešnica.info",
+      "publisher": "KRUGOVAL 93,1 MHZ GAREŠNICA d.o.o.",
+      "website": "https://krugaresnica.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Grademoj.hr",
+      "publisher": "Kruška promet j.d.o.o.",
+      "website": "https://www.grademoj.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kazaliste.hr",
+      "publisher": "Kulturni klub",
+      "website": "www.kazaliste.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Klasika.hr",
+      "publisher": "Kulturni klub",
+      "website": "www.klasika.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Plesnascena.hr",
+      "publisher": "Kulturni klub",
+      "website": "www.plesnascena.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Radio Gospić NEWS PORTAL",
+      "publisher": "Kulturno informativni centar Gospić",
+      "website": "www.radio-gospic.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "www.djsport.hr",
+      "publisher": "Kulturno informativni centar Judita j.d.o.o.",
+      "website": "www.djsport.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zadar.TV",
+      "publisher": "KULTURNO UMJETNIČKO DRUŠTVO LJILJAN - ZADAR",
+      "website": "www.zadar.tv",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Bjelovarsko-bilogorske novosti",
+      "publisher": "KUNIĆ GRUPA, obrt za marketing i promidžbu, vl. Mateo Kunić",
+      "website": "https://www.bjelovarsko-bilogorske-novosti.com.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Kulturpunkt.hr",
+      "publisher": "Kurziv - Platforma za pitanja kulture, medija i društva",
+      "website": "www.kulturpunkt.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Sjever.hr",
+      "publisher": "LALS MEDIA d.o.o.",
+      "website": "www.sjever.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Burza Nautike",
+      "publisher": "LANTINA d. o. o.",
+      "website": "https://www.burzanautike.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dubrovnik portal",
+      "publisher": "LAUS CC d.o.o.",
+      "website": "www.dubrovnikportal.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Teklić",
+      "publisher": "LIBRA d. o. o.",
+      "website": "www.teklic.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lički put",
+      "publisher": "LIČKI PUT, udruga za medijsku djelatnost, sport i pravnu pomoć",
+      "website": "www.lickiput.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Lider.media (Poslovni tjednik Lider)",
+      "publisher": "Lider media d.o.o.",
+      "website": "https://lider.media",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lika online",
+      "publisher": "Lika Media d.o.o.",
+      "website": "www.lika-online.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "GlasGacke.hr",
+      "publisher": "LIKA NEKRETNINE d.o.o.",
+      "website": "https://www.glasgacke.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "GlasLike.hr",
+      "publisher": "LIKA NEKRETNINE d.o.o.",
+      "website": "www.glaslike.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Novalja.cool",
+      "publisher": "LIKA NEKRETNINE d.o.o.",
+      "website": "www.novalja.cool",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SenjskaBura.hr",
+      "publisher": "LIKA NEKRETNINE d.o.o.",
+      "website": "www.senjskabura.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Likaportal",
+      "publisher": "LIKA VELEBITICA, VL.IVAN PETRY I MARIJA PETRY",
+      "website": "www.likaportal.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lika-express",
+      "publisher": "LIKA-EXPRESS, obrt za internetsku djelatnost i novinarstvo, vl. Vedrana Tomašević",
+      "website": "www.lika-express.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Najbolje iz Like",
+      "publisher": "LIKE VISION d.o.o.",
+      "website": "www.najboljeizlike.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Tragento.com",
+      "publisher": "LIMD, VL. STIPAN SPAIJA",
+      "website": "https://tragento.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "LIPADONA",
+      "publisher": "Lipadona, vl Ana Mišić",
+      "website": "https://lipadona.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Compas",
+      "publisher": "Lipička razvojna i turistička agencija LIRA d.o.o.",
+      "website": "www.compas.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Verdi Lifestyle",
+      "publisher": "LMB 1759 EXPORT d.o.o.",
+      "website": "https://lifestyle.verdi-farm.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Povijest.hr",
+      "publisher": "Logobox d.o.o.",
+      "website": "https://povijest.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lumino",
+      "publisher": "Lumino, vl Maja Žunić",
+      "website": "https://www.lumino.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Morski HR, jadranski web portal",
+      "publisher": "LUX MEDIA, obrt za izdavaštvo i marketing, vl. Jurica Gašpar",
+      "website": "https://morski.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Turizmoteka",
+      "publisher": "M Plus d.o.o.",
+      "website": "www.turizmoteka.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "035portal.hr",
+      "publisher": "MACONDO MEDIA, obrt za medijske usluge, vl. Nikolina Martinović",
+      "website": "www.035portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mamatataja",
+      "publisher": "Mama tata ja d.o.o. za izdavaštvo",
+      "website": "mamatataja.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mambo Istriano",
+      "publisher": "Mambo Istriano j.d.o.o.",
+      "website": "https://mamboistriano.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Primošten Plus",
+      "publisher": "Mare Maris d.o.o.",
+      "website": "www.primostenplus.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "The Dubrovnik Times",
+      "publisher": "Mark Thomas Media",
+      "website": "www.thedubrovniktimes.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "5G",
+      "publisher": "Markoja d.o.o.",
+      "website": "www.5g.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Misao.hr",
+      "publisher": "MATICA HRVATSKA",
+      "website": "https://misao.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Vijenac, književni list za umjetnost, kulturu i znanost",
+      "publisher": "MATICA HRVATSKA",
+      "website": "https://www.matica.hr/vijenac/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Women in Adria",
+      "publisher": "Matić savjetovanje d.o.o.",
+      "website": "www.womeninadria.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radio Samobor",
+      "publisher": "MATIS d.o.o.",
+      "website": "www.radiosamobor.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Labinstina.info",
+      "publisher": "Matković & Ćakić d.o.o.",
+      "website": "https://labinstina.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Baranja info",
+      "publisher": "MB PRESS, obrt za javno informiranje i marketing, vl. Marko Balukčić",
+      "website": "www.baranjainfo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Slavonija info",
+      "publisher": "MB PRESS, obrt za javno informiranje i marketing, vl. Marko Balukčić",
+      "website": "https://slavonijainfo.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vogue Adria",
+      "publisher": "Media 3.0 Publishing d.o.o.",
+      "website": "vogueadria.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Fiuman.hr",
+      "publisher": "MEDIA 365 j. d. o. o.",
+      "website": "www.fiuman.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "IstraIN",
+      "publisher": "MEDIA FI d.o.o.",
+      "website": "www.istrain.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PodUčkun.net",
+      "publisher": "MEDIA LEVEL 41 d.o.o.",
+      "website": "https://poduckun.net/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Torpedo.media",
+      "publisher": "MEDIA LEVEL 41 d.o.o.",
+      "website": "https://www.torpedo.media/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Međimurske novine",
+      "publisher": "Media novine d.o.o.",
+      "website": "www.mnovine.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Kult Plave Kamenice",
+      "publisher": "MEDIA TIM d.o.o.",
+      "website": "https://plavakamenica.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "RADIO 105 - GLAS SJEVERA",
+      "publisher": "MEDIA-MIX-RADIO 105 d.o.o.",
+      "website": "https://radio105.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Grazia",
+      "publisher": "Mediatop International d.o.o.",
+      "website": "www.grazia.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lice Grada",
+      "publisher": "Medijska platforma, obrt za poslovne usluge",
+      "website": "http://licegrada.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "www.romalen.com",
+      "publisher": "Medijski informativni centar",
+      "website": "www.romalen.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "She.hr",
+      "publisher": "Medijski mali servis j.d.o.o.",
+      "website": "https://she.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Domoljubni.hr",
+      "publisher": "Međaš j.d.o.o.",
+      "website": "https://domoljubni.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "MetkovicNET",
+      "publisher": "MetkovicNET",
+      "website": "www.metkovicnet.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Metropolitan.hr",
+      "publisher": "METROPOLITAN Hrvatska d.o.o.",
+      "website": "https://metropolitan.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Grad-Bjelovar.com",
+      "publisher": "Minea d.o.o.",
+      "website": "https://grad-bjelovar.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Župski portal - zupcica.hr",
+      "publisher": "MLINI MEDIA, vl. Nikša Duper",
+      "website": "www.zupcica.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Klikaj.hr",
+      "publisher": "MM Plus Grupa d.o.o.",
+      "website": "www.klikaj.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Moderna vremena Info",
+      "publisher": "Moderna vremena Info d.o.o.",
+      "website": "https://mvinfo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Z NET internetski portal",
+      "publisher": "Modicus d.o.o",
+      "website": "www.znet.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dugopolje.org",
+      "publisher": "MOJ KOD SPEKTAR j.d.o.o.",
+      "website": "https://dugopolje.org/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "OsijekNews gradski portal",
+      "publisher": "Moja Akcija d.o.o.",
+      "website": "www.osijeknews.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Suvremena žena",
+      "publisher": "Moja Asistenca, obrt za usluge",
+      "website": "www.suvremenazena.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "euractiv.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://euractiv.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "insider.story",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://insider.story.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "luxurysociety.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "luxurysociety.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Roditelji.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "www.roditelji.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "scena.story",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://scena.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sensa.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://sensa.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Skuhaj.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://skuhaj.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "smartlife.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://smartlife.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "sportlife.story",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://sportlife.story.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Story.hr",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "www.story.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "storybook",
+      "publisher": "Mondo INC Zagreb d.o.o.",
+      "website": "https://storybook.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "automotorisport",
+      "publisher": "Motor-Presse Hrvatska d.o.o.",
+      "website": "www.automotorisport.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "motorevija",
+      "publisher": "Motor-Presse Hrvatska d.o.o.",
+      "website": "www.motorevija.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dnevno.hr",
+      "publisher": "MOTUS MEDIA d.o.o.",
+      "website": "www.dnevno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Geopolitika.News",
+      "publisher": "MOTUS MEDIA d.o.o.",
+      "website": "www.geopolitika.news",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Otvoreno.hr",
+      "publisher": "MOTUS MEDIA d.o.o.",
+      "website": "www.otvoreno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagreb.info",
+      "publisher": "MOTUS MEDIA d.o.o.",
+      "website": "https://www.zagreb.info/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "maz.hr",
+      "publisher": "Mreža antifašistkinja Zagreb",
+      "website": "www.maz.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Međimurska sportska mreža",
+      "publisher": "MSM Promocija, vl. Nikola Lukman",
+      "website": "www.msm.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Samobor Info Portal",
+      "publisher": "MT Samobor j.d.o.o.",
+      "website": "www.samobor.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Slavonski.hr",
+      "publisher": "MULTIMEDIA FACTORY j.d.o.o.",
+      "website": "www.slavonski.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Novogradiške Vijesti",
+      "publisher": "Multimedijski centar Nova Gradiška",
+      "website": "https://mmcng.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Domovinskirat.hr",
+      "publisher": "Mundomilija d.o.o.",
+      "website": "https://domovinskirat.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Muzika.hr",
+      "publisher": "Muzika digital d.o.o.",
+      "website": "www.muzika.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "MEGAMEDIA",
+      "publisher": "MV MEDIA CONSULTING, ostale uslužne djelatnosti, vl. Vedran Vidučić",
+      "website": "www.mega-media.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Nacional.hr",
+      "publisher": "Nacional News Corporation d.o.o.",
+      "website": "www.nacional.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Treća dob",
+      "publisher": "Nacionalni Savez Treća dob, Sandra Vukušić",
+      "website": "www.trecadob.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Crikva.hr",
+      "publisher": "Nakladničko poduzeće \"Neriz\" d.o.o.",
+      "website": "www.crikva.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Feral News",
+      "publisher": "Nano Company, vl. Luciano Grmovšek",
+      "website": "https://feral1.news",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Naturala.hr",
+      "publisher": "Nativa media d.o.o.",
+      "website": "www.naturala.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Credibile EU",
+      "publisher": "Neo, vl. Mario Mehaković",
+      "website": "https://credibile.eu/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Netokracija",
+      "publisher": "Netokracija d.o.o. za računalne djelatnosti",
+      "website": "www.netokracija.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ideje.hr",
+      "publisher": "Nezavisni sindikat znanosti i visokog obrazovanja",
+      "website": "www.ideje.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "GS Press",
+      "publisher": "NickM j.d.o.o.",
+      "website": "www.gspress.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "AvioRadar",
+      "publisher": "Nordstorm Aviation d.o.o.",
+      "website": "www.avioradar.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "DNEVNIK.HR",
+      "publisher": "NOVA TV d.d.",
+      "website": "http://www.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Folder.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://dnevnik.hr/folder",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "GOL.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://gol.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Krenizdravo.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://krenizdravo.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mojfaks.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "mojfaks.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Punkufer.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://punkufer.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Showbuzz.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://dnevnik.hr/showbuzz",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Teen385.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "teen385.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zadovoljna.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://zadovoljna.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zimo.hr",
+      "publisher": "NOVA TV d.d.",
+      "website": "https://zimo.dnevnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "velika.info",
+      "publisher": "Novalis d.o.o.",
+      "website": "www.velika.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Glas Istre",
+      "publisher": "Novi list d.d.",
+      "website": "https://www.glasistre.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Novi list",
+      "publisher": "Novi list d.d.",
+      "website": "www.novilist.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pogled.hr",
+      "publisher": "Novi list d.d.",
+      "website": "https://www.pogled.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zadarski list",
+      "publisher": "Novi list d.d.",
+      "website": "https://zadarskilist.novilist.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Novog radija",
+      "publisher": "NOVI RADIO-ZADAR d.o.o.",
+      "website": "www.noviradio.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Artkvart.hr",
+      "publisher": "NOVI TURIZAM d. o. o.",
+      "website": "https://artkvart.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Novo.hr",
+      "publisher": "Novo j.d.o.o.",
+      "website": "www.novo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radiong.hr",
+      "publisher": "Novogradiška udruga za promicanje lokalne uprave i samouprave - NG PLUS",
+      "website": "www.radiong.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Novagra",
+      "publisher": "Novogradiški godišnjak, obrt za izdavačku djelatnost i informiranje",
+      "website": "http://www.novagra.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "novosti.hr",
+      "publisher": "NOVOSTI d.o.o.",
+      "website": "https://novosti.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Reporter.hr",
+      "publisher": "NUTS d.o.o.",
+      "website": "https://reporter.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ni Zagorje malo",
+      "publisher": "Njuškalica j.d.o.o.",
+      "website": "www.nizagorjemalo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dalmacija News",
+      "publisher": "OBRIGADO d.o.o.",
+      "website": "https://www.dalmacijanews.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Gacka053",
+      "publisher": "Obrt TASCOM, vl. Zdravko Bogdanić",
+      "website": "www.gacka053.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Putne priče",
+      "publisher": "Offtrack d.o.o.",
+      "website": "https://putneprice.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "OG Portal",
+      "publisher": "OG MEDIA j.d.o.o.",
+      "website": "https://ogportal.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Brodportal.hr",
+      "publisher": "OGLAŠAVANJE d.o.o.",
+      "website": "www.brodportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "DugoSelo.INFO",
+      "publisher": "ONE.easy, obrt za računalno programiranje, vl. Marinko Nikolić",
+      "website": "https://dugoselo.info/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Gameperspectives.hr",
+      "publisher": "Optimus Prime Informatika d.o.o.",
+      "website": "http://gameperspectives.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ICTbusiness.biz",
+      "publisher": "Optimus Prime Informatika d.o.o.",
+      "website": "https://www.ictbusiness.biz/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ICTbusiness.info",
+      "publisher": "Optimus Prime Informatika d.o.o.",
+      "website": "www.ictbusiness.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ORION INFO",
+      "publisher": "ORION INFO MEDIA, obrt za usluge, vl. Mario Pranjković",
+      "website": "https://orioninfovk.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Oštro",
+      "publisher": "Oštro, Centar za istraživačko novinarstvo u jadranskoj regiji",
+      "website": "https://www.portal-ostro.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Otoci.net",
+      "publisher": "Otoci.net j.d.o.o.",
+      "website": "www.otoci.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Bodulija.net",
+      "publisher": "OTOK VIJESTI, vl. Martina Frka Milotić",
+      "website": "https://bodulija.net/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Baustela.hr",
+      "publisher": "Pametna kuća d.o.o.",
+      "website": "https://baustela.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mirovina.hr",
+      "publisher": "Pametna kuća d.o.o.",
+      "website": "www.mirovina.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Srednja.hr",
+      "publisher": "Pametna kuća d.o.o.",
+      "website": "www.srednja.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Popweb",
+      "publisher": "Papar d.o.o.",
+      "website": "https://popweb.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Nezavisni portal grada Poreča",
+      "publisher": "PARENTIUM MEDIA, izdavaštvo i marketing",
+      "website": "www.parentium.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Varaždin Express",
+      "publisher": "Pčelarstvo online",
+      "website": "www.varazdin-express.com.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal 53",
+      "publisher": "PETRINJSKI RADIO d.o.o.",
+      "website": "http://www.portal53.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mojzagreb.info",
+      "publisher": "PIS Shop d.o.o.",
+      "website": "www.mojzagreb.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "iPress",
+      "publisher": "PLAN B j.d.o.o. za izdavaštvo i usluge",
+      "website": "https://ipress.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Podravski list",
+      "publisher": "Planmedia d.o.o.",
+      "website": "http://www.podravski.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "eBrod",
+      "publisher": "PLAVA-MIRMA j.d.o.o.",
+      "website": "https://www.ebrod.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sport  Imotski",
+      "publisher": "Pluteum j.d.o.o.",
+      "website": "https://sport-imotski.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pakrački list",
+      "publisher": "Poduzetnički centar Pakrac i turistička agencija d.o.o.",
+      "website": "www.pakrackilist.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pokret otoka",
+      "publisher": "Pokret Otoka",
+      "website": "https://otoci.eu",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Rijeka danas",
+      "publisher": "Portal Rijeka danas d.o.o.",
+      "website": "https://www.rijekadanas.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portofon.com",
+      "publisher": "Portofon, obrt za umjetničko stvaralaštvo i poslovne usluge, vl. Krunoslav Ćosić",
+      "website": "www.portofon.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Klik Ploče",
+      "publisher": "Portomedia, vl. Eleonora Doboš",
+      "website": "www.klikploce.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "MojPortal",
+      "publisher": "POZITIVNI j.d.o.o.",
+      "website": "www.mojportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Podstrana portal",
+      "publisher": "PRASKA j.d.o.o.",
+      "website": "www.podstrana-portal.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pregrada.info",
+      "publisher": "Pregrada.info - Udruga za informiranje",
+      "website": "www.pregrada.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Gorica.info",
+      "publisher": "PREMIUM CONTENT, VL. ŽELJANA IVANUŠ",
+      "website": "https://gorica.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SportNews",
+      "publisher": "Premjer d.o.o.",
+      "website": "http://sportnews.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Boljani.info",
+      "publisher": "Press servis d.o.o.",
+      "website": "www.boljani.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Baksi news",
+      "publisher": "PRESSTRES, obrt za usluge, vl. Marin Bakić",
+      "website": "www.baksinews.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Prigorski.hr",
+      "publisher": "PRIGORSKI MEDIA d.o.o.",
+      "website": "www.prigorski.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lika Club",
+      "publisher": "PRiLIKA GRP d.o.o.",
+      "website": "http://likaclub.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "The Plitvice Times",
+      "publisher": "PRiLIKA GRP d.o.o.",
+      "website": "www.plitvicetimes.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Župan.hr",
+      "publisher": "PRIMERA MERIDIES d.o.o.",
+      "website": "https://zupan.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Načelnik.hr",
+      "publisher": "Primera North d.o.o.",
+      "website": "www.nacelnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Šibenik In",
+      "publisher": "PRO MEDIA d.o.o.",
+      "website": "www.sibenik.in",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "QLINIQA.hr",
+      "publisher": "ProlixMedia d.o.o.",
+      "website": "www.qliniqa.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Direktno.hr",
+      "publisher": "PROPULS d.o.o.",
+      "website": "www.direktno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal VoxFeminae.net - el.pub.",
+      "publisher": "Prostor rodne i medijske kulture K-zona",
+      "website": "www.voxfeminae.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Naši školji",
+      "publisher": "Pučko otvoreno učilište Dom na žalu",
+      "website": "www.nasiskolji.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pulska Svakodnevnica",
+      "publisher": "PULSKA SVAKODNEVNICA",
+      "website": "http://pulskasvakodnevnica.com/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Chill.hr",
+      "publisher": "Quantum Media d.o.o.",
+      "website": "https://chill.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal 023",
+      "publisher": "Quantum Media d.o.o.",
+      "website": "https://023.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "rep.hr",
+      "publisher": "Računalni i ekonomski poslovi- REP d.o.o.",
+      "website": "https://rep.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Studio Europa",
+      "publisher": "RADAR d.o.o.",
+      "website": "https://studioeuropa.online",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Trend portal",
+      "publisher": "RADIO 047 d.o.o.",
+      "website": "http://www.trend.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Banovina portal",
+      "publisher": "RADIO BANOVINA d.o.o.",
+      "website": "www.radio-banovina.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Glina News",
+      "publisher": "RADIO BANOVINA d.o.o.",
+      "website": "www.glina.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Prigorski radio",
+      "publisher": "RADIO KRIŽEVCI d.o.o.",
+      "website": "www.prigorskiradio.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radio Mrežnica",
+      "publisher": "RADIO MREŽNICA d.o.o.",
+      "website": "www.radio-mreznica.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radio Pag",
+      "publisher": "RADIO PAG d.o.o.",
+      "website": "www.radiopag.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radio Prkos",
+      "publisher": "Radio Prkos j.d.o.o.",
+      "website": "https://www.radioprkos.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SISAK PORTAL",
+      "publisher": "RADIO SISAK d.o.o.",
+      "website": "www.sisakportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Selo.hr",
+      "publisher": "Rakun d.o.o.",
+      "website": "www.selo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Radio Borovo",
+      "publisher": "RAPSODIJA d.o.o.",
+      "website": "www.radio-borovo.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Šigureca",
+      "publisher": "RatCat",
+      "website": "https://sigureca.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Razglas.org",
+      "publisher": "Razglas",
+      "website": "www.razglas.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Kutjevački.hr",
+      "publisher": "Razvojna agencija grada Kutjeva ERA - Europska razvojna agencija d.o.o. za usluge",
+      "website": "https://kutjevacki.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Razvojni portal",
+      "publisher": "RAZVOJNI CENTAR PROJEKT PLUS j.d.o.o.",
+      "website": "https://razvojni.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ženski recenziraj",
+      "publisher": "Recenziraj media d.o.o.",
+      "website": "www.zenskirecenziraj.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Makarska Danas",
+      "publisher": "Redakcija j.d.o.o.",
+      "website": "www.makarska-danas.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Regionalnog tjednika",
+      "publisher": "REGIONALNI TJEDNIK d.o.o.",
+      "website": "https://regionalni.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "OK360",
+      "publisher": "Renaix d.o.o.",
+      "website": "www.ok360.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ploče Online",
+      "publisher": "RESET d.o.o.",
+      "website": "https://ploce.com.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Riportal",
+      "publisher": "RI PORTAL j.d.o.o.",
+      "website": "https://riportal.net.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Regionalni internet portal Ri Prsten",
+      "publisher": "Ri Prsten, obrt za usluge, vl. Klaudio Vrančić",
+      "website": "www.riprsten.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal ReStart",
+      "publisher": "Ri ReStart, vl Irena Pandur",
+      "website": "www.restartaj.org",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Komarilos",
+      "publisher": "Rikošet Media j.d.o.o.",
+      "website": "https://komarilos.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "HeritageCroatia portal",
+      "publisher": "Riznica j.d.o.o.",
+      "website": "www.heritagecroatia.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Tjedno.hr",
+      "publisher": "RODNA GODINA j.d.o.o.",
+      "website": "www.tjedno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Romi.hr",
+      "publisher": "Romsko nacionalno vijeće",
+      "website": "www.romi.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "057 info",
+      "publisher": "ROSS MEDIA CONSULTING d.o.o.",
+      "website": "www.057info.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "DANAS.hr",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "https://danas.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "eMedjimurje.hr",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "https://emedjimurje.net.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Net.hr",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "www.net.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "rtl.hr",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "https://www.rtl.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "SiB.hr",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "https://sib.net.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Žena",
+      "publisher": "RTL HRVATSKA d.o.o.",
+      "website": "www.zena.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Wall.hr",
+      "publisher": "S2 d.o.o.",
+      "website": "https://wall.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "portal Savez antifašističkih boraca i antifašista Republike Hrvatske - sabh.hr",
+      "publisher": "Savez antifašističkih boraca i antifašista Republike Hrvatske",
+      "website": "https://sabh.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Phralipen",
+      "publisher": "Savez Roma u Republici Hrvatskoj \"Kali Sara",
+      "website": "www.phralipen.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Radio Rojc",
+      "publisher": "Savez udruga Rojca",
+      "website": "http://radio.rojc.eu",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Sesvete danas",
+      "publisher": "Sesvete danas j.d.o.o.",
+      "website": "www.sesvete-danas.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Agroportal.hr",
+      "publisher": "She media d.o.o.",
+      "website": "www.agroportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Štitnjača.hr",
+      "publisher": "She media d.o.o.",
+      "website": "https://štitnjača.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "7dnevno.hr",
+      "publisher": "Singar d.o.o.",
+      "website": "www.7dnevno.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vjera.hr",
+      "publisher": "Singar d.o.o.",
+      "website": "",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Indirektno.com",
+      "publisher": "Six Sigma, obrt za web i marketing, vl. Vlatka Ružić",
+      "website": "www.indirektno.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dalmatinski portal",
+      "publisher": "Sjeverni pol d.o.o.",
+      "website": "www.dalmatinskiportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "sjeverozapad.hr",
+      "publisher": "Sjeverozapad marketing d.o.o.",
+      "website": "https://sjeverozapad.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "skitnice.hr",
+      "publisher": "Skitnice d.o.o.",
+      "website": "www.skitnice.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ZIP portal",
+      "publisher": "SL KRAPINA KONZALTING d.o.o.",
+      "website": "zip.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "CRONA.hr",
+      "publisher": "Slavonija. in komunikacije j.d.o.o.",
+      "website": "https://www.crona.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sportalo",
+      "publisher": "SMA Agency d.o.o.",
+      "website": "https://sportalo.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Obrtnik.hr",
+      "publisher": "SmartPress, Miljenko Milanović",
+      "website": "https://Obrtnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zazubice.com",
+      "publisher": "SmartPress, Miljenko Milanović",
+      "website": "http://zazubice.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Ekovjesnik",
+      "publisher": "Sodalis projekt d.o.o.",
+      "website": "www.ekovjesnik.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Novosti",
+      "publisher": "Srpsko narodno vijeće",
+      "website": "www.portalnovosti.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "P-portal.net",
+      "publisher": "Srpsko privredno društvo \"Privrednik",
+      "website": "http://www.p-portal.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Start news",
+      "publisher": "Start news d.o.o.",
+      "website": "www.startnews.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "GLAMUR TV",
+      "publisher": "STELLA PROMOCIJA d.o.o.",
+      "website": "www.glamur.tv",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "PS Portal",
+      "publisher": "Strižak d.o.o.",
+      "website": "www.ps-portal.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "ZG-KULT",
+      "publisher": "Strižak d.o.o.",
+      "website": "www.zgkult.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Virovitica.NET",
+      "publisher": "Studijski institut za novinarstvo, kulturu i obrazovanje (SINKO Institut)",
+      "website": "https://www.virovitica.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Jaska danas",
+      "publisher": "Studio Eunoia d.o.o.",
+      "website": "www.jaskadanas.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vgdanas portal",
+      "publisher": "Studio Eunoia d.o.o.",
+      "website": "www.vgdanas.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zgprsten",
+      "publisher": "Studio Eunoia d.o.o.",
+      "website": "www.zgprsten.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Moje Đakovo",
+      "publisher": "STUDIO KAJBA, obrt za web designe i usluge, vl. Adam Kajba",
+      "website": "https://moje-djakovo.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "News portal HIA",
+      "publisher": "SUNSET STUDIOS, vl. Ivor Barić",
+      "website": "http://www.hia.com.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sportnet",
+      "publisher": "SUPER SPORT d.o.o.",
+      "website": "sportnet.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Pressedan.hr",
+      "publisher": "Sveučilište Sjever",
+      "website": "www.pressedan.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "FoodFacts",
+      "publisher": "Sveučilište u Osijeku, Prehrambeno-tehnološki fakultet Osijek",
+      "website": "www.foodfacts.news",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Global",
+      "publisher": "SVEUČILIŠTE U ZAGREBU FAKULTET POLITIČKIH ZNANOSTI",
+      "website": "www.globalnovine.eu",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Mimladi.hr",
+      "publisher": "Svjetski savez mladih Hrvatska",
+      "website": "http://mimladi.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Šibenski kanal",
+      "publisher": "ŠIBENSKO GLASILO j.d.o.o.",
+      "website": "https://sibenskikanal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "egradnja.hr",
+      "publisher": "T & S d.o.o.",
+      "website": "https://egradnja.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Slatkopedija",
+      "publisher": "TAG d.o.o.",
+      "website": "www.slatkopedija.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Portal Najbolje knjige",
+      "publisher": "Tatjana Tolić, samostalna djelatnost registrirana za nakladništvo",
+      "website": "www.najboljeknjige.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Istra24",
+      "publisher": "Techno media grupa d.o.o.",
+      "website": "www.istra24.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Glas Grada",
+      "publisher": "Tele-5 d.o.o.",
+      "website": "www.glasgrada.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Libero portal",
+      "publisher": "Tele-5 d.o.o.",
+      "website": "www.liberoportal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Telegram.hr",
+      "publisher": "TELEGRAM MEDIA GRUPA d.o.o.",
+      "website": "www.telegram.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Teleskop",
+      "publisher": "TELESKOP MEDIA - UDRUGA ZA ZAŠTITU SLOBODE GOVORA I MIŠLJENJA",
+      "website": "https://teleskop.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "STV web",
+      "publisher": "TELEVIZIJA SLAVONIJE I BARANJE d.o.o.",
+      "website": "www.stv.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Terracon News",
+      "publisher": "Terracon d.d.",
+      "website": "http://apoliticni.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "točkanai.hr",
+      "publisher": "Točka Na I Media d.o.o.",
+      "website": "https://tockanai.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Medjimurski.hr",
+      "publisher": "TR Media d.o.o.",
+      "website": "https://medjimurski.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Tunera.info",
+      "publisher": "TUNERA MEDIA d. o. o.",
+      "website": "www.tunera.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Turizam.media",
+      "publisher": "TUNERA MEDIA d. o. o.",
+      "website": "https://turizam.media/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "News portal Cronika.hr",
+      "publisher": "Udruga \"IMAGO",
+      "website": "https://cronika.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "www.ravnododna.com",
+      "publisher": "Udruga \"Jedna nova poruka",
+      "website": "www.ravnododna.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Radio 808",
+      "publisher": "Udruga \"Multimedijalist",
+      "website": "www.radio808.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Paraf.hr",
+      "publisher": "Udruga ABC WEB",
+      "website": "www.paraf.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Dijalog",
+      "publisher": "Udruga Dijalog",
+      "website": "www.dijalog.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Drava-info",
+      "publisher": "Udruga Drava-info",
+      "website": "www.drava-info.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Autograf.hr",
+      "publisher": "Udruga EUROPRESS",
+      "website": "www.autograf.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Web portal Domoljubnog radija",
+      "publisher": "Udruga hrvatskih branitelja Domovinskog rata 121. brigade - pukovnije Nova Gradiška",
+      "website": "www.domoljubniradio.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Braniteljski portal",
+      "publisher": "UDRUGA HRVATSKIH BRANITELJA OBRAMBENOG DOMOVINSKOG RATA BRANITELJSKI PORTAL",
+      "website": "www.braniteljski-portal.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal dnevnih novosti",
+      "publisher": "Udruga hrvatskih branitelja RH",
+      "website": "https://portal.braniteljski-forum.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Laudato.hr",
+      "publisher": "Udruga Ime dobrote",
+      "website": "http://laudato.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Gorgonija.com",
+      "publisher": "Udruga informatičara Imotski",
+      "website": "https://gorgonija.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Moja Dalmacija",
+      "publisher": "Udruga informatičara Imotski",
+      "website": "mojadalmacija.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Autorizirano.hr",
+      "publisher": "Udruga Kišobran",
+      "website": "https://www.autorizirano.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Slavonski portal",
+      "publisher": "UDRUGA KORISNIKA MAGIĆ MALA BEŽIČNIH SUSTAVA MM WIRELESS",
+      "website": "www.slavonskiportal.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Kigo.hr",
+      "publisher": "Udruga Kreativno inteligentno globalno održivo",
+      "website": "www.kigo.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Nemo - časopis za kulturu i društvo",
+      "publisher": "UDRUGA MALI NEMO",
+      "website": "https://nemo-casopis.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Marko Polo Sport .net",
+      "publisher": "Udruga 'Marko Polo Sport'",
+      "website": "www.markopolosport.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Jaska.hr",
+      "publisher": "Udruga Moj grad Jastrebarsko",
+      "website": "www.jaska.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "MURALIST",
+      "publisher": "Udruga Muralist",
+      "website": "https://muralist.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "nogometplus.net",
+      "publisher": "Udruga Nogomet Plus",
+      "website": "www.nogometplus.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Objektiv",
+      "publisher": "Udruga Objektivno za razvoj medijskih sloboda i promicanje kulturnih vrijednosti",
+      "website": "www.objektivno.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "OBRIS - Obrana i sigurnost",
+      "publisher": "Udruga OBRIS - Obrana i sigurnost",
+      "website": "https://obris.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "PRglas",
+      "publisher": "Udruga Okruglica",
+      "website": "www.prglas.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "KRIŽEVCI.INFO – nezavisni portal grada",
+      "publisher": "Udruga P.O.I.N.T.",
+      "website": "www.krizevci.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "PANOPTICUM",
+      "publisher": "Udruga Panopticum",
+      "website": "www.panopticum.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "OgulinEU",
+      "publisher": "Udruga PLUS",
+      "website": "www.ogulin.eu",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "www.pogledaj.to",
+      "publisher": "Udruga POGLEDAJ.TO",
+      "website": "www.pogledaj.to",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Radio Student",
+      "publisher": "Udruga Radio Student",
+      "website": "www.radiostudent.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Identitet.hr",
+      "publisher": "Udruga RAST",
+      "website": "https://identitet.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Domoljubni portal Udruge \"Crne mambe\"",
+      "publisher": "Udruga ratnih veterana Domovinskog rata \"Crne mambe",
+      "website": "http://crnemambe.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "ZG express",
+      "publisher": "Udruga Rukopis",
+      "website": "http://zgexpress.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Slobodni Filozofski",
+      "publisher": "Udruga Slobodni Filozofski",
+      "website": "www.slobodnifilozofski.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Sound Report",
+      "publisher": "Udruga Sound Report",
+      "website": "www.sound-report.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Ziher.hr",
+      "publisher": "Udruga studenata za promicanje kulturnih sadržaja \"Ziher",
+      "website": "www.ziher.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "LIKEmetkovic",
+      "publisher": "Udruga Tratun",
+      "website": "https://likemetkovic.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Frendica.online",
+      "publisher": "Udruga u ime obitelji",
+      "website": "https://frendica.online",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "narod.hr",
+      "publisher": "Udruga u ime obitelji",
+      "website": "www.uimeobitelji.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Valpovština.info",
+      "publisher": "Udruga za kreativni razvoj i informiranje Valpovština info Belišće",
+      "website": "www.valpovstina.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Promise.hr",
+      "publisher": "Udruga za medijsko promicanje istine - Promise",
+      "website": "http://promise.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "OsijekExpress.com",
+      "publisher": "Udruga za multimedijalno izražavanje \"Jež\" iz Osijeka",
+      "website": "www.osijekexpress.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal za nacionalne manjine RH",
+      "publisher": "Udruga za nezavisno kreativno djelovanje - ACT",
+      "website": "https://nacionalnemanjine.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "H-alter",
+      "publisher": "Udruga za nezavisnu medijsku kulturu",
+      "website": "www.h-alter.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Portal Požeški vodič",
+      "publisher": "Udruga za posredovanje, marketing, glazbu, tiskanu i pisanu riječ \"ZLATNA HRVATSKA",
+      "website": "www.pozeskivodic.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Primorski Hrvat",
+      "publisher": "Udruga za promicanje baštine Primorski Hrvat",
+      "website": "www.primorskihrvat.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "TRIS",
+      "publisher": "Udruga za promicanje civilnog društva, medijske kulture i razmjene informacija - TRIS",
+      "website": "www.tris.com.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Booksa.hr",
+      "publisher": "Udruga za promicanje kultura \"Kulturtreger",
+      "website": "www.booksa.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Totalinfo",
+      "publisher": "UDRUGA ZA PROMICANJE KULTURE I UMJETNOSTI I KULTURNU SURADNJU U REGIJI - KULTUROSFERA",
+      "website": "http://totalinfo.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "plusportal.hr",
+      "publisher": "Udruga za promicanje lokalne uprave i samouprave",
+      "website": "https://plusportal.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Internetski portal Lupiga.com",
+      "publisher": "Udruga za promicanje medijske kulture, umjetnosti i tolerancije \"Lupiga - svijet kroz obične oči",
+      "website": "www.lupiga.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Lupa",
+      "publisher": "Udruga za promicanje medijske kulture, umjetnosti i tolerancije \"Lupiga - svijet kroz obične oči",
+      "website": "https://lupa.lupiga.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Liberal.hr",
+      "publisher": "Udruga za promicanje osobnih i ekonomskih sloboda \"Liberal.hr",
+      "website": "www.liberal.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Dobre priče",
+      "publisher": "UDRUGA ZA PROMICANJE POZITIVNIH VRIJEDNOSTI U DRUŠTVU-DOBRE PRIČE",
+      "website": "www.dobre-price.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Internet portal \"vatrogastvo.hr\"",
+      "publisher": "Udruga za promicanje sigurnosti, ekologije i zdravog života",
+      "website": "www.vatrogastvo.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Vizkultura",
+      "publisher": "Udruga za promicanje vizualnih umjetnosti i kulturnu djelatnost - Vizkultura",
+      "website": "http://vizkultura.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Internetski portal Biram DOBRO",
+      "publisher": "UDRUGA ZA PROMICANJE ZDRAVOG NAČINA ŽIVOTA, AMATERSKOG SPORTA I ZAŠTITE OKOLIŠA \"SPORTS LIFE",
+      "website": "www.biramdobro.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Cro-kultura",
+      "publisher": "Udruga za promidžbu hrvatske kulture Cro-kultura",
+      "website": "www.cro-kultura.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Splitski portal",
+      "publisher": "Udruga za promociju kulture mladih \"Splitski portal",
+      "website": "www.split.com.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Kulturistra - web portal za kulturu Istarske županije",
+      "publisher": "Udruga za razvoj audio vizualne umjetnosti \"Metamedij",
+      "website": "www.kulturistra.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Aktiviraj Karlovac!",
+      "publisher": "UDRUGA ZA RAZVOJ GRAĐANSKE I POLITIČKE KULTURE KARLOVAC POLKA",
+      "website": "http://aktivirajkarlovac.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "MojeVrijeme.hr",
+      "publisher": "Udruga za razvoj internetskih sadržaja Hoću stranicu",
+      "website": "www.mojevrijeme.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Dogadjanja.net",
+      "publisher": "Udruga za razvoj kulture \"Točka kulture",
+      "website": "www.dogadjanja.net",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "sloboda.hr",
+      "publisher": "UDRUGA ZA ZAŠTITU SLOBODE GOVORA \"SLOBODA",
+      "website": "https://www.sloboda.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "NISMO SAME",
+      "publisher": "Udruga žena oboljelih i liječenih od raka NISMO SAME",
+      "website": "www.nismosame.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Bilten",
+      "publisher": "Udruženje za medijsku demokraciju",
+      "website": "www.bilten.org",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Filmovi.hr",
+      "publisher": "Umjetnička organizacija Metropolis",
+      "website": "www.filmovi.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Kultura u Zagrebu",
+      "publisher": "Umjetnička organizacija Metropolis",
+      "website": "www.kulturauzagrebu.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "ArtCaffe",
+      "publisher": "Unimedia udruga za promicanje audiovizualne i scenske kulture",
+      "website": "www.artcaffe.eu",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "IN-PORTAL.HR",
+      "publisher": "URIHO - ZAGREB",
+      "website": "www.in-portal.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Hrvatska danas",
+      "publisher": "USB Lijepa Naša - Udruga socijalnog blagostanja Lijepa Naša za promicanje dobrog (kvalitetnog) i dostojanstvenog života",
+      "website": "www.hrvatska-danas.com",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Book.hr",
+      "publisher": "Ustanova Kristofori",
+      "website": "https://book.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vinkulja.hr",
+      "publisher": "V Media d.o.o.",
+      "website": "https://vinkulja.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Varaždinske vijesti",
+      "publisher": "VARAŽDINSKE VIJESTI dioničko društvo",
+      "website": "www.varazdinske-vijesti.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Poslovni.hr",
+      "publisher": "Večernji list d.o.o.",
+      "website": "www.poslovni.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vecernji.hr",
+      "publisher": "Večernji list d.o.o.",
+      "website": "http://www.vecernji.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Moja Domovina",
+      "publisher": "VELEBITSKA RUŽA d.o.o.",
+      "website": "www.moja-domovina.net",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Dubrovnikpress",
+      "publisher": "VERBUM PUBLICUM d.o.o.",
+      "website": "https://www.dubrovnikpress.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Južni",
+      "publisher": "VERBUM PUBLICUM d.o.o.",
+      "website": "https://juzni.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vidi.hr",
+      "publisher": "VIDI-TO d.o.o.",
+      "website": "www.vidi.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Eivanec.com",
+      "publisher": "VIP Digital d.o.o.",
+      "website": "www.eivanec.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Sjeverni.info",
+      "publisher": "VIP Digital d.o.o.",
+      "website": "www.sjeverni.info",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Lokalne vijesti",
+      "publisher": "VIRTUS LIFE d.o.o.",
+      "website": "www.lokalnevijesti.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vitamini.hr",
+      "publisher": "Vitaminoteka d.o.o.",
+      "website": "https://vitamini.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "VODNJANSKI ĐIR",
+      "publisher": "VODNJANSKI ĐIR - Udruga za informiranje građana",
+      "website": "www.vodnjanski.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Adria.fun",
+      "publisher": "Voice of Media d.o.o.",
+      "website": "https://adria.fun",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Media Daily",
+      "publisher": "Voice of Media d.o.o.",
+      "website": "www.mediadaily.biz",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Regionalni.hr",
+      "publisher": "VOX GRUPA d.o.o.",
+      "website": "https://regionalni.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Vžaktualno.hr",
+      "publisher": "VOX media d.o.o.",
+      "website": "https://vzaktualno.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Svijet.hr",
+      "publisher": "Vrelo informacija d.o.o.",
+      "website": "https://www.svijet.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "osijek031.com",
+      "publisher": "WEB ART d.o.o. informatičke djelatnosti",
+      "website": "https://www.osijek031.com/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "VARAŽDINSKI KLOPOTEC",
+      "publisher": "WEB IN ART vl Zvezdana Benković-Šebečić",
+      "website": "https://varazdinski-klopotec.eu",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "XPress.hr",
+      "publisher": "XPress, vl. Vedran Morin",
+      "website": "https://xpress.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zadarski tjednik Plus",
+      "publisher": "ZADARSKI TJEDNIK d.o.o.",
+      "website": "https://zadarskitjednik.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagorje.com",
+      "publisher": "ZAGORJE DIGITAL d.o.o.",
+      "website": "www.zagorje.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zagorje International",
+      "publisher": "ZAGORJE INTERNATIONAL d.o.o.",
+      "website": "https://zagorje-international.net.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Srbi.hr",
+      "publisher": "Zajedničko vijeće općina Vukovar",
+      "website": "www.srbi.hr",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "zamaaero",
+      "publisher": "ZAMA - Zagrebačke mažoretkinje d.o.o.",
+      "website": "https://zamaaero.com",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mojnovac.hr",
+      "publisher": "Zaokret d.o.o.",
+      "website": "https://mojnovac.hr/",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "zaposlena",
+      "publisher": "ZAPOSLENA, d.o.o.",
+      "website": "www.zaposlena.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Mancave.hr - tvoj online brlog",
+      "publisher": "ZEGRA RASADNIK UKRASNOG BILJA, obrt za poljoprivredu i trgovinu, vl. Dario Grbavac",
+      "website": "www.mancave.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Zmaj Info",
+      "publisher": "Zmaj",
+      "website": "www.zmaj.info",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "Pomakni Granice",
+      "publisher": "ZONA IDEJA, VL. ŽELJKA KRMPOTIĆ",
+      "website": "www.pomaknigranice.hr",
+      "nonprofit_status": "Komercijalni"
+    },
+    {
+      "publication": "Žene u Domovinskom ratu",
+      "publisher": "ŽENE U DOMOVINSKOM RATU BJELOVARSKO-BILOGORSKE ŽUPANIJE",
+      "website": "https://zene-domovinski-rat.hr/",
+      "nonprofit_status": "Neprofitni"
+    },
+    {
+      "publication": "zupskiportal.hr",
+      "publisher": "Župski portal d.o.o.",
+      "website": "www.zupskiportal.hr",
+      "nonprofit_status": "Komercijalni"
+    }
+  ],
+  "meta": {
+    "title": "Upisnik pružatelja elektroničkih publikacija u Hrvatskoj - Free Download",
+    "description": "Elektroničke publikacije upisane u Upisnik pružatelja medijskih usluga Agencije za elektroničke medije, s nazivom pružatelja, mrežnom stranicom i statusom neprofitnosti. Contains 578 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Upisnik pružatelja elektroničkih publikacija u Hrvatskoj | ListBase",
+    "seo_description": "Download Upisnik pružatelja elektroničkih publikacija u Hrvatskoj — 578 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 578 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.hr/ckan/dataset/upisnik-pruzatelja-elektronickih-publikacija"
+    ]
+  }
+}
