@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-26T02:25:15.393Z",
-  "total_datasets": 598,
-  "total_records": 839382,
+  "generated": "2026-12-27T02:20:10.232Z",
+  "total_datasets": 599,
+  "total_records": 839436,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -13451,6 +13451,34 @@
         "xlsx": {
           "name": "hr-doseljeni-i-odseljeni-po-zemljama_HR.xlsx",
           "size": 8347
+        }
+      }
+    },
+    {
+      "id": "hr-evidencija-vjerskih-zajednica",
+      "name": "Evidencija vjerskih zajednica u Republici Hrvatskoj",
+      "category": "society",
+      "record_count": 54,
+      "columns": [
+        "name",
+        "status",
+        "seat",
+        "registration_date",
+        "registry_number",
+        "representative_title",
+        "oib"
+      ],
+      "source": "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj",
+      "updated": "2026-12",
+      "size": 17818,
+      "files": {
+        "csv": {
+          "name": "hr-evidencija-vjerskih-zajednica_HR.csv",
+          "size": 7065
+        },
+        "xlsx": {
+          "name": "hr-evidencija-vjerskih-zajednica_HR.xlsx",
+          "size": 11162
         }
       }
     },

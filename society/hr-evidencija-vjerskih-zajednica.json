@@ -1,0 +1,547 @@
+{
+  "id": "hr-evidencija-vjerskih-zajednica",
+  "name": "Evidencija vjerskih zajednica u Republici Hrvatskoj",
+  "title": "Evidencija vjerskih zajednica u Republici Hrvatskoj",
+  "description": "Vjerske zajednice upisane u Evidenciju vjerskih zajednica u Republici Hrvatskoj, sa sjedištem, datumom upisa, evidencijskim brojem i službom osobe ovlaštene za zastupanje. Izvor: Ministarstvo pravosuđa, uprave i digitalne transformacije (data.gov.hr).",
+  "category": "society",
+  "source": "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj",
+  "source_url": "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    },
+    {
+      "key": "seat",
+      "label": "Seat",
+      "type": "string"
+    },
+    {
+      "key": "registration_date",
+      "label": "Registration Date",
+      "type": "date"
+    },
+    {
+      "key": "registry_number",
+      "label": "Registry Number",
+      "type": "number"
+    },
+    {
+      "key": "representative_title",
+      "label": "Representative Title",
+      "type": "string"
+    },
+    {
+      "key": "oib",
+      "label": "Oib",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "REFORMATSKA KRŠĆANSKA CRKVA MAĐARA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Kopačevo, Šandora Petefija 4",
+      "registration_date": "2003-11-13",
+      "registry_number": "20",
+      "representative_title": "Biskup",
+      "oib": "50542093088"
+    },
+    {
+      "name": "EVANĐEOSKA (PENTEKOSTNA) CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica Ivana Kosirnika 76",
+      "registration_date": "2003-09-26",
+      "registry_number": "7",
+      "representative_title": "Predsjednik",
+      "oib": "42767923576"
+    },
+    {
+      "name": "KRISTOVE CRKVE U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica Dragojla Kušlana 21",
+      "registration_date": "2004-04-13",
+      "registry_number": "42",
+      "representative_title": "Predstojnik Vijeća",
+      "oib": "39404217854"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA RIJEKA",
+      "status": "AKTIVNA",
+      "seat": "Rijeka, Ivana Filipovića 9",
+      "registration_date": "2004-02-25",
+      "registry_number": "32",
+      "representative_title": "Predsjednik",
+      "oib": "03878761382"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA KOPRIVNICA",
+      "status": "AKTIVNA",
+      "seat": "Koprivnica, Trg kralja Krešimira 5",
+      "registration_date": "2004-02-26",
+      "registry_number": "35",
+      "representative_title": "Predsjednik",
+      "oib": "47629881026"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA ZAGREB",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Palmotićeva ulica 16",
+      "registration_date": "2004-02-26",
+      "registry_number": "36",
+      "representative_title": "Predsjednik",
+      "oib": "79730915138"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA SPLIT",
+      "status": "AKTIVNA",
+      "seat": "Split, Židovski prolaz 1",
+      "registration_date": "2004-02-27",
+      "registry_number": "37",
+      "representative_title": "Predsjednik",
+      "oib": "95875452278"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA DUBROVNIK",
+      "status": "AKTIVNA",
+      "seat": "Dubrovnik, Žudioska 3",
+      "registration_date": "2004-02-27",
+      "registry_number": "38",
+      "representative_title": "Predsjednica",
+      "oib": "75295583325"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA OSIJEK",
+      "status": "AKTIVNA",
+      "seat": "Osijek, Ulica Stjepana Radića 13",
+      "registration_date": "2004-02-27",
+      "registry_number": "40",
+      "representative_title": "Predsjednik",
+      "oib": "57398501222"
+    },
+    {
+      "name": "CRKVA KRISTOVIH UČENIKA",
+      "status": "AKTIVNA",
+      "seat": "Tenja, Ulica Vladka Mačeka 55",
+      "registration_date": "2004-01-22",
+      "registry_number": "30",
+      "representative_title": "Propovjednik",
+      "oib": "68334196238"
+    },
+    {
+      "name": "EVANGELIČKA CRKVA VALDESE",
+      "status": "AKTIVNA",
+      "seat": "Opatija, Maršala Tita 204",
+      "registration_date": "2003-12-02",
+      "registry_number": "22",
+      "representative_title": "Starješina",
+      "oib": "89301687892"
+    },
+    {
+      "name": "HINDUISTIČKA VJERSKA ZAJEDNICA HRVATSKE",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Jurišićeva ulica 3",
+      "registration_date": "2003-12-05",
+      "registry_number": "25",
+      "representative_title": "Vjerski službenik",
+      "oib": "11003498038"
+    },
+    {
+      "name": "SCIJENTOLOŠKA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Orehovica, Ulica Augusta Cesarca 11",
+      "registration_date": "2003-12-22",
+      "registry_number": "27",
+      "representative_title": "Predsjednik Crkve",
+      "oib": "59676711350"
+    },
+    {
+      "name": "KOORDINACIJA ŽIDOVSKIH OPĆINA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Palmotićeva ulica 16",
+      "registration_date": "2005-03-25",
+      "registry_number": "49",
+      "representative_title": "Predsjednik",
+      "oib": "48684766248"
+    },
+    {
+      "name": "KRŠĆANSKA NEOPENTEKOSTALNA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Kornatska ulica 3",
+      "registration_date": "2003-12-03",
+      "registry_number": "23",
+      "representative_title": "Pastor",
+      "oib": "06229364734"
+    },
+    {
+      "name": "CRNOGORSKA PRAVOSLAVNA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Osijek, Ulica Lorenza Jägera 18",
+      "registration_date": "2006-06-08",
+      "registry_number": "51",
+      "representative_title": "Povjerenik i opunomoćenik",
+      "oib": ""
+    },
+    {
+      "name": "KRŠĆANSKA NAZARENSKA VJERSKA ZAJEDNICA HRVATSKE",
+      "status": "AKTIVNA",
+      "seat": "Kotlina, Petefi Šandora 12",
+      "registration_date": "2010-04-28",
+      "registry_number": "53",
+      "representative_title": "Sluga-propovjednik",
+      "oib": "44521307608"
+    },
+    {
+      "name": "NEOVISNA BAPTISTIČKA CRKVA",
+      "status": "AKTIVNA",
+      "seat": "Čakovec, Ulica Milke Trnine 47A",
+      "registration_date": "2004-01-22",
+      "registry_number": "28",
+      "representative_title": "Tajnik",
+      "oib": "50533935245"
+    },
+    {
+      "name": "KRŠĆANSKA ADVENTISTIČKA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Prilaz Gjure Deželića 77",
+      "registration_date": "2003-09-25",
+      "registry_number": "3",
+      "representative_title": "Predsjednik",
+      "oib": "56794233417"
+    },
+    {
+      "name": "SAVEZ BAPTISTIČKIH CRKAVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica Pavla Radića 30",
+      "registration_date": "2003-09-26",
+      "registry_number": "4",
+      "representative_title": "Predsjednik",
+      "oib": "31912992549"
+    },
+    {
+      "name": "CRKVA BOŽJA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Vinkovci, Kralja Zvonimira 85",
+      "registration_date": "2003-10-09",
+      "registry_number": "8",
+      "representative_title": "Biskup",
+      "oib": "43426200854"
+    },
+    {
+      "name": "SAVEZ KRISTOVIH PENTEKOSTNIH CRKAVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ilica 200",
+      "registration_date": "2003-10-09",
+      "registry_number": "9",
+      "representative_title": "Nadglednik",
+      "oib": "62918433776"
+    },
+    {
+      "name": "REFORMNI POKRET ADVENTISTA SEDMOG DANA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ribnička ulica 12",
+      "registration_date": "2003-10-09",
+      "registry_number": "10",
+      "representative_title": "Predsjednik",
+      "oib": "12980410812"
+    },
+    {
+      "name": "BAHÁ´Í ZAJEDNICA HRVATSKE",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Vrbnička ulica 22",
+      "registration_date": "2003-10-13",
+      "registry_number": "12",
+      "representative_title": "Predstavnik",
+      "oib": "77554738576"
+    },
+    {
+      "name": "JEHOVINI SVJEDOCI - KRŠĆANSKA VJERSKA ZAJEDNICA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Štrokinec 28",
+      "registration_date": "2003-10-13",
+      "registry_number": "13",
+      "representative_title": "PREDSJEDNIK I ZAMJENICI PREDSJEDNIKA",
+      "oib": "41025385791"
+    },
+    {
+      "name": "KRŠĆANSKA PROROČKA CRKVA \"ISUS JE KRALJ\"",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Kotoripska ulica 70",
+      "registration_date": "2004-06-30",
+      "registry_number": "44",
+      "representative_title": "Pastor",
+      "oib": "45691838035"
+    },
+    {
+      "name": "HRVATSKA STAROKATOLIČKA CRKVA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica kneza Branimira 11",
+      "registration_date": "2003-11-05",
+      "registry_number": "18",
+      "representative_title": "Predsjednik Sinodalnog vijeća",
+      "oib": "40998876180"
+    },
+    {
+      "name": "SLOBODNA KATOLIČKA CRKVA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica Pavla Hatza 13",
+      "registration_date": "2004-12-15",
+      "registry_number": "47",
+      "representative_title": "Biskup",
+      "oib": "09119143082"
+    },
+    {
+      "name": "NOVOAPOSTOLSKA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Starotrnjanska ulica 28",
+      "registration_date": "2003-10-22",
+      "registry_number": "15",
+      "representative_title": "Okružni apostol (predsjednik Crkve)",
+      "oib": "82826872147"
+    },
+    {
+      "name": "REFORMIRANA KRŠĆANSKA KALVINSKA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Lug, Crkvena ulica 4",
+      "registration_date": "2003-09-26",
+      "registry_number": "6",
+      "representative_title": "Biskup",
+      "oib": "68677215945"
+    },
+    {
+      "name": "KRISTOVA DUHOVNA CRKVA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, IX. Ravnice 16",
+      "registration_date": "2011-12-19",
+      "registry_number": "54",
+      "representative_title": "Starješina",
+      "oib": "44772456851"
+    },
+    {
+      "name": "MAKEDONSKA PRAVOSLAVNA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Našička ulica 6",
+      "registration_date": "2003-10-28",
+      "registry_number": "17",
+      "representative_title": "Svećenik",
+      "oib": "99789985342"
+    },
+    {
+      "name": "EVANĐEOSKI KRŠĆANI",
+      "status": "AKTIVNA",
+      "seat": "Tenja, Osječka ulica 123",
+      "registration_date": "2005-04-21",
+      "registry_number": "50",
+      "representative_title": "Pastir",
+      "oib": "55881383434"
+    },
+    {
+      "name": "PROTESTANTSKA REFORMIRANA KRŠĆANSKA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Osijek, Franje Markovića 7",
+      "registration_date": "2003-10-14",
+      "registry_number": "14",
+      "representative_title": "Biskup",
+      "oib": "77569668069"
+    },
+    {
+      "name": "EVANGELIČKA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Gundulićeva ulica 28",
+      "registration_date": "2003-09-25",
+      "registry_number": "2",
+      "representative_title": "Biskup",
+      "oib": "60434742308"
+    },
+    {
+      "name": "MEĐUNARODNA UJEDINJENA PENTEKOSTNA CRKVA U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Samobor, Molvička cesta 21",
+      "registration_date": "2004-02-26",
+      "registry_number": "34",
+      "representative_title": "Predsjednik",
+      "oib": "81887934384"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA VIROVITICA",
+      "status": "AKTIVNA",
+      "seat": "Virovitica, Ulica Matije Gupca 78",
+      "registration_date": "2004-02-25",
+      "registry_number": "33",
+      "representative_title": "Predsjednik",
+      "oib": "21765938029"
+    },
+    {
+      "name": "SRPSKA PRAVOSLAVNA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, -",
+      "registration_date": "2004-02-27",
+      "registry_number": "41",
+      "representative_title": "",
+      "oib": ""
+    },
+    {
+      "name": "SAVEZ CRKAVA \"RIJEČ ŽIVOTA\"",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Slavonska avenija 26/11",
+      "registration_date": "2003-12-18",
+      "registry_number": "26",
+      "representative_title": "Predsjednik Vijeća Savjeta",
+      "oib": "00166932403"
+    },
+    {
+      "name": "ŽIDOVSKA VJERSKA ZAJEDNICA BET ISRAEL U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Trg Ivana, Antuna i Vladimira Mažuranića 6",
+      "registration_date": "2006-06-30",
+      "registry_number": "52",
+      "representative_title": "Rabin i predsjednik",
+      "oib": "21465128385"
+    },
+    {
+      "name": "CRKVA CJELOVITOG EVANĐELJA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Zagrebačka cesta 227",
+      "registration_date": "2003-12-03",
+      "registry_number": "24",
+      "representative_title": "Predsjednik",
+      "oib": "39639860527"
+    },
+    {
+      "name": "UNIVERZALNI ŽIVOT",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Martićeva ulica 67",
+      "registration_date": "2004-06-18",
+      "registry_number": "43",
+      "representative_title": "Predsjednik Savjeta i dopredsjednik Savjeta",
+      "oib": "43497184465"
+    },
+    {
+      "name": "ISLAMSKA ZAJEDNICA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Prilaz Safvet-bega Bašagića 1",
+      "registration_date": "2003-09-26",
+      "registry_number": "5",
+      "representative_title": "Predsjednik Mešihata",
+      "oib": "38190246619"
+    },
+    {
+      "name": "EVANGELIČKA METODISTIČKA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Trnjanska cesta 7A",
+      "registration_date": "2004-01-22",
+      "registry_number": "29",
+      "representative_title": "Senior",
+      "oib": "64504437183"
+    },
+    {
+      "name": "BUGARSKA PRAVOSLAVNA CRKVA U HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Medulićeva ulica 18",
+      "registration_date": "2003-11-20",
+      "registry_number": "21",
+      "representative_title": "Svećenik",
+      "oib": "13256372897"
+    },
+    {
+      "name": "CRKVA RADOSNE VIJESTI",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica Pavla Šubića 20",
+      "registration_date": "2005-01-19",
+      "registry_number": "48",
+      "representative_title": "Voditelj ureda",
+      "oib": "50863272755"
+    },
+    {
+      "name": "BUDISTIČKA ZAJEDNICA DHARMALOKA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Ulica kneza Trpimira 17",
+      "registration_date": "2004-01-30",
+      "registry_number": "31",
+      "representative_title": "Predsjednik",
+      "oib": "52740244682"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA ČAKOVEC",
+      "status": "AKTIVNA",
+      "seat": "Čakovec, Martina Pušteka 9",
+      "registration_date": "2004-02-27",
+      "registry_number": "39",
+      "representative_title": "Predsjednik",
+      "oib": "17533748203"
+    },
+    {
+      "name": "MEĐUNARODNO DRUŠTVO ZA SVJESNOST KRIŠNE U REPUBLICI HRVATSKOJ",
+      "status": "AKTIVNA",
+      "seat": "Daruvar, Augusta Šenoe 17",
+      "registration_date": "2003-11-06",
+      "registry_number": "19",
+      "representative_title": "Predsjednik",
+      "oib": "79899683872"
+    },
+    {
+      "name": "KRISTOVA DUHOVNA CRKVA \"MALOKRŠTENIH\"",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Roginina ulica 22",
+      "registration_date": "2003-10-22",
+      "registry_number": "16",
+      "representative_title": "Voditelj",
+      "oib": "04942895005"
+    },
+    {
+      "name": "HRVATSKA ZAJEDNICA CRKVE ISUSA KRISTA SVETACA POSLJEDNJIH DANA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Maksimirska cesta 120",
+      "registration_date": "2003-10-13",
+      "registry_number": "11",
+      "representative_title": "Predsjednik",
+      "oib": "85471722036"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA SLAVONSKI BROD",
+      "status": "AKTIVNA",
+      "seat": "Slavonski Brod, Naselje \"Lutvinka\" 1/4",
+      "registration_date": "2004-10-07",
+      "registry_number": "45",
+      "representative_title": "Predsjednik",
+      "oib": "52466204354"
+    },
+    {
+      "name": "ŽIDOVSKA OPĆINA DARUVAR",
+      "status": "AKTIVNA",
+      "seat": "Daruvar, Frana Kršinića 13",
+      "registration_date": "2004-10-07",
+      "registry_number": "46",
+      "representative_title": "Predsjednik",
+      "oib": "49711144643"
+    },
+    {
+      "name": "KATOLIČKA STARA CRKVA",
+      "status": "AKTIVNA",
+      "seat": "Zagreb, Gjurkov put 32",
+      "registration_date": "2019-07-08",
+      "registry_number": "55",
+      "representative_title": "biskup primas",
+      "oib": "88385037011"
+    }
+  ],
+  "meta": {
+    "title": "Evidencija vjerskih zajednica u Republici Hrvatskoj - Free Download",
+    "description": "Vjerske zajednice upisane u Evidenciju vjerskih zajednica u Republici Hrvatskoj, sa sjedištem, datumom upisa, evidencijskim brojem i službom osobe ovlaštene za zastupanje. Izvor: Ministarstvo pravosuđa, uprave i digitalne transformacije (data.gov.hr). Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Evidencija vjerskih zajednica u Republici Hrvatskoj | ListBase",
+    "seo_description": "Download Evidencija vjerskih zajednica u Republici Hrvatskoj — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj"
+    ]
+  }
+}
