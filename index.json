@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-27T02:20:18.653Z",
-  "total_datasets": 600,
-  "total_records": 840014,
+  "generated": "2026-12-27T02:20:27.001Z",
+  "total_datasets": 601,
+  "total_records": 840041,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -5162,6 +5162,34 @@
         "xlsx": {
           "name": "hr-rusizmi_HR.xlsx",
           "size": 25699
+        }
+      }
+    },
+    {
+      "id": "hr-stanovnistvo-prema-materinskom-jeziku",
+      "name": "Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.)",
+      "category": "language",
+      "record_count": 27,
+      "columns": [
+        "mother_tongue",
+        "count_1991",
+        "share_pct_1991",
+        "count_2001",
+        "share_pct_2001",
+        "count_2011",
+        "share_pct_2011"
+      ],
+      "source": "https://web.dzs.hr/Hrv/censuses/census2011/results/xls/usp_05_HR.xls",
+      "updated": "2026-12",
+      "size": 8065,
+      "files": {
+        "csv": {
+          "name": "hr-stanovnistvo-prema-materinskom-jeziku_HR.csv",
+          "size": 1565
+        },
+        "xlsx": {
+          "name": "hr-stanovnistvo-prema-materinskom-jeziku_HR.xlsx",
+          "size": 8063
         }
       }
     },

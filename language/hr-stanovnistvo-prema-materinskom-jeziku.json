@@ -1,0 +1,304 @@
+{
+  "id": "hr-stanovnistvo-prema-materinskom-jeziku",
+  "name": "Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.)",
+  "title": "Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.)",
+  "description": "Broj i udio stanovnika Republike Hrvatske prema materinskom jeziku prema popisima stanovništva 1991., 2001. i 2011. Izvor: Državni zavod za statistiku.",
+  "category": "language",
+  "source": "https://web.dzs.hr/Hrv/censuses/census2011/results/xls/usp_05_HR.xls",
+  "source_url": "https://web.dzs.hr/Hrv/censuses/census2011/results/xls/usp_05_HR.xls",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "mother_tongue",
+      "label": "Mother Tongue",
+      "type": "string"
+    },
+    {
+      "key": "count_1991",
+      "label": "Count 1991",
+      "type": "number"
+    },
+    {
+      "key": "share_pct_1991",
+      "label": "Share Pct 1991",
+      "type": "number"
+    },
+    {
+      "key": "count_2001",
+      "label": "Count 2001",
+      "type": "number"
+    },
+    {
+      "key": "share_pct_2001",
+      "label": "Share Pct 2001",
+      "type": "number"
+    },
+    {
+      "key": "count_2011",
+      "label": "Count 2011",
+      "type": "number"
+    },
+    {
+      "key": "share_pct_2011",
+      "label": "Share Pct 2011",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "mother_tongue": "Republika Hrvatska",
+      "count_1991": 4784265,
+      "share_pct_1991": 100,
+      "count_2001": 4437460,
+      "share_pct_2001": 100,
+      "count_2011": 4284889,
+      "share_pct_2011": 100
+    },
+    {
+      "mother_tongue": "Hrvatski",
+      "count_1991": 3922725,
+      "share_pct_1991": 81.99,
+      "count_2001": 4265081,
+      "share_pct_2001": 96.12,
+      "count_2011": 4096305,
+      "share_pct_2011": 95.6
+    },
+    {
+      "mother_tongue": "Hrvatsko-srpski",
+      "count_1991": 166837,
+      "share_pct_1991": 3.49,
+      "count_2001": 2054,
+      "share_pct_2001": 0.05,
+      "count_2011": 3059,
+      "share_pct_2011": 0.07
+    },
+    {
+      "mother_tongue": "Albanski",
+      "count_1991": 12735,
+      "share_pct_1991": 0.27,
+      "count_2001": 14621,
+      "share_pct_2001": 0.33,
+      "count_2011": 17069,
+      "share_pct_2011": 0.4
+    },
+    {
+      "mother_tongue": "Bosanski",
+      "count_1991": 6933,
+      "share_pct_1991": 0.14,
+      "count_2001": 9197,
+      "share_pct_2001": 0.21,
+      "count_2011": 16856,
+      "share_pct_2011": 0.39
+    },
+    {
+      "mother_tongue": "Bugarski",
+      "count_1991": 355,
+      "share_pct_1991": 0.01,
+      "count_2001": 265,
+      "share_pct_2001": 0.01,
+      "count_2011": 293,
+      "share_pct_2011": 0.01
+    },
+    {
+      "mother_tongue": "Crnogorski",
+      "count_1991": 528,
+      "share_pct_1991": 0.01,
+      "count_2001": 460,
+      "share_pct_2001": 0.01,
+      "count_2011": 876,
+      "share_pct_2011": 0.02
+    },
+    {
+      "mother_tongue": "Češki",
+      "count_1991": 10378,
+      "share_pct_1991": 0.22,
+      "count_2001": 7178,
+      "share_pct_2001": 0.16,
+      "count_2011": 6292,
+      "share_pct_2011": 0.15
+    },
+    {
+      "mother_tongue": "Mađarski",
+      "count_1991": 19684,
+      "share_pct_1991": 0.41,
+      "count_2001": 12650,
+      "share_pct_2001": 0.29,
+      "count_2011": 10231,
+      "share_pct_2011": 0.24
+    },
+    {
+      "mother_tongue": "Makedonski",
+      "count_1991": 5462,
+      "share_pct_1991": 0.11,
+      "count_2001": 3534,
+      "share_pct_2001": 0.08,
+      "count_2011": 3519,
+      "share_pct_2011": 0.08
+    },
+    {
+      "mother_tongue": "Njemački",
+      "count_1991": 3586,
+      "share_pct_1991": 0.07,
+      "count_2001": 3013,
+      "share_pct_2001": 0.07,
+      "count_2011": 2986,
+      "share_pct_2011": 0.07
+    },
+    {
+      "mother_tongue": "Poljski",
+      "count_1991": 627,
+      "share_pct_1991": 0.01,
+      "count_2001": 536,
+      "share_pct_2001": 0.01,
+      "count_2011": 639,
+      "share_pct_2011": 0.01
+    },
+    {
+      "mother_tongue": "Romski",
+      "count_1991": 7657,
+      "share_pct_1991": 0.16,
+      "count_2001": 7860,
+      "share_pct_2001": 0.18,
+      "count_2011": 14369,
+      "share_pct_2011": 0.34
+    },
+    {
+      "mother_tongue": "Rumunjski",
+      "count_1991": 2118,
+      "share_pct_1991": 0.04,
+      "count_2001": 1205,
+      "share_pct_2001": 0.03,
+      "count_2011": 955,
+      "share_pct_2011": 0.02
+    },
+    {
+      "mother_tongue": "Ruski",
+      "count_1991": 746,
+      "share_pct_1991": 0.02,
+      "count_2001": 1080,
+      "share_pct_2001": 0.02,
+      "count_2011": 1592,
+      "share_pct_2011": 0.04
+    },
+    {
+      "mother_tongue": "Rusinski",
+      "count_1991": 2845,
+      "share_pct_1991": 0.06,
+      "count_2001": 1828,
+      "share_pct_2001": 0.04,
+      "count_2011": 1472,
+      "share_pct_2011": 0.03
+    },
+    {
+      "mother_tongue": "Slovački",
+      "count_1991": 5265,
+      "share_pct_1991": 0.11,
+      "count_2001": 3993,
+      "share_pct_2001": 0.09,
+      "count_2011": 3792,
+      "share_pct_2011": 0.09
+    },
+    {
+      "mother_tongue": "Slovenski",
+      "count_1991": 19341,
+      "share_pct_1991": 0.4,
+      "count_2001": 11872,
+      "share_pct_2001": 0.27,
+      "count_2011": 9220,
+      "share_pct_2011": 0.22
+    },
+    {
+      "mother_tongue": "Srpski",
+      "count_1991": 207300,
+      "share_pct_1991": 4.33,
+      "count_2001": 44629,
+      "share_pct_2001": 1.01,
+      "count_2011": 52879,
+      "share_pct_2011": 1.23
+    },
+    {
+      "mother_tongue": "Srpsko-hrvatski",
+      "count_1991": 288578,
+      "share_pct_1991": 6.03,
+      "count_2001": 4961,
+      "share_pct_2001": 0.11,
+      "count_2011": 7822,
+      "share_pct_2011": 0.18
+    },
+    {
+      "mother_tongue": "Talijanski",
+      "count_1991": 26580,
+      "share_pct_1991": 0.56,
+      "count_2001": 20521,
+      "share_pct_2001": 0.46,
+      "count_2011": 18573,
+      "share_pct_2011": 0.43
+    },
+    {
+      "mother_tongue": "Turski",
+      "count_1991": 492,
+      "share_pct_1991": 0.01,
+      "count_2001": 347,
+      "share_pct_2001": 0.01,
+      "count_2011": 342,
+      "share_pct_2011": 0.01
+    },
+    {
+      "mother_tongue": "Ukrajinski",
+      "count_1991": 1430,
+      "share_pct_1991": 0.03,
+      "count_2001": 1027,
+      "share_pct_2001": 0.02,
+      "count_2011": 1008,
+      "share_pct_2011": 0.02
+    },
+    {
+      "mother_tongue": "Vlaški",
+      "count_1991": 129,
+      "share_pct_1991": 0,
+      "count_2001": 7,
+      "share_pct_2001": 0,
+      "count_2011": 14,
+      "share_pct_2011": 0
+    },
+    {
+      "mother_tongue": "Hebrejski",
+      "count_1991": 23,
+      "share_pct_1991": 0,
+      "count_2001": 8,
+      "share_pct_2001": 0,
+      "count_2011": 30,
+      "share_pct_2011": 0
+    },
+    {
+      "mother_tongue": "Ostali jezici",
+      "count_1991": 7496,
+      "share_pct_1991": 0.16,
+      "count_2001": 2824,
+      "share_pct_2001": 0.06,
+      "count_2011": 5367,
+      "share_pct_2011": 0.13
+    },
+    {
+      "mother_tongue": "Nepoznato",
+      "count_1991": 64415,
+      "share_pct_1991": 1.35,
+      "count_2001": 16709,
+      "share_pct_2001": 0.38,
+      "count_2011": 9329,
+      "share_pct_2011": 0.22
+    }
+  ],
+  "meta": {
+    "title": "Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.) - Free Download",
+    "description": "Broj i udio stanovnika Republike Hrvatske prema materinskom jeziku prema popisima stanovništva 1991., 2001. i 2011. Izvor: Državni zavod za statistiku. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.) | ListBase",
+    "seo_description": "Download Stanovništvo Hrvatske prema materinskom jeziku (popisi 1991., 2001. i 2011.) — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://web.dzs.hr/Hrv/censuses/census2011/results/xls/usp_05_HR.xls"
+    ]
+  }
+}
