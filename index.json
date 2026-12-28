@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-28T02:15:32.156Z",
-  "total_datasets": 603,
-  "total_records": 840179,
+  "generated": "2026-12-28T02:15:40.905Z",
+  "total_datasets": 604,
+  "total_records": 840243,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -13361,6 +13361,29 @@
         "xlsx": {
           "name": "hr-izdaci-za-istrazivanje-i-razvoj-po-podrucjima-znanosti_HR.xlsx",
           "size": 7286
+        }
+      }
+    },
+    {
+      "id": "hr-izumitelji-i-istrazivaci",
+      "name": "Hrvatski izumitelji i istraživači",
+      "category": "science",
+      "record_count": 64,
+      "columns": [
+        "name",
+        "contribution"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10350,
+      "files": {
+        "csv": {
+          "name": "hr-izumitelji-i-istrazivaci_HR.csv",
+          "size": 5983
+        },
+        "xlsx": {
+          "name": "hr-izumitelji-i-istrazivaci_HR.xlsx",
+          "size": 10374
         }
       }
     },
