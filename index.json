@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-28T02:15:23.224Z",
-  "total_datasets": 602,
-  "total_records": 840112,
+  "generated": "2026-12-28T02:15:32.156Z",
+  "total_datasets": 603,
+  "total_records": 840179,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -4210,6 +4210,30 @@
         "xlsx": {
           "name": "hr-zeljeznicke-postaje_HR.xlsx",
           "size": 58052
+        }
+      }
+    },
+    {
+      "id": "hr-antimikrobni-lijekovi",
+      "name": "Antimikrobni lijekovi koji se koriste u Hrvatskoj",
+      "category": "health",
+      "record_count": 67,
+      "columns": [
+        "generic_name",
+        "brand_names",
+        "group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10899,
+      "files": {
+        "csv": {
+          "name": "hr-antimikrobni-lijekovi_HR.csv",
+          "size": 4586
+        },
+        "xlsx": {
+          "name": "hr-antimikrobni-lijekovi_HR.xlsx",
+          "size": 8999
         }
       }
     },

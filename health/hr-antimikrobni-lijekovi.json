@@ -1,0 +1,376 @@
+{
+  "id": "hr-antimikrobni-lijekovi",
+  "name": "Antimikrobni lijekovi koji se koriste u Hrvatskoj",
+  "title": "Antimikrobni lijekovi koji se koriste u Hrvatskoj",
+  "description": "Popis antimikrobnih lijekova (antibakterijskih, antifungalnih i antivirusnih) koji se koriste u Hrvatskoj, s generičkim i zaštićenim imenima.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 67,
+  "columns": [
+    {
+      "key": "generic_name",
+      "label": "Generic Name",
+      "type": "string"
+    },
+    {
+      "key": "brand_names",
+      "label": "Brand Names",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "generic_name": "amikacin",
+      "brand_names": "Nije odobren, ali se nabavlja iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "amoksicilin",
+      "brand_names": "Almacin, Amoksicilin, Amoxil, Ospamox",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "amoksicilin + klavulanska kiselina",
+      "brand_names": "Augmentin, Betaklav, Betaklav duo, Klavax bid, Klovobel, Klavocin, Klavocin bid",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ampicilin",
+      "brand_names": "Nije odobren, ali se nabavlja iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ampicilin + sulbaktam",
+      "brand_names": "Nije odobren, ali se nabavlja iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "azitromicin",
+      "brand_names": "Azibiot, Azitrim, Azitromicin, Azitromicin Lek, Azimed, Sumamed, Thorrax, Zithromax",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "benzatin-fenoksimetilpenicilin",
+      "brand_names": "Silapen",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "benzilpenicilin",
+      "brand_names": "Nije odobren, ali se nabavlja iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "benzilpenicilin + prokain penicilin",
+      "brand_names": "Nije odobren, ali se nabavlja iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefaleksin",
+      "brand_names": "Cefaleksin, Cefalin, Oracef",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefazolin",
+      "brand_names": "Zepilen",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefepim",
+      "brand_names": "Maxipime",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefiksim",
+      "brand_names": "Cefixim",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefoperazon",
+      "brand_names": "Cefobid",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefotaksim",
+      "brand_names": "Cefotaksim",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "eftazidim",
+      "brand_names": "Mirocef, Tenicef",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ceftibuten",
+      "brand_names": "Cedax",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ceftriakson",
+      "brand_names": "Ceftriaxon MIP, Ceftriaxone Kabi, Lendacin, Longaceph, Medaxone, Rocephin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefuroksim",
+      "brand_names": "Axetine, Ketocef, Novuroxim, Xorimax",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "cefuroksimaksetil",
+      "brand_names": "Efox, Novocef, Novuroxim, Zinnat, Xorimax",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ciprofloksacin",
+      "brand_names": "Ciflox, Ciprinol, Ciprobay, Ciprofloksacin Lek, Ciprofloksacin Kabi, Ciprol, Cipromed, Citeral, Ciloxan (kapi za oko i uho)",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "daptomicin",
+      "brand_names": "Cubicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "doksiciklin",
+      "brand_names": "Doksiciklin, Hiramicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "doripenem",
+      "brand_names": "Doribax",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "eritromicin",
+      "brand_names": "Eritromicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "ertapenem",
+      "brand_names": "Invanz",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "gentamicin",
+      "brand_names": "Garamycin, Gentamicin, Gentamicin Jadran",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "imipenem + cilastatin",
+      "brand_names": "Tienam",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "izoniazid + piridoksin",
+      "brand_names": "Eutizon B6",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "klaritromicin",
+      "brand_names": "Clarexid, Fromilid, Klarc, Lekoklar, Makcin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "klindamicin",
+      "brand_names": "Clindamycin, Dalacin C, Klimicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "kloksacilin",
+      "brand_names": "Nije odobren, ali se nabavija iz interventnog uvoza.",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "levofloksacin",
+      "brand_names": "Flexid, Levofloxacin Pliva, Tavanic",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "linezolid",
+      "brand_names": "Zyvoxid",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "linkomicin",
+      "brand_names": "Neloren",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "meropenem",
+      "brand_names": "Meronem, Meropenem Sandoz",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "metronidazol",
+      "brand_names": "Efloran, Medazol, Metronidazol",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "moksifloksacin",
+      "brand_names": "Avelox",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "netilmicin",
+      "brand_names": "Netromycine",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "nitrofurantoin",
+      "brand_names": "Ninur",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "nitroksolin",
+      "brand_names": "Nitroxolin forte",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "norfloksacin",
+      "brand_names": "Nolicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "piperacilin + tazobaktam",
+      "brand_names": "Acipirin, Piperacillin/Tazobactam, Tazocin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "pirazinamid",
+      "brand_names": "Pyrazinamid Krka",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "rifampicin",
+      "brand_names": "Arficin, Rimactan",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "sulfametoksazol + trimetoprim",
+      "brand_names": "Sinersul, Sulotrim",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "teikoplanin",
+      "brand_names": "Targocid",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "telitromicin",
+      "brand_names": "Ketek",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "tigeciklin",
+      "brand_names": "Tygacil",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "tobramicin",
+      "brand_names": "Bramitob",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "vankomicin",
+      "brand_names": "Edicin",
+      "group": "antibakterijski lijekovi"
+    },
+    {
+      "generic_name": "amfotericin",
+      "brand_names": "Amphocil, Amphotericin B",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "anidulafungin",
+      "brand_names": "Ecalta",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "flukonazol",
+      "brand_names": "Diflucan, Fluconazole ReplekPharm, Funzol, Zenafluk",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "itrakonazol",
+      "brand_names": "Itrac 3",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "kaspofungin",
+      "brand_names": "Cancidas",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "ketokonazol",
+      "brand_names": "Oronazol",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "mikonazol",
+      "brand_names": "Daktarin (oralni gel)",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "nistatin",
+      "brand_names": "Nistatin",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "posakonazol",
+      "brand_names": "Noxafil",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "vorikonazol",
+      "brand_names": "Vfend",
+      "group": "antifungalni lijekovi"
+    },
+    {
+      "generic_name": "aciklovir",
+      "brand_names": "Herplex, Virolex",
+      "group": "antivirusni lijekovi"
+    },
+    {
+      "generic_name": "ganciklovir",
+      "brand_names": "Cymevene",
+      "group": "antivirusni lijekovi"
+    },
+    {
+      "generic_name": "lamivudin",
+      "brand_names": "Epivir, Zeffix",
+      "group": "antivirusni lijekovi"
+    },
+    {
+      "generic_name": "oseltamivir",
+      "brand_names": "Tamiflu",
+      "group": "antivirusni lijekovi"
+    },
+    {
+      "generic_name": "valganciklovir",
+      "brand_names": "Valcyte",
+      "group": "antivirusni lijekovi"
+    },
+    {
+      "generic_name": "zanamivir",
+      "brand_names": "Relenza",
+      "group": "antivirusni lijekovi"
+    }
+  ],
+  "meta": {
+    "title": "Antimikrobni lijekovi koji se koriste u Hrvatskoj - Free Download",
+    "description": "Popis antimikrobnih lijekova (antibakterijskih, antifungalnih i antivirusnih) koji se koriste u Hrvatskoj, s generičkim i zaštićenim imenima. Contains 67 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Antimikrobni lijekovi koji se koriste u Hrvatskoj | ListBase",
+    "seo_description": "Download Antimikrobni lijekovi koji se koriste u Hrvatskoj — 67 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 67 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
