@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-27T02:20:27.001Z",
-  "total_datasets": 601,
-  "total_records": 840041,
+  "generated": "2026-12-28T02:15:23.224Z",
+  "total_datasets": 602,
+  "total_records": 840112,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -5715,6 +5715,29 @@
         "xlsx": {
           "name": "hr-melodije-istre-i-kvarnera-pobjednici_HR.xlsx",
           "size": 8784
+        }
+      }
+    },
+    {
+      "id": "hr-muske-klape",
+      "name": "Hrvatske muške klape",
+      "category": "music",
+      "record_count": 71,
+      "columns": [
+        "klapa",
+        "place"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5234,
+      "files": {
+        "csv": {
+          "name": "hr-muske-klape_HR.csv",
+          "size": 1036
+        },
+        "xlsx": {
+          "name": "hr-muske-klape_HR.xlsx",
+          "size": 7974
         }
       }
     },

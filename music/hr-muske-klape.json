@@ -1,0 +1,320 @@
+{
+  "id": "hr-muske-klape",
+  "name": "Hrvatske muške klape",
+  "title": "Hrvatske muške klape",
+  "description": "Popis hrvatskih muških klapa (a cappella pjevačkih skupina) s mjestom gdje je navedeno.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "klapa",
+      "label": "Klapa",
+      "type": "string"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "klapa": "Adrion",
+      "place": ""
+    },
+    {
+      "klapa": "Astoria",
+      "place": "NY, SAD"
+    },
+    {
+      "klapa": "Bilice",
+      "place": ""
+    },
+    {
+      "klapa": "Braciera",
+      "place": ""
+    },
+    {
+      "klapa": "Bunari",
+      "place": "Vodice"
+    },
+    {
+      "klapa": "Cantus",
+      "place": ""
+    },
+    {
+      "klapa": "Cambi",
+      "place": ""
+    },
+    {
+      "klapa": "Čiovo",
+      "place": ""
+    },
+    {
+      "klapa": "Dalmacijacement (DC)",
+      "place": ""
+    },
+    {
+      "klapa": "Dalmacijavino",
+      "place": ""
+    },
+    {
+      "klapa": "Dingač",
+      "place": ""
+    },
+    {
+      "klapa": "Fortica",
+      "place": "Šibenik"
+    },
+    {
+      "klapa": "Garmica",
+      "place": ""
+    },
+    {
+      "klapa": "Galešnik",
+      "place": ""
+    },
+    {
+      "klapa": "Grdelin",
+      "place": ""
+    },
+    {
+      "klapa": "Intrade",
+      "place": ""
+    },
+    {
+      "klapa": "Iskon",
+      "place": ""
+    },
+    {
+      "klapa": "Jadrija",
+      "place": "Šibenik"
+    },
+    {
+      "klapa": "Jelsa",
+      "place": "Zagreb"
+    },
+    {
+      "klapa": "Kana G.",
+      "place": ""
+    },
+    {
+      "klapa": "Kampaneli",
+      "place": ""
+    },
+    {
+      "klapa": "Kamik",
+      "place": ""
+    },
+    {
+      "klapa": "Kaše",
+      "place": ""
+    },
+    {
+      "klapa": "Kaštadi",
+      "place": ""
+    },
+    {
+      "klapa": "Kogul",
+      "place": ""
+    },
+    {
+      "klapa": "Krk",
+      "place": ""
+    },
+    {
+      "klapa": "Kumpanji",
+      "place": ""
+    },
+    {
+      "klapa": "Lučica",
+      "place": ""
+    },
+    {
+      "klapa": "Luka",
+      "place": ""
+    },
+    {
+      "klapa": "Linđo",
+      "place": "Dubrovnik"
+    },
+    {
+      "klapa": "Maslina",
+      "place": ""
+    },
+    {
+      "klapa": "Mostina",
+      "place": ""
+    },
+    {
+      "klapa": "Mriža",
+      "place": ""
+    },
+    {
+      "klapa": "Maestral",
+      "place": "Dubrovnik"
+    },
+    {
+      "klapa": "Munita",
+      "place": ""
+    },
+    {
+      "klapa": "Nostalgija",
+      "place": ""
+    },
+    {
+      "klapa": "Omiš",
+      "place": ""
+    },
+    {
+      "klapa": "Ošjak",
+      "place": ""
+    },
+    {
+      "klapa": "Oštro",
+      "place": ""
+    },
+    {
+      "klapa": "Pasika",
+      "place": ""
+    },
+    {
+      "klapa": "Petrada",
+      "place": ""
+    },
+    {
+      "klapa": "Pinguentum",
+      "place": ""
+    },
+    {
+      "klapa": "pivači KUD-a Cambi",
+      "place": ""
+    },
+    {
+      "klapa": "Puntari",
+      "place": ""
+    },
+    {
+      "klapa": "Poj",
+      "place": ""
+    },
+    {
+      "klapa": "Reful",
+      "place": ""
+    },
+    {
+      "klapa": "Rišpet",
+      "place": ""
+    },
+    {
+      "klapa": "Roko",
+      "place": ""
+    },
+    {
+      "klapa": "Sagena",
+      "place": ""
+    },
+    {
+      "klapa": "Smilje",
+      "place": ""
+    },
+    {
+      "klapa": "Solin",
+      "place": ""
+    },
+    {
+      "klapa": "Stobreč",
+      "place": ""
+    },
+    {
+      "klapa": "Sveti Florijan",
+      "place": ""
+    },
+    {
+      "klapa": "Sveti Juraj HRM",
+      "place": ""
+    },
+    {
+      "klapa": "Sveti Petar",
+      "place": ""
+    },
+    {
+      "klapa": "Subrenum",
+      "place": ""
+    },
+    {
+      "klapa": "Slavić",
+      "place": ""
+    },
+    {
+      "klapa": "Srdela",
+      "place": ""
+    },
+    {
+      "klapa": "Šufit",
+      "place": "Split"
+    },
+    {
+      "klapa": "Šibenik",
+      "place": ""
+    },
+    {
+      "klapa": "Škrlet",
+      "place": ""
+    },
+    {
+      "klapa": "Šubićevac",
+      "place": "Šibenik"
+    },
+    {
+      "klapa": "Teran",
+      "place": ""
+    },
+    {
+      "klapa": "Tić",
+      "place": ""
+    },
+    {
+      "klapa": "Tragos",
+      "place": ""
+    },
+    {
+      "klapa": "Trogir",
+      "place": ""
+    },
+    {
+      "klapa": "Teuta",
+      "place": "Šibenik"
+    },
+    {
+      "klapa": "Vela Luka",
+      "place": ""
+    },
+    {
+      "klapa": "Vinčace",
+      "place": ""
+    },
+    {
+      "klapa": "Zrinski",
+      "place": ""
+    },
+    {
+      "klapa": "Žrnovnica",
+      "place": ""
+    }
+  ],
+  "meta": {
+    "title": "Hrvatske muške klape - Free Download",
+    "description": "Popis hrvatskih muških klapa (a cappella pjevačkih skupina) s mjestom gdje je navedeno. Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hrvatske muške klape | ListBase",
+    "seo_description": "Download Hrvatske muške klape — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
