@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-29T02:21:47.876Z",
-  "total_datasets": 606,
-  "total_records": 840293,
+  "generated": "2026-12-29T02:21:56.599Z",
+  "total_datasets": 607,
+  "total_records": 840304,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -6143,6 +6143,31 @@
         "xlsx": {
           "name": "hr-politicki-skandali_HR.xlsx",
           "size": 7108
+        }
+      }
+    },
+    {
+      "id": "hr-predsjednici-republike-hrvatske",
+      "name": "Predsjednici Republike Hrvatske",
+      "category": "politics",
+      "record_count": 11,
+      "columns": [
+        "president",
+        "term",
+        "election",
+        "party"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_hrvatskih_predsjednika",
+      "updated": "2026-12",
+      "size": 3429,
+      "files": {
+        "csv": {
+          "name": "hr-predsjednici-republike-hrvatske_HR.csv",
+          "size": 955
+        },
+        "xlsx": {
+          "name": "hr-predsjednici-republike-hrvatske_HR.xlsx",
+          "size": 7255
         }
       }
     },

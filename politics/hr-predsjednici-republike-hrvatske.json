@@ -1,0 +1,112 @@
+{
+  "id": "hr-predsjednici-republike-hrvatske",
+  "name": "Predsjednici Republike Hrvatske",
+  "title": "Predsjednici Republike Hrvatske",
+  "description": "Popis mandata predsjednika Republike Hrvatske i obnašatelja dužnosti od 1990. godine, s izborima i stranačkom pripadnošću.",
+  "category": "politics",
+  "source": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_hrvatskih_predsjednika",
+  "source_url": "https://hr.wikipedia.org/wiki/Dodatak%3APopis_hrvatskih_predsjednika",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "president",
+      "label": "President",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "election",
+      "label": "Election",
+      "type": "string"
+    },
+    {
+      "key": "party",
+      "label": "Party",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "president": "Franjo Tuđman",
+      "term": "30. svibnja 1990. – 12. kolovoza 1992.",
+      "election": "1990. (83,14%) izabran u Saboru",
+      "party": "HDZ"
+    },
+    {
+      "president": "Franjo Tuđman",
+      "term": "12. kolovoza 1992. – 11. kolovoza 1997.",
+      "election": "1992. (56,73%)",
+      "party": "HDZ"
+    },
+    {
+      "president": "Franjo Tuđman",
+      "term": "12. kolovoza 1997. – 10. prosinca 1999.",
+      "election": "1997. (61,41%)",
+      "party": "HDZ"
+    },
+    {
+      "president": "Vlatko Pavletić",
+      "term": "10. prosinca 1999. – 2. veljače 2000.",
+      "election": "",
+      "party": "HDZ"
+    },
+    {
+      "president": "Zlatko Tomčić",
+      "term": "2. veljače 2000. – 18. veljače 2000.",
+      "election": "",
+      "party": "HSS"
+    },
+    {
+      "president": "Stjepan Mesić",
+      "term": "18. veljače 2000. – 18. veljače 2005.",
+      "election": "2000. (56,01%)",
+      "party": "HNS*"
+    },
+    {
+      "president": "Stjepan Mesić",
+      "term": "18. veljače 2005. – 18. veljače 2010.",
+      "election": "2005. (65,93%)",
+      "party": "HNS*"
+    },
+    {
+      "president": "Ivo Josipović",
+      "term": "19. veljače 2010. – 18. veljače 2015.",
+      "election": "2010. (60,26%)",
+      "party": "SDP*"
+    },
+    {
+      "president": "Kolinda Grabar-Kitarović",
+      "term": "19. veljače 2015. – 18. veljače 2020.",
+      "election": "2015. (50,74%)",
+      "party": "HDZ*"
+    },
+    {
+      "president": "Zoran Milanović",
+      "term": "19. veljače 2020. – 18. veljače 2025.",
+      "election": "2020. (52,66%)",
+      "party": "SDP*"
+    },
+    {
+      "president": "Zoran Milanović",
+      "term": "19. veljače 2025. –",
+      "election": "2025. (74,68%)",
+      "party": "SDP*"
+    }
+  ],
+  "meta": {
+    "title": "Predsjednici Republike Hrvatske - Free Download",
+    "description": "Popis mandata predsjednika Republike Hrvatske i obnašatelja dužnosti od 1990. godine, s izborima i stranačkom pripadnošću. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Predsjednici Republike Hrvatske | ListBase",
+    "seo_description": "Download Predsjednici Republike Hrvatske — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Dodatak%3APopis_hrvatskih_predsjednika"
+    ]
+  }
+}
