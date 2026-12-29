@@ -1,0 +1,163 @@
+{
+  "id": "hr-plitvicka-jezera-visina-povrsina-dubina",
+  "name": "Plitvička jezera – nadmorska visina, površina i dubina",
+  "title": "Plitvička jezera – nadmorska visina, površina i dubina",
+  "description": "Popis jezera u Nacionalnom parku Plitvička jezera s nadmorskom visinom, površinom, dubinom i pripadnošću gornjim ili donjim jezerima.",
+  "category": "environment",
+  "source": "https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvi%C4%8Dka_jezera",
+  "source_url": "https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvi%C4%8Dka_jezera",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "lake",
+      "label": "Lake",
+      "type": "string"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation M",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    },
+    {
+      "key": "depth_m",
+      "label": "Depth M",
+      "type": "number"
+    },
+    {
+      "key": "lake_group",
+      "label": "Lake Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lake": "Prošćansko jezero",
+      "elevation_m": "636",
+      "area_ha": "68,0",
+      "depth_m": "37",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Ciginovac",
+      "elevation_m": "620",
+      "area_ha": "7,5",
+      "depth_m": "11",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Okrugljak",
+      "elevation_m": "613",
+      "area_ha": "4,1",
+      "depth_m": "15",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Batinovac",
+      "elevation_m": "610",
+      "area_ha": "1,5",
+      "depth_m": "5",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Veliko jezero (Crno jezero)",
+      "elevation_m": "607",
+      "area_ha": "1,5",
+      "depth_m": "8",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Malo jezero (Mali Jovinovac)",
+      "elevation_m": "605",
+      "area_ha": "2,0",
+      "depth_m": "10",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Vir",
+      "elevation_m": "598",
+      "area_ha": "0,6",
+      "depth_m": "4",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Galovac",
+      "elevation_m": "582",
+      "area_ha": "12,5",
+      "depth_m": "24",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Milino jezero",
+      "elevation_m": "564",
+      "area_ha": "1,0",
+      "depth_m": "1",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Gradinsko jezero (Jezerce)",
+      "elevation_m": "553",
+      "area_ha": "8,1",
+      "depth_m": "10",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Veliki Burget",
+      "elevation_m": "545",
+      "area_ha": "0,1",
+      "depth_m": "2",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Kozjak",
+      "elevation_m": "534",
+      "area_ha": "81,5",
+      "depth_m": "46",
+      "lake_group": "Gornja jezera"
+    },
+    {
+      "lake": "Milanovac",
+      "elevation_m": "523",
+      "area_ha": "3,2",
+      "depth_m": "18",
+      "lake_group": "Donja jezera"
+    },
+    {
+      "lake": "Gavanovac",
+      "elevation_m": "514",
+      "area_ha": "1,0",
+      "depth_m": "10",
+      "lake_group": "Donja jezera"
+    },
+    {
+      "lake": "Kaluđerovac",
+      "elevation_m": "505",
+      "area_ha": "2,1",
+      "depth_m": "13",
+      "lake_group": "Donja jezera"
+    },
+    {
+      "lake": "Novakovića Brod",
+      "elevation_m": "503",
+      "area_ha": "0,4",
+      "depth_m": "3",
+      "lake_group": "Donja jezera"
+    }
+  ],
+  "meta": {
+    "title": "Plitvička jezera – nadmorska visina, površina i dubina - Free Download",
+    "description": "Popis jezera u Nacionalnom parku Plitvička jezera s nadmorskom visinom, površinom, dubinom i pripadnošću gornjim ili donjim jezerima. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Plitvička jezera – nadmorska visina, površina i dubina | ListBase",
+    "seo_description": "Download Plitvička jezera – nadmorska visina, površina i dubina — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvi%C4%8Dka_jezera"
+    ]
+  }
+}

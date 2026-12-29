@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-28T02:15:40.905Z",
-  "total_datasets": 604,
-  "total_records": 840243,
+  "generated": "2026-12-29T02:21:38.612Z",
+  "total_datasets": 605,
+  "total_records": 840259,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2785,6 +2785,32 @@
         "xlsx": {
           "name": "hr-osjetljive-morske-vrste-slucajni-ulov_HR.xlsx",
           "size": 9193
+        }
+      }
+    },
+    {
+      "id": "hr-plitvicka-jezera-visina-povrsina-dubina",
+      "name": "Plitvička jezera – nadmorska visina, površina i dubina",
+      "category": "environment",
+      "record_count": 16,
+      "columns": [
+        "lake",
+        "elevation_m",
+        "area_ha",
+        "depth_m",
+        "lake_group"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Nacionalni_park_Plitvi%C4%8Dka_jezera",
+      "updated": "2026-12",
+      "size": 4353,
+      "files": {
+        "csv": {
+          "name": "hr-plitvicka-jezera-visina-povrsina-dubina_HR.csv",
+          "size": 840
+        },
+        "xlsx": {
+          "name": "hr-plitvicka-jezera-visina-povrsina-dubina_HR.xlsx",
+          "size": 7434
         }
       }
     },
