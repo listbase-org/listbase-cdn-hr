@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-29T02:21:38.612Z",
-  "total_datasets": 605,
-  "total_records": 840259,
+  "generated": "2026-12-29T02:21:47.876Z",
+  "total_datasets": 606,
+  "total_records": 840293,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -14052,6 +14052,30 @@
         "xlsx": {
           "name": "hr-prvaci-hrvatske-u-kosarci_HR.xlsx",
           "size": 7750
+        }
+      }
+    },
+    {
+      "id": "hr-prvaci-hrvatske-u-muskoj-odbojci",
+      "name": "Prvaci Hrvatske u muškoj odbojci po sezonama",
+      "category": "sports",
+      "record_count": 34,
+      "columns": [
+        "season",
+        "champion",
+        "runner_up"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Prvenstvo_Hrvatske_u_odbojci",
+      "updated": "2026-12",
+      "size": 5818,
+      "files": {
+        "csv": {
+          "name": "hr-prvaci-hrvatske-u-muskoj-odbojci_HR.csv",
+          "size": 2065
+        },
+        "xlsx": {
+          "name": "hr-prvaci-hrvatske-u-muskoj-odbojci_HR.xlsx",
+          "size": 7727
         }
       }
     },

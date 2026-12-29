@@ -1,0 +1,211 @@
+{
+  "id": "hr-prvaci-hrvatske-u-muskoj-odbojci",
+  "name": "Prvaci Hrvatske u muškoj odbojci po sezonama",
+  "title": "Prvaci Hrvatske u muškoj odbojci po sezonama",
+  "description": "Pobjednici i doprvaci Prvenstva Hrvatske u muškoj odbojci od sezone 1991./92.",
+  "category": "sports",
+  "source": "https://hr.wikipedia.org/wiki/Prvenstvo_Hrvatske_u_odbojci",
+  "source_url": "https://hr.wikipedia.org/wiki/Prvenstvo_Hrvatske_u_odbojci",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "string"
+    },
+    {
+      "key": "champion",
+      "label": "Champion",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1991./92.",
+      "champion": "Mladost Zagreb",
+      "runner_up": "Željezničar Osijek"
+    },
+    {
+      "season": "1992./93.",
+      "champion": "Mladost Zagreb (2)",
+      "runner_up": "Željezničar Osijek"
+    },
+    {
+      "season": "1993./94.",
+      "champion": "Mladost Zagreb (3)",
+      "runner_up": "Željezničar Osijek"
+    },
+    {
+      "season": "1994./95.",
+      "champion": "Mladost Zagreb (4)",
+      "runner_up": "Metalac OLT Osijek"
+    },
+    {
+      "season": "1995./96.",
+      "champion": "Mladost Zagreb (5)",
+      "runner_up": "Metalac OLT Osijek"
+    },
+    {
+      "season": "1996./97.",
+      "champion": "Mladost Zagreb (6)",
+      "runner_up": "Akademičar Zagreb"
+    },
+    {
+      "season": "1997./98.",
+      "champion": "Mladost Zagreb (7)",
+      "runner_up": "Akademičar Zagreb"
+    },
+    {
+      "season": "1998./99.",
+      "champion": "Mladost Zagreb (8)",
+      "runner_up": "Daruvar"
+    },
+    {
+      "season": "1999./2000.",
+      "champion": "Mladost Zagreb (9)",
+      "runner_up": "Mladost Kaštel Lukšić"
+    },
+    {
+      "season": "2000./01.",
+      "champion": "Mladost Zagreb (10)",
+      "runner_up": "Rijeka"
+    },
+    {
+      "season": "2001./02.",
+      "champion": "Mladost Zagreb (11)",
+      "runner_up": "Osijek"
+    },
+    {
+      "season": "2002./03.",
+      "champion": "Mladost Zagreb (12)",
+      "runner_up": "Varaždin"
+    },
+    {
+      "season": "2003./04.",
+      "champion": "Varaždin",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2004./05.",
+      "champion": "Varaždin (2)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2005./06.",
+      "champion": "Mladost Zagreb (13)",
+      "runner_up": "Karlovac"
+    },
+    {
+      "season": "2006./07.",
+      "champion": "Mladost Zagreb (14)",
+      "runner_up": "Varaždin"
+    },
+    {
+      "season": "2007./08.",
+      "champion": "Mladost Zagreb (15)",
+      "runner_up": "Zagreb"
+    },
+    {
+      "season": "2008./09.",
+      "champion": "Zagreb",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2009./10.",
+      "champion": "Mladost Zagreb (16)",
+      "runner_up": "Mladost Marina Kaštela (Kaštel Lukšić)"
+    },
+    {
+      "season": "2010./11.",
+      "champion": "Mladost Zagreb (17)",
+      "runner_up": "Mladost Marina Kaštela (Kaštel Lukšić)"
+    },
+    {
+      "season": "2011./12.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2012./13.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić) (2)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2013./14.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić) (3)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2014./15.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić) (4)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2015./16.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić) (5)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2016./17.",
+      "champion": "Mladost Marina Kaštela (Kaštel Lukšić) (6)",
+      "runner_up": "Mladost Proenergy Zagreb"
+    },
+    {
+      "season": "2017./18.",
+      "champion": "Mladost Proenergy Zagreb (18)",
+      "runner_up": "Mladost Marina Kaštela (Kaštel Lukšić)"
+    },
+    {
+      "season": "2018./19.",
+      "champion": "Mladost Zagreb (19)",
+      "runner_up": "Mladost Ribola Kaštela (Kaštel Lukšić)"
+    },
+    {
+      "season": "2019./20.",
+      "champion": "Mladost Ribola Kaštela (Kaštel Lukšić) (7)",
+      "runner_up": "Mladost Zagreb"
+    },
+    {
+      "season": "2020./21.",
+      "champion": "Mladost Zagreb (20)",
+      "runner_up": "Mursa – Osijek"
+    },
+    {
+      "season": "2021./22.",
+      "champion": "Mladost Zagreb (21)",
+      "runner_up": "Ribola Kaštela (Kaštel Lukšić)"
+    },
+    {
+      "season": "2022./23.",
+      "champion": "Mladost Zagreb (22)",
+      "runner_up": "Mursa – Osijek"
+    },
+    {
+      "season": "2023./24.",
+      "champion": "Mladost Zagreb (23)",
+      "runner_up": "Mursa – Osijek"
+    },
+    {
+      "season": "2024./25.",
+      "champion": "Mursa – Osijek",
+      "runner_up": "Mladost Zagreb"
+    }
+  ],
+  "meta": {
+    "title": "Prvaci Hrvatske u muškoj odbojci po sezonama - Free Download",
+    "description": "Pobjednici i doprvaci Prvenstva Hrvatske u muškoj odbojci od sezone 1991./92. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prvaci Hrvatske u muškoj odbojci po sezonama | ListBase",
+    "seo_description": "Download Prvaci Hrvatske u muškoj odbojci po sezonama — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Prvenstvo_Hrvatske_u_odbojci"
+    ]
+  }
+}
