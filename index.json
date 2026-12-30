@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-30T02:22:38.545Z",
-  "total_datasets": 608,
-  "total_records": 840317,
+  "generated": "2026-12-30T02:22:49.999Z",
+  "total_datasets": 609,
+  "total_records": 840340,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -4685,6 +4685,29 @@
         "xlsx": {
           "name": "hr-generali_HR.xlsx",
           "size": 8648
+        }
+      }
+    },
+    {
+      "id": "hr-hrvatski-glagoljicni-tekstovi",
+      "name": "Hrvatski glagoljični tekstovi",
+      "category": "history",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Kategorija%3AHrvatski_glagolji%C4%8Dni_tekstovi",
+      "updated": "2026-12",
+      "size": 5971,
+      "files": {
+        "csv": {
+          "name": "hr-hrvatski-glagoljicni-tekstovi_HR.csv",
+          "size": 3502
+        },
+        "xlsx": {
+          "name": "hr-hrvatski-glagoljicni-tekstovi_HR.xlsx",
+          "size": 8507
         }
       }
     },

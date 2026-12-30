@@ -1,0 +1,128 @@
+{
+  "id": "hr-hrvatski-glagoljicni-tekstovi",
+  "name": "Hrvatski glagoljični tekstovi",
+  "title": "Hrvatski glagoljični tekstovi",
+  "description": "Hrvatski povijesni tekstovi i spomenici pisani glagoljicom, s kratkim opisom.",
+  "category": "history",
+  "source": "https://hr.wikipedia.org/wiki/Kategorija%3AHrvatski_glagolji%C4%8Dni_tekstovi",
+  "source_url": "https://hr.wikipedia.org/wiki/Kategorija%3AHrvatski_glagolji%C4%8Dni_tekstovi",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Baromićev brevijar",
+      "description": "Baromićev brevijar je brevijar hrvatskog kanonika iz Senja Blaža Baromića na 526 listova, tiskan u Veneciji 13. ožujka 1493."
+    },
+    {
+      "name": "Bašćanska ploča",
+      "description": "Bašćanska ploča je jedan od prvih hrvatskih spomenika."
+    },
+    {
+      "name": "Beramski misal",
+      "description": "Beramski misal ili Ljubljanski misal je misal iz 1450. godine pisan glagoljicom na 245 lista pergamene."
+    },
+    {
+      "name": "Bečki listići",
+      "description": "Bečki listići su najstariji spomenik hrvatske liturgijske književnosti na hrvatskoslavenskom jeziku i najstariji svjedok češko-hrvatskih kulturnih veza."
+    },
+    {
+      "name": "Brozićev brevijar",
+      "description": "Brozićev brevijar je glagoljični časoslov otisnut 1561. u Torresanijevoj tiskari u Mlecima na 1086 stranica, a jedincat je u povijesti tiskarstva zbog čak 250 lijevanih spojenica."
+    },
+    {
+      "name": "Dabarski brevijar",
+      "description": "Dabarski brevijar ili Dabarski molitvenik je brevijar iz ličkoga mjesta Dabra kraj Otočca."
+    },
+    {
+      "name": "Fraščićev psaltir",
+      "description": "Fraščićev psaltir (OENB, Cod. slav. 77) je psaltir iz 1463. pisan glagoljicom na 132 lista papira i pergamene."
+    },
+    {
+      "name": "Grškovićev odlomak apostola",
+      "description": "Grškovićev odlomak apostola spada među najstarije sačuvane slavenske tekstove Apostola (Djela Apostolskih): Pisan je glagoljicom prijelaznog time, između makedonske oble i hrvatske uglaste."
+    },
+    {
+      "name": "Hrvatski brevijar",
+      "description": "Hrvatski brevijar je najveća tiskana knjiga na glagoljici u Hrvatskoj."
+    },
+    {
+      "name": "Humski grafit",
+      "description": "Humski grafit je freska u humskoj crkvi Sv. Jerolima pisana na glagoljici u drugoj polovici 12. stoljeća."
+    },
+    {
+      "name": "Kastavski statut",
+      "description": "Kastavski statut je statut grada Kastva iz 1400., pisan hrvatskim jezikom i glagoljskim pismom."
+    },
+    {
+      "name": "Kločev glagoljaš",
+      "description": "Kločev glagoljaš (lat."
+    },
+    {
+      "name": "Kolunićev zbornik",
+      "description": "Kolunićev zbornik je dovršen 7. srpnja 1486. u Knežoj Vasi kod Otočca."
+    },
+    {
+      "name": "Pariška pjesmarica",
+      "description": "Pariška pjesmarica najstarija je poznata hrvatska pjesmarica, zapisana u Pariškom kodeksu Nacionalne knjižnice Francuske glagoljičnim pismom i dvama jezicima: crkvenoslavenskim su pisani dijelovi bogoslužja, a »narodnim« pučke popijevke."
+    },
+    {
+      "name": "Pariški kodeks",
+      "description": "Pariški kodeks je glagoljički kodeks za koji se pretpostavlja da potječe iz 1380. godine, a čuva se u Nacionalnoj knjižnici Francuske u Parizu."
+    },
+    {
+      "name": "Parčićev misal",
+      "description": "Parčićev misal je glagoljsko izdanje Rimskoga Misala na crkvenoslavenskomu jeziku (»Slavonico idiomate«) iz 1893. koje je priredio Dragutin Antun Parčić."
+    },
+    {
+      "name": "Premudini ostrišci",
+      "description": "Premudini ostrišci, zanani još i kao Bašćanski, dijelovi su razrezanog pergamentnog lista napisanog hrvatskom glagoljicom na dvije pergamentske vrpce (2,1 × 25 cm i 3 × 25,5 cm), ostatci kodeksa iz XII. st."
+    },
+    {
+      "name": "Splitski odlomak misala",
+      "description": "Splitski odlomak misala list je pergamenta opisan glagoljicom u Bosni početkom 13. stoljeća kada se javlja posljednja faza normalnog razvoja glagoljice na bosanskom prostoru."
+    },
+    {
+      "name": "Spovid općena",
+      "description": "Spovid općena je hrvatska glagoljična inkunabula."
+    },
+    {
+      "name": "Svit se konča",
+      "description": "Svit se konča srednjovjekovna je hrvatska pjesma zabilježena u glagoljskom kodeksu Pariška pjesmarica iz 1380. Riječ je o satiri na život klera napisana u dvanaesteračkim stihovima."
+    },
+    {
+      "name": "Tkonski zbornik",
+      "description": "Tkonski zbornik je zbornik iz 16. stoljeća pisan kurzivnom glagoljicom na 170 listova papira."
+    },
+    {
+      "name": "Vinodolski zakonik",
+      "description": "Vinodolski zakonik hrvatski je pisani popis običajnog prava koji je napisan 6. siječnja 1288. godine."
+    },
+    {
+      "name": "Vrbnički statut",
+      "description": "Vrbnički statut (Krčki ili Vrbanski) je statut grada Vrbnika iz 1388., pisan hrvatskim jezikom i glagoljicom, a manjim dijelom i latinicom na latinskom i talijanskom."
+    }
+  ],
+  "meta": {
+    "title": "Hrvatski glagoljični tekstovi - Free Download",
+    "description": "Hrvatski povijesni tekstovi i spomenici pisani glagoljicom, s kratkim opisom. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hrvatski glagoljični tekstovi | ListBase",
+    "seo_description": "Download Hrvatski glagoljični tekstovi — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Kategorija%3AHrvatski_glagolji%C4%8Dni_tekstovi"
+    ]
+  }
+}
