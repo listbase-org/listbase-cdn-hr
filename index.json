@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-30T02:22:49.999Z",
-  "total_datasets": 609,
-  "total_records": 840340,
+  "generated": "2026-12-30T02:23:02.158Z",
+  "total_datasets": 610,
+  "total_records": 840358,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -1238,6 +1238,29 @@
         "xlsx": {
           "name": "hr-prosjecne-place-po-zupanijama-i-djelatnostima-2025_HR.xlsx",
           "size": 19226
+        }
+      }
+    },
+    {
+      "id": "hr-sajmovi-u-hrvatskoj",
+      "name": "Sajmovi u Hrvatskoj",
+      "category": "economy",
+      "record_count": 18,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Kategorija%3ASajmovi_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 5130,
+      "files": {
+        "csv": {
+          "name": "hr-sajmovi-u-hrvatskoj_HR.csv",
+          "size": 2998
+        },
+        "xlsx": {
+          "name": "hr-sajmovi-u-hrvatskoj_HR.xlsx",
+          "size": 8117
         }
       }
     },
