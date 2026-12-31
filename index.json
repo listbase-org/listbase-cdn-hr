@@ -1,12 +1,12 @@
 {
   "lang": "hr",
-  "generated": "2026-12-31T02:15:43.313Z",
-  "total_datasets": 611,
-  "total_records": 840390,
+  "generated": "2026-12-31T02:19:52.785Z",
+  "total_datasets": 612,
+  "total_records": 840410,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -279,6 +279,29 @@
         "xlsx": {
           "name": "hr-pasmine-domacih-zivotinja_HR.xlsx",
           "size": 8309
+        }
+      }
+    },
+    {
+      "id": "hr-poljoprivredne-i-prehrambene-manifestacije",
+      "name": "Poljoprivredne i prehrambene manifestacije u Hrvatskoj",
+      "category": "agriculture",
+      "record_count": 20,
+      "columns": [
+        "event",
+        "description"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Dodatak:Popis_hrvatskih_poljoprivrednih_i_prehrambenih_manifestacija",
+      "updated": "2026-12",
+      "size": 3983,
+      "files": {
+        "csv": {
+          "name": "hr-poljoprivredne-i-prehrambene-manifestacije_HR.csv",
+          "size": 1356
+        },
+        "xlsx": {
+          "name": "hr-poljoprivredne-i-prehrambene-manifestacije_HR.xlsx",
+          "size": 7540
         }
       }
     },
