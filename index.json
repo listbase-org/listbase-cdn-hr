@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-30T02:26:18.179Z",
-  "total_datasets": 610,
-  "total_records": 840358,
+  "generated": "2026-12-31T02:15:43.313Z",
+  "total_datasets": 611,
+  "total_records": 840390,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -3036,6 +3036,29 @@
         "xlsx": {
           "name": "hr-kovanice-kune_HR.xlsx",
           "size": 7880
+        }
+      }
+    },
+    {
+      "id": "hr-minimalna-placa",
+      "name": "Minimalna plaća u Hrvatskoj od 1996.",
+      "category": "finance",
+      "record_count": 32,
+      "columns": [
+        "period",
+        "minimum_wage"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Minimalna_pla%C4%87a_u_Hrvatskoj",
+      "updated": "2026-12",
+      "size": 3999,
+      "files": {
+        "csv": {
+          "name": "hr-minimalna-placa_HR.csv",
+          "size": 912
+        },
+        "xlsx": {
+          "name": "hr-minimalna-placa_HR.xlsx",
+          "size": 7398
         }
       }
     },
