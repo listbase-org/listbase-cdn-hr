@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-31T02:19:52.785Z",
-  "total_datasets": 612,
-  "total_records": 840410,
+  "generated": "2026-12-31T02:20:15.271Z",
+  "total_datasets": 613,
+  "total_records": 840435,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -5379,6 +5379,32 @@
         "xlsx": {
           "name": "hr-turcizmi-u-hrvatskom-jeziku_HR.xlsx",
           "size": 8313
+        }
+      }
+    },
+    {
+      "id": "hr-drzavna-odlikovanja",
+      "name": "Odlikovanja Republike Hrvatske",
+      "category": "law",
+      "record_count": 25,
+      "columns": [
+        "decoration",
+        "type",
+        "awarded_to_foreigners",
+        "criteria",
+        "eligible_recipients"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Odlikovanja_i_priznanja_Republike_Hrvatske",
+      "updated": "2026-12",
+      "size": 10770,
+      "files": {
+        "csv": {
+          "name": "hr-drzavna-odlikovanja_HR.csv",
+          "size": 5918
+        },
+        "xlsx": {
+          "name": "hr-drzavna-odlikovanja_HR.xlsx",
+          "size": 8951
         }
       }
     },

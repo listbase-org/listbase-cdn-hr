@@ -1,0 +1,226 @@
+{
+  "id": "hr-drzavna-odlikovanja",
+  "name": "Odlikovanja Republike Hrvatske",
+  "title": "Odlikovanja Republike Hrvatske",
+  "description": "Pregled sadašnjih hrvatskih državnih odlikovanja, kriterija za dodjelu i osoba kojima se mogu dodijeliti.",
+  "category": "law",
+  "source": "https://hr.wikipedia.org/wiki/Odlikovanja_i_priznanja_Republike_Hrvatske",
+  "source_url": "https://hr.wikipedia.org/wiki/Odlikovanja_i_priznanja_Republike_Hrvatske",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "decoration",
+      "label": "Decoration",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "awarded_to_foreigners",
+      "label": "Awarded To Foreigners",
+      "type": "string"
+    },
+    {
+      "key": "criteria",
+      "label": "Criteria",
+      "type": "string"
+    },
+    {
+      "key": "eligible_recipients",
+      "label": "Eligible Recipients",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "decoration": "Velered kralja Tomislava s lentom i Velikom Danicom",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "djelovanje na uspostavi suverene RH, za izniman doprinos njezinu međunarodnom ugledu i položaju te za visoki doprinos razvitku međudržavnih odnosa između Hrvatske i njihove zemlje.",
+      "eligible_recipients": "poglavari država"
+    },
+    {
+      "decoration": "Velered kraljice Jelene s lentom i Danicom",
+      "type": "civilno / vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "1. doprinos međunarodnom ugledu i položaju RH / 2. izniman doprinos neovisnosti i cjelovitosti RH, izgradnji i napretku RH te za izniman doprinos razvitku odnosa RH i hrvatskog naroda s drugim državama i narodima / 3. izniman doprinos u stvaranju ratne strategije i vojne doktrine, zasluge u izgradnji OSRH te za osobite uspjehe u vođenju i zapovijedanju postrojbama OSRH",
+      "eligible_recipients": "1. dostojanstvenici, visoki državni dužnosnici i čelnici međunarodnih organizacija / 2. hrvatski i stranim predsjednici parlamenata i vlada / 3. vojnim zapovjednicima OSRH"
+    },
+    {
+      "decoration": "Velered kralja Petra Krešimira IV. s lentom i Danicom",
+      "type": "civilno / vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "1. doprinos međunarodnom ugledu i položaju RH / 2. izniman doprinos neovisnosti i cjelovitosti RH, izgradnji i napretku RH te za izniman doprinos razvitku odnosa RH i hrvatskog naroda s drugim državama i narodima / 3. izniman doprinos u stvaranju ratne strategije i vojne doktrine, zasluge u izgradnji OSRH te za osobite uspjehe u vođenju i zapovijedanju postrojbama OSRH",
+      "eligible_recipients": "1. dostojanstvenici, visoki državni dužnosnici i čelnici međunarodnih organizacija / 2. hrvatski i stranim predsjednici parlamenata i vlada / 3. vojnim zapovjednicima OSRH"
+    },
+    {
+      "decoration": "Velered kralja Dmitra Zvonimira s lentom i Danicom",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "izniman doprinos neovisnosti i cjelovitosti RH, odnosima hrvatske države i vjerskih zajednica te za iznimne uspjehe u kulturnom i humanitarnom djelovanju",
+      "eligible_recipients": "visoki hrvatski i strani vjerski dostojanstvenici te visoki dužnosnici"
+    },
+    {
+      "decoration": "Velered predsjednika Republike Franje Tuđmana s lentom i Danicom",
+      "type": "civilno",
+      "awarded_to_foreigners": "ne",
+      "criteria": "kao izraz najvišeg priznanja RH za promicanje hrvatskih državnih i nacionalnih interesa u zemlji i inozemstvu, posebice za promicanje državljanskog jedinstva i nacionalnog zajedništva, državotvornosti i duhovnih vrednota hrvatskog naroda",
+      "eligible_recipients": "hrvatski državljani"
+    },
+    {
+      "decoration": "Red kneza Trpimira s ogrlicom i Danicom",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "izniman doprinos neovisnosti, cjelovitosti i međunarodnom ugledu RH, za izgradnju RH i razvitak odnosa RH i drugih zemalja",
+      "eligible_recipients": "hrvatski i strani ministrima i drugi visoki dužnosnici"
+    },
+    {
+      "decoration": "Red kneza Branimira s ogrlicom",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge stečene promicanjem međunarodnog položaja i ugleda RH i njezina odnosa s drugim državama",
+      "eligible_recipients": "dužnosnici i djelatnici u tijelima državne vlasti, čelnici diplomatsko-konzularnih predstavništava i predstavništava međunarodnih organizacija akreditiranih u RH"
+    },
+    {
+      "decoration": "Red kneza Domagoja s ogrlicom",
+      "type": "civilno / vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "pokazanu osvjedočenu hrabrost i junaštvo u ratu, izravnoj ratnoj opasnosti ili u iznimnim okolnostima u miru",
+      "eligible_recipients": "hrvatski i strani državljani te postrojbe i druge ustrojstvene jedinice OSRH i MUP-a"
+    },
+    {
+      "decoration": "Red Nikole Šubića Zrinskog",
+      "type": "vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "junački čin u ratu, izravnoj ratnoj opasnosti ili iznimnim okolnostima u miru",
+      "eligible_recipients": "hrvatski i strani državljani te postrojbe i druge ustrojstvene jedinice OSRH i MUP-a"
+    },
+    {
+      "decoration": "Red bana Jelačića",
+      "type": "vojno",
+      "awarded_to_foreigners": "ne",
+      "criteria": "iznimno uspješno zapovijedanje postrojbama OSRH, za osobite vojne zasluge u njihovom ustroju i razvitku te postrojbama i drugim ustrojstvenim jedinicama OSRH",
+      "eligible_recipients": "dužnosnici, časnici i zapovjednici postrojbi"
+    },
+    {
+      "decoration": "Red Petra Zrinskog i Frana Krste Frankopana / s pozlaćenim pleterom i s posrebrenim pleterom",
+      "type": "civilno / vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "s pozlaćenim pleterom: dodjeljuje se poginulima za hrvatsku državu u ratu, izravnoj ratnoj opasnosti ili u iznimnim okolnostima u miru / posrebrenim pleterom: dodjeljuje se nestalim u tijeku domovinskog rata",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Ante Starčevića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "doprinos održanju i razvitku hrvatske državotvorne ideje, uspostavom i izgradnjom suverene hrvatske države",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Stjepana Radića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "zasluge i stradanje u borbi za nacionalna i socijalna prava i razvitak hrvatskog naroda",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Marka Marulića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za kulturu",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Blaža Lorkovića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za gospodarstvo",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Ruđera Boškovića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za znanost",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Nikole Tesle",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za izumiteljstvo",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Franje Bučara",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za šport",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Katarine Zrinske",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za zdravstvo, socijalnu skrb i promicanje moralnih vrijednosti",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red Danice hrvatske s likom Antuna Radića",
+      "type": "civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za prosvjetu",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red hrvatskog križa",
+      "type": "vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "sudjelovanje u Domovinskom ratu ako su pri tom bili i teško ranjeni",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red hrvatskog trolista",
+      "type": "vojno / civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobite zasluge za RH stečene u ratu, izravnoj ratnoj opasnosti ili u iznimnim okolnostima u miru",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Red hrvatskog pletera",
+      "type": "vojno / civilno",
+      "awarded_to_foreigners": "da",
+      "criteria": "osobiti doprinos razvitku i ugledu RH i dobrobiti njezinih građana",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Spomenica domovinskog rata",
+      "type": "vojno",
+      "awarded_to_foreigners": "da",
+      "criteria": "sudjelovanje u Domovinskom ratu kao dragovoljci, borci HV-a ili na drugi djelatni način",
+      "eligible_recipients": "hrvatski i strani državljani"
+    },
+    {
+      "decoration": "Spomenica domovinske zahvalnosti",
+      "type": "vojno / civilno",
+      "awarded_to_foreigners": "ne",
+      "criteria": "časnu i uzornu službu",
+      "eligible_recipients": "hrvatski državljani"
+    }
+  ],
+  "meta": {
+    "title": "Odlikovanja Republike Hrvatske - Free Download",
+    "description": "Pregled sadašnjih hrvatskih državnih odlikovanja, kriterija za dodjelu i osoba kojima se mogu dodijeliti. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Odlikovanja Republike Hrvatske | ListBase",
+    "seo_description": "Download Odlikovanja Republike Hrvatske — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Odlikovanja_i_priznanja_Republike_Hrvatske"
+    ]
+  }
+}
