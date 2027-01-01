@@ -1,0 +1,358 @@
+{
+  "id": "hr-imena-baranjskih-naselja-i-etnici",
+  "name": "Narodna i mađarska imena baranjskih naselja i etnici",
+  "title": "Narodna i mađarska imena baranjskih naselja i etnici",
+  "description": "Pregled baranjskih naselja s narodnim ili starim imenima, mađarskim nazivima i nazivima za stanovnike.",
+  "category": "language",
+  "source": "https://hr.wikipedia.org/wiki/Imena_baranjskih_naselja",
+  "source_url": "https://hr.wikipedia.org/wiki/Imena_baranjskih_naselja",
+  "updated": "2027-01",
+  "record_count": 52,
+  "columns": [
+    {
+      "key": "settlement",
+      "label": "Settlement",
+      "type": "string"
+    },
+    {
+      "key": "local_or_old_name",
+      "label": "Local Or Old Name",
+      "type": "string"
+    },
+    {
+      "key": "hungarian_name",
+      "label": "Hungarian Name",
+      "type": "string"
+    },
+    {
+      "key": "demonym",
+      "label": "Demonym",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "settlement": "Baranjsko Petrovo Selo",
+      "local_or_old_name": "Petarda",
+      "hungarian_name": "Petárda",
+      "demonym": "Petarac"
+    },
+    {
+      "settlement": "Batina",
+      "local_or_old_name": "Batina Skela",
+      "hungarian_name": "Kiskőszeg",
+      "demonym": "Batinac, -nka, Batinjanin, -nka"
+    },
+    {
+      "settlement": "Beli Manastir",
+      "local_or_old_name": "Monoštor, Beli",
+      "hungarian_name": "Pélmonostor",
+      "demonym": "Belomanastirac, -rka"
+    },
+    {
+      "settlement": "Bilje",
+      "local_or_old_name": "",
+      "hungarian_name": "Bellye",
+      "demonym": "Biljanin, -nka"
+    },
+    {
+      "settlement": "Bolman",
+      "local_or_old_name": "",
+      "hungarian_name": "Bolmány",
+      "demonym": "Bolmanac, Bolmankuša, Bolmanka"
+    },
+    {
+      "settlement": "Branjina",
+      "local_or_old_name": "Kišfaluba, Kišvaluba",
+      "hungarian_name": "Baranyakisfalud",
+      "demonym": "Branjinac, Kišfalubac, Kišvalubac"
+    },
+    {
+      "settlement": "Branjin Vrh",
+      "local_or_old_name": "Brnjevar, Brenjevar",
+      "hungarian_name": "Baranyavár",
+      "demonym": "Brnjevarac"
+    },
+    {
+      "settlement": "Čeminac",
+      "local_or_old_name": "",
+      "hungarian_name": "Laskafalu",
+      "demonym": "Čeminčanin, -nka"
+    },
+    {
+      "settlement": "Darda",
+      "local_or_old_name": "Tarda",
+      "hungarian_name": "Dárda",
+      "demonym": "Darđanin, -nka"
+    },
+    {
+      "settlement": "Draž",
+      "local_or_old_name": "Daraž",
+      "hungarian_name": "Darázs",
+      "demonym": "Dražanin, -nka, Daražac"
+    },
+    {
+      "settlement": "Duboševica",
+      "local_or_old_name": "Daljok",
+      "hungarian_name": "Dályok",
+      "demonym": "Duboševčanin, -nka"
+    },
+    {
+      "settlement": "Gajić",
+      "local_or_old_name": "Marok",
+      "hungarian_name": "Hercegmárok",
+      "demonym": ""
+    },
+    {
+      "settlement": "Grabovac",
+      "local_or_old_name": "",
+      "hungarian_name": "Albertfalu",
+      "demonym": "Grabovčanin, -nka"
+    },
+    {
+      "settlement": "Jagodnjak",
+      "local_or_old_name": "Kačvala, Kačvola",
+      "hungarian_name": "Kácsfalu",
+      "demonym": "Jagodnjačanin, -nka, Kačvolac, Kačvolkuša"
+    },
+    {
+      "settlement": "Jasenovac",
+      "local_or_old_name": "",
+      "hungarian_name": "Öbölpuszta",
+      "demonym": "Jasenovčanin, -nka"
+    },
+    {
+      "settlement": "Kamenac",
+      "local_or_old_name": "Kuva",
+      "hungarian_name": "Kő",
+      "demonym": "Kamenčanin, -nka"
+    },
+    {
+      "settlement": "Karanac",
+      "local_or_old_name": "Karanča",
+      "hungarian_name": "Karancs",
+      "demonym": "Karančanin, -nka"
+    },
+    {
+      "settlement": "Kneževi Vinogradi",
+      "local_or_old_name": "Suljoš",
+      "hungarian_name": "Hercegszöllős",
+      "demonym": "Suljošanin, -nka"
+    },
+    {
+      "settlement": "Kneževo",
+      "local_or_old_name": "Lak",
+      "hungarian_name": "Főherceglak",
+      "demonym": "Kneževčanin, -nka"
+    },
+    {
+      "settlement": "Kopačevo",
+      "local_or_old_name": "",
+      "hungarian_name": "Kopács",
+      "demonym": ""
+    },
+    {
+      "settlement": "Kotlina",
+      "local_or_old_name": "Šepša",
+      "hungarian_name": "Sepse",
+      "demonym": ""
+    },
+    {
+      "settlement": "Kozarac",
+      "local_or_old_name": "Keškend",
+      "hungarian_name": "Keskend",
+      "demonym": "Kozarčanin, -nka"
+    },
+    {
+      "settlement": "Kozjak",
+      "local_or_old_name": "",
+      "hungarian_name": "Keskenyerdő",
+      "demonym": ""
+    },
+    {
+      "settlement": "Luč",
+      "local_or_old_name": "",
+      "hungarian_name": "Lőcs",
+      "demonym": "Lučanin, -nka"
+    },
+    {
+      "settlement": "Lug",
+      "local_or_old_name": "",
+      "hungarian_name": "Laskó",
+      "demonym": ""
+    },
+    {
+      "settlement": "Majške Međe",
+      "local_or_old_name": "Štiljanovićevo",
+      "hungarian_name": "Szeglak",
+      "demonym": "Majškomeđanac, -nka"
+    },
+    {
+      "settlement": "Mece",
+      "local_or_old_name": "",
+      "hungarian_name": "Mecepuszta",
+      "demonym": "Mecanin"
+    },
+    {
+      "settlement": "Mirkovac",
+      "local_or_old_name": "",
+      "hungarian_name": "Frigyesföld",
+      "demonym": ""
+    },
+    {
+      "settlement": "Mitrovac",
+      "local_or_old_name": "",
+      "hungarian_name": "Mitvárpuszta",
+      "demonym": ""
+    },
+    {
+      "settlement": "Novi Bezdan",
+      "local_or_old_name": "Bezdan",
+      "hungarian_name": "Újbezdán",
+      "demonym": "Bezdanac"
+    },
+    {
+      "settlement": "Novi Bolman",
+      "local_or_old_name": "",
+      "hungarian_name": "Újbolmány",
+      "demonym": "(Novo)Bolmanac"
+    },
+    {
+      "settlement": "Novo Nevesinje",
+      "local_or_old_name": "Nevesinje",
+      "hungarian_name": "Botond",
+      "demonym": "Nevesinjac, -nka"
+    },
+    {
+      "settlement": "Petlovac",
+      "local_or_old_name": "Sentivanj",
+      "hungarian_name": "Baranyaszentistván",
+      "demonym": "Petlovčanin, -nka"
+    },
+    {
+      "settlement": "Podravlje",
+      "local_or_old_name": "",
+      "hungarian_name": "Jenőfalva",
+      "demonym": ""
+    },
+    {
+      "settlement": "Podunavlje",
+      "local_or_old_name": "",
+      "hungarian_name": "Dunaipuszta",
+      "demonym": ""
+    },
+    {
+      "settlement": "Popovac",
+      "local_or_old_name": "Ban",
+      "hungarian_name": "Baranyabán",
+      "demonym": "Popovčanin, -nka, Bancov"
+    },
+    {
+      "settlement": "Sokolovac",
+      "local_or_old_name": "",
+      "hungarian_name": "Katalinpuszta",
+      "demonym": "Sokolovčanin, -nka"
+    },
+    {
+      "settlement": "Sudaraž",
+      "local_or_old_name": "Sudaraš, Sudaraževo",
+      "hungarian_name": "Szudarázs",
+      "demonym": ""
+    },
+    {
+      "settlement": "Suza",
+      "local_or_old_name": "Čuža",
+      "hungarian_name": "Csúza, Csuza",
+      "demonym": ""
+    },
+    {
+      "settlement": "Šećerana",
+      "local_or_old_name": "",
+      "hungarian_name": "Cukorgyár",
+      "demonym": "Šećeranac, -nka"
+    },
+    {
+      "settlement": "Širine",
+      "local_or_old_name": "",
+      "hungarian_name": "Braidaföld",
+      "demonym": "Širinčanin, -nka"
+    },
+    {
+      "settlement": "Šumarina",
+      "local_or_old_name": "Benga",
+      "hungarian_name": "Benge",
+      "demonym": ""
+    },
+    {
+      "settlement": "Švajcarnica",
+      "local_or_old_name": "Švajcernica",
+      "hungarian_name": "Őrhely",
+      "demonym": ""
+    },
+    {
+      "settlement": "Tikveš",
+      "local_or_old_name": "",
+      "hungarian_name": "Tököspuszta",
+      "demonym": ""
+    },
+    {
+      "settlement": "Topolje",
+      "local_or_old_name": "Ižip",
+      "hungarian_name": "Izsép",
+      "demonym": "Ižipac, Ižipkinja"
+    },
+    {
+      "settlement": "Torjanci",
+      "local_or_old_name": "",
+      "hungarian_name": "Torjánc",
+      "demonym": "Torjančanin, -nka"
+    },
+    {
+      "settlement": "Tvrđavica",
+      "local_or_old_name": "Kišdarda",
+      "hungarian_name": "Kisdárda",
+      "demonym": ""
+    },
+    {
+      "settlement": "Uglješ",
+      "local_or_old_name": "",
+      "hungarian_name": "Ölyves",
+      "demonym": "Uglješanin, -nka"
+    },
+    {
+      "settlement": "Vardarac",
+      "local_or_old_name": "",
+      "hungarian_name": "Várdaróc",
+      "demonym": "Vardarčanin, -nka"
+    },
+    {
+      "settlement": "Zeleno Polje",
+      "local_or_old_name": "",
+      "hungarian_name": "Szentistvánpuszta",
+      "demonym": ""
+    },
+    {
+      "settlement": "Zlatna Greda",
+      "local_or_old_name": "",
+      "hungarian_name": "Bokroshátpuszta",
+      "demonym": ""
+    },
+    {
+      "settlement": "Zmajevac",
+      "local_or_old_name": "Velišmarta",
+      "hungarian_name": "Vörösmart",
+      "demonym": "Zmajevčanin, -nka"
+    }
+  ],
+  "meta": {
+    "title": "Narodna i mađarska imena baranjskih naselja i etnici - Free Download",
+    "description": "Pregled baranjskih naselja s narodnim ili starim imenima, mađarskim nazivima i nazivima za stanovnike. Contains 52 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Narodna i mađarska imena baranjskih naselja i etnici | ListBase",
+    "seo_description": "Download Narodna i mađarska imena baranjskih naselja i etnici — 52 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 52 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Imena_baranjskih_naselja"
+    ]
+  }
+}

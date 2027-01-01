@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2027-01-01T02:16:18.018Z",
-  "total_datasets": 615,
-  "total_records": 840522,
+  "generated": "2027-01-01T02:16:26.696Z",
+  "total_datasets": 616,
+  "total_records": 840574,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -5139,6 +5139,31 @@
         "xlsx": {
           "name": "hr-hrvatski-rjecnici_HR.xlsx",
           "size": 12232
+        }
+      }
+    },
+    {
+      "id": "hr-imena-baranjskih-naselja-i-etnici",
+      "name": "Narodna i mađarska imena baranjskih naselja i etnici",
+      "category": "language",
+      "record_count": 52,
+      "columns": [
+        "settlement",
+        "local_or_old_name",
+        "hungarian_name",
+        "demonym"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Imena_baranjskih_naselja",
+      "updated": "2027-01",
+      "size": 9593,
+      "files": {
+        "csv": {
+          "name": "hr-imena-baranjskih-naselja-i-etnici_HR.csv",
+          "size": 2569
+        },
+        "xlsx": {
+          "name": "hr-imena-baranjskih-naselja-i-etnici_HR.xlsx",
+          "size": 8880
         }
       }
     },
