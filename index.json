@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2026-12-31T02:20:15.271Z",
-  "total_datasets": 613,
-  "total_records": 840435,
+  "generated": "2027-01-01T02:16:09.427Z",
+  "total_datasets": 614,
+  "total_records": 840493,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -13841,6 +13841,35 @@
         "xlsx": {
           "name": "hr-narodnosti-popis-2021_HR.xlsx",
           "size": 7480
+        }
+      }
+    },
+    {
+      "id": "hr-opcine-manjinski-jezici-sluzbena-uporaba",
+      "name": "Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi",
+      "category": "society",
+      "record_count": 58,
+      "columns": [
+        "municipality",
+        "minority_language_name",
+        "language",
+        "settlements",
+        "basis_of_introduction",
+        "population",
+        "population_share",
+        "county"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Manjinski_jezici_u_Hrvatskoj",
+      "updated": "2027-01",
+      "size": 20493,
+      "files": {
+        "csv": {
+          "name": "hr-opcine-manjinski-jezici-sluzbena-uporaba_HR.csv",
+          "size": 6396
+        },
+        "xlsx": {
+          "name": "hr-opcine-manjinski-jezici-sluzbena-uporaba_HR.xlsx",
+          "size": 10605
         }
       }
     },

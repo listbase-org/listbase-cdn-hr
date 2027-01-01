@@ -1,0 +1,646 @@
+{
+  "id": "hr-opcine-manjinski-jezici-sluzbena-uporaba",
+  "name": "Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi",
+  "title": "Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi",
+  "description": "Popis hrvatskih gradova i općina u kojima su manjinski jezici u službenoj uporabi, s naseljima, osnovom uvođenja i povijesnim podacima o stanovništvu (uglavnom 2011.).",
+  "category": "society",
+  "source": "https://hr.wikipedia.org/wiki/Manjinski_jezici_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/Manjinski_jezici_u_Hrvatskoj",
+  "updated": "2027-01",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "minority_language_name",
+      "label": "Minority Language Name",
+      "type": "string"
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "type": "string"
+    },
+    {
+      "key": "settlements",
+      "label": "Settlements",
+      "type": "string"
+    },
+    {
+      "key": "basis_of_introduction",
+      "label": "Basis Of Introduction",
+      "type": "string"
+    },
+    {
+      "key": "population",
+      "label": "Population",
+      "type": "number"
+    },
+    {
+      "key": "population_share",
+      "label": "Population Share",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "municipality": "Končanica",
+      "minority_language_name": "Končenice",
+      "language": "Češki",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2360",
+      "population_share": "47,03 %",
+      "county": "Bjelovarsko-bilogorska"
+    },
+    {
+      "municipality": "Daruvar",
+      "minority_language_name": "Daruvar",
+      "language": "Češki",
+      "settlements": "Ljudevit Selo, Daruvar, Donji Daruvar, Gornji Daruvar i Doljani",
+      "basis_of_introduction": "lokalni statut",
+      "population": "11.633",
+      "population_share": "21,36 %",
+      "county": "Bjelovarsko-bilogorska"
+    },
+    {
+      "municipality": "Kneževi Vinogradi",
+      "minority_language_name": "Hercegszöllős",
+      "language": "Mađarski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "4614",
+      "population_share": "38,66 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Bilje",
+      "minority_language_name": "Bellye",
+      "language": "Mađarski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "5642",
+      "population_share": "29,62 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Ernestinovo",
+      "minority_language_name": "Ernestinovo",
+      "language": "Mađarski",
+      "settlements": "Laslovo",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2225 (2001.)",
+      "population_share": "22 % (2001.)",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Petlovac",
+      "minority_language_name": "Baranyaszentistván",
+      "language": "Mađarski",
+      "settlements": "Novi Bezdan",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2405",
+      "population_share": "13,72 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Tompojevci",
+      "minority_language_name": "Tompojevci",
+      "language": "Mađarski",
+      "settlements": "Čakovci",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1561",
+      "population_share": "9,01 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Tordinci",
+      "minority_language_name": "Valkótard",
+      "language": "Mađarski",
+      "settlements": "Korog",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2251 (2001.)",
+      "population_share": "18 % (2001.)",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Punitovci",
+      "minority_language_name": "Punitovci",
+      "language": "Slovački",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1850 (2001.)",
+      "population_share": "36,94 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Našice",
+      "minority_language_name": "",
+      "language": "Slovački",
+      "settlements": "Jelisavac",
+      "basis_of_introduction": "lokalni statut",
+      "population": "16.224",
+      "population_share": "5,57 % (2001.)",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Vrbovsko",
+      "minority_language_name": "Врбовско",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "5076",
+      "population_share": "35,22 %",
+      "county": "Primorsko-goranska"
+    },
+    {
+      "municipality": "Vukovar",
+      "minority_language_name": "Вуковар",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "27.683",
+      "population_share": "34,87 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Biskupija",
+      "minority_language_name": "Бискупија",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1699 (2001.)",
+      "population_share": "85,46 %",
+      "county": "Šibensko-kninska"
+    },
+    {
+      "municipality": "Borovo",
+      "minority_language_name": "Борово",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "5056",
+      "population_share": "89,73 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Civljane",
+      "minority_language_name": "Цивљане",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "239",
+      "population_share": "78,66 %",
+      "county": "Šibensko-kninska"
+    },
+    {
+      "municipality": "Donji Kukuruzari",
+      "minority_language_name": "Доњи Кукурузари",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1634",
+      "population_share": "34,82 %",
+      "county": "Sisačko-moslavačka"
+    },
+    {
+      "municipality": "Dvor",
+      "minority_language_name": "Двор",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "6233",
+      "population_share": "71,90 %",
+      "county": "Sisačko-moslavačka"
+    },
+    {
+      "municipality": "Erdut",
+      "minority_language_name": "Ердут",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "7308",
+      "population_share": "54,56 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Ervenik",
+      "minority_language_name": "Ервеник",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1105",
+      "population_share": "97,19 %",
+      "county": "Šibensko-kninska"
+    },
+    {
+      "municipality": "Gračac",
+      "minority_language_name": "Грачац",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "4690",
+      "population_share": "45,16 %",
+      "county": "Zadarska"
+    },
+    {
+      "municipality": "Gvozd",
+      "minority_language_name": "Гвозд ili Вргинмост",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2970",
+      "population_share": "66,53 %",
+      "county": "Sisačko-moslavačka"
+    },
+    {
+      "municipality": "Jagodnjak",
+      "minority_language_name": "Јагодњак",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2040",
+      "population_share": "65,89 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Kistanje",
+      "minority_language_name": "Кистање",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "3481",
+      "population_share": "62,22 %",
+      "county": "Šibensko-kninska"
+    },
+    {
+      "municipality": "Krnjak",
+      "minority_language_name": "Крњак",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1985",
+      "population_share": "68,61 %",
+      "county": "Karlovačka"
+    },
+    {
+      "municipality": "Markušica",
+      "minority_language_name": "Маркушица",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2576",
+      "population_share": "90,10 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Negoslavci",
+      "minority_language_name": "Негославци",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1463",
+      "population_share": "96,86 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Plaški",
+      "minority_language_name": "Плашки",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2292 (2001.)",
+      "population_share": "45,55 %",
+      "county": "Karlovačka"
+    },
+    {
+      "municipality": "Šodolovci",
+      "minority_language_name": "Шодоловци",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1653",
+      "population_share": "82,58 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Trpinja",
+      "minority_language_name": "Трпиња",
+      "language": "Srpski",
+      "settlements": "sva naselja osim Ćelije",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "5572",
+      "population_share": "89,75 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Udbina",
+      "minority_language_name": "Удбина",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1874",
+      "population_share": "51,12 %",
+      "county": "Ličko-senjska"
+    },
+    {
+      "municipality": "Vojnić",
+      "minority_language_name": "Војнић",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "4764",
+      "population_share": "44,71 %",
+      "county": "Karlovačka"
+    },
+    {
+      "municipality": "Vrhovine",
+      "minority_language_name": "Врховине",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "1381",
+      "population_share": "80,23 %",
+      "county": "Ličko-senjska"
+    },
+    {
+      "municipality": "Donji Lapac",
+      "minority_language_name": "Доњи Лапац",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "2113",
+      "population_share": "80,64 %",
+      "county": "Ličko-senjska"
+    },
+    {
+      "municipality": "Kneževi Vinogradi",
+      "minority_language_name": "Кнежеви Виногради",
+      "language": "Srpski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "4614",
+      "population_share": "18,43 %",
+      "county": "Osječko-baranjska"
+    },
+    {
+      "municipality": "Nijemci",
+      "minority_language_name": "Нијемци",
+      "language": "Srpski",
+      "settlements": "Banovci i Vinkovački Banovci",
+      "basis_of_introduction": "lokalni statut",
+      "population": "4705",
+      "population_share": "10,95 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Grožnjan",
+      "minority_language_name": "Grisignana",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon",
+      "population": "785 (2001.)",
+      "population_share": "39,40 %",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Brtonigla",
+      "minority_language_name": "Verteneglio",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "Ustavni zakon (2001.)",
+      "population": "1873 (2001.)",
+      "population_share": "37,37 % (2001.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Buje",
+      "minority_language_name": "Buie",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "5127",
+      "population_share": "",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Cres",
+      "minority_language_name": "Cherso",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2959 (2001.)",
+      "population_share": "",
+      "county": "Primorsko-goranska"
+    },
+    {
+      "municipality": "Novigrad",
+      "minority_language_name": "Cittanova",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "4345",
+      "population_share": "10,20 %",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Poreč",
+      "minority_language_name": "Parenzo",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "16.696",
+      "population_share": "3,2 %",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Pula",
+      "minority_language_name": "Pola",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "57.460",
+      "population_share": "4,43 %",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Rijeka",
+      "minority_language_name": "Fiume",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "128.624",
+      "population_share": "1,90 %",
+      "county": "Primorsko-goranska"
+    },
+    {
+      "municipality": "Rovinj",
+      "minority_language_name": "Rovigno",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "14.294",
+      "population_share": "11,5 % (2001.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Umag",
+      "minority_language_name": "Umago",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "13.467 (2001.)",
+      "population_share": "18,3 % (2001.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Vodnjan",
+      "minority_language_name": "Dignano",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "6119",
+      "population_share": "16,62 %",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Bale",
+      "minority_language_name": "Valle d'Istria",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1127",
+      "population_share": "36,61 % (1991.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Fažana",
+      "minority_language_name": "Fasana",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "3635",
+      "population_share": "4,82 % (1991.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Funtana",
+      "minority_language_name": "Fontane",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "831 (2001.)",
+      "population_share": "3,12 % (1991.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Kaštelir-Labinci",
+      "minority_language_name": "Castellier-Santa Domenica",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1334 (2001.)",
+      "population_share": "",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Ližnjan",
+      "minority_language_name": "Lisignano",
+      "language": "Talijanski",
+      "settlements": "Šišan",
+      "basis_of_introduction": "lokalni statut",
+      "population": "3965",
+      "population_share": "",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Motovun",
+      "minority_language_name": "Montona",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "983 (2001.)",
+      "population_share": "9,87 % (2001.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Oprtalj",
+      "minority_language_name": "Portole",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "850",
+      "population_share": "",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Tar-Vabriga",
+      "minority_language_name": "Torre-Abrega",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1506 (2001.)",
+      "population_share": "",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Višnjan",
+      "minority_language_name": "Visignano",
+      "language": "Talijanski",
+      "settlements": "Višnjan, Markovac, Deklevi, Benčani, Štuti, Bucalovići, Legovići, Strpačići, Barat i Farini",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2187 (2001.)",
+      "population_share": "9,1 % (2001.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Vrsar",
+      "minority_language_name": "Orsera",
+      "language": "Talijanski",
+      "settlements": "sva naselja",
+      "basis_of_introduction": "lokalni statut",
+      "population": "2703 (2001.)",
+      "population_share": "5,66 % (1991.)",
+      "county": "Istarska"
+    },
+    {
+      "municipality": "Bogdanovci",
+      "minority_language_name": "Богдановци",
+      "language": "Rusinski",
+      "settlements": "Petrovci",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1960",
+      "population_share": "22,65 %",
+      "county": "Vukovarsko-srijemska"
+    },
+    {
+      "municipality": "Tompojevci",
+      "minority_language_name": "Томпојевци",
+      "language": "Rusinski",
+      "settlements": "Mikluševci",
+      "basis_of_introduction": "lokalni statut",
+      "population": "1561",
+      "population_share": "17,38 %",
+      "county": "Vukovarsko-srijemska"
+    }
+  ],
+  "meta": {
+    "title": "Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi - Free Download",
+    "description": "Popis hrvatskih gradova i općina u kojima su manjinski jezici u službenoj uporabi, s naseljima, osnovom uvođenja i povijesnim podacima o stanovništvu (uglavnom 2011.). Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi | ListBase",
+    "seo_description": "Download Općine u Hrvatskoj s manjinskim jezicima u službenoj uporabi — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Manjinski_jezici_u_Hrvatskoj"
+    ]
+  }
+}
