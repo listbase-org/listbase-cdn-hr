@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2027-01-02T02:15:23.104Z",
-  "total_datasets": 618,
-  "total_records": 840613,
+  "generated": "2027-01-02T02:15:32.158Z",
+  "total_datasets": 619,
+  "total_records": 840628,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -15259,6 +15259,33 @@
         "xlsx": {
           "name": "hr-spomendani_HR.xlsx",
           "size": 7431
+        }
+      }
+    },
+    {
+      "id": "hr-susreti-katolicke-mladezi",
+      "name": "Datumi i mjesta održavanja susreta hrvatske katoličke mladeži",
+      "category": "time",
+      "record_count": 15,
+      "columns": [
+        "year",
+        "date",
+        "location",
+        "diocese",
+        "motto",
+        "attendance"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Susret_hrvatske_katoli%C4%8Dke_mlade%C5%BEi",
+      "updated": "2027-01",
+      "size": 4989,
+      "files": {
+        "csv": {
+          "name": "hr-susreti-katolicke-mladezi_HR.csv",
+          "size": 1405
+        },
+        "xlsx": {
+          "name": "hr-susreti-katolicke-mladezi_HR.xlsx",
+          "size": 7865
         }
       }
     },
