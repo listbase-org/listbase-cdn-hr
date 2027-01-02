@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2027-01-02T02:15:14.131Z",
-  "total_datasets": 617,
-  "total_records": 840585,
+  "generated": "2027-01-02T02:15:23.104Z",
+  "total_datasets": 618,
+  "total_records": 840613,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -13410,6 +13410,29 @@
         "xlsx": {
           "name": "hr-zupanije_HR.xlsx",
           "size": 7867
+        }
+      }
+    },
+    {
+      "id": "hr-asteroidi-otkriveni-u-puli",
+      "name": "Asteroidi koje je Johann Palisa otkrio iz Mornaričke zvjezdarnice u Puli",
+      "category": "science",
+      "record_count": 28,
+      "columns": [
+        "asteroid",
+        "discovery_date"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Mornari%C4%8Dka_zvjezdarnica_u_Puli",
+      "updated": "2027-01",
+      "size": 4108,
+      "files": {
+        "csv": {
+          "name": "hr-asteroidi-otkriveni-u-puli_HR.csv",
+          "size": 993
+        },
+        "xlsx": {
+          "name": "hr-asteroidi-otkriveni-u-puli_HR.xlsx",
+          "size": 7432
         }
       }
     },
