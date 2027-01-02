@@ -1,0 +1,112 @@
+{
+  "id": "hr-osmobitna-racunala",
+  "name": "8-bitna računala hrvatske proizvodnje",
+  "title": "8-bitna računala hrvatske proizvodnje",
+  "description": "Pregled osmobitnih računala proizvedenih u Hrvatskoj, s proizvođačima i mjestima proizvodnje.",
+  "category": "tech",
+  "source": "https://hr.wikipedia.org/wiki/Ra%C4%8Dunalna_djelatnost_u_Hrvatskoj",
+  "source_url": "https://hr.wikipedia.org/wiki/Ra%C4%8Dunalna_djelatnost_u_Hrvatskoj",
+  "updated": "2027-01",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Galeb",
+      "manufacturer": "P.E.L.",
+      "location": "Varaždin",
+      "year": ""
+    },
+    {
+      "name": "Orao",
+      "manufacturer": "P.E.L.",
+      "location": "Varaždin",
+      "year": ""
+    },
+    {
+      "name": "TRS–703",
+      "manufacturer": "Tvornica računskih strojeva",
+      "location": "Zagreb",
+      "year": ""
+    },
+    {
+      "name": "Tamara 2",
+      "manufacturer": "Velebit OOUR Informatika",
+      "location": "Zagreb",
+      "year": ""
+    },
+    {
+      "name": "M-11",
+      "manufacturer": "Infosistem-Tehničar",
+      "location": "Zagreb",
+      "year": ""
+    },
+    {
+      "name": "Ivel Ultra",
+      "manufacturer": "Ivasim",
+      "location": "Ivanić-Grad",
+      "year": ""
+    },
+    {
+      "name": "Ivel Z3",
+      "manufacturer": "Ivasim",
+      "location": "Ivanić-Grad",
+      "year": ""
+    },
+    {
+      "name": "DB 5300",
+      "manufacturer": "Digitron",
+      "location": "Buje",
+      "year": ""
+    },
+    {
+      "name": "TERA 3",
+      "manufacturer": "Tehničar/Digitron",
+      "location": "Zagreb",
+      "year": ""
+    },
+    {
+      "name": "KAG–A2",
+      "manufacturer": "Velebit/Ivasim",
+      "location": "Zagreb",
+      "year": "1980."
+    },
+    {
+      "name": "KAG-AL-100",
+      "manufacturer": "Apple /Velebit",
+      "location": "Zagreb",
+      "year": ""
+    }
+  ],
+  "meta": {
+    "title": "8-bitna računala hrvatske proizvodnje - Free Download",
+    "description": "Pregled osmobitnih računala proizvedenih u Hrvatskoj, s proizvođačima i mjestima proizvodnje. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "8-bitna računala hrvatske proizvodnje | ListBase",
+    "seo_description": "Download 8-bitna računala hrvatske proizvodnje — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://hr.wikipedia.org/wiki/Ra%C4%8Dunalna_djelatnost_u_Hrvatskoj"
+    ]
+  }
+}

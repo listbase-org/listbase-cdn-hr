@@ -1,8 +1,8 @@
 {
   "lang": "hr",
-  "generated": "2027-01-01T02:16:26.696Z",
-  "total_datasets": 616,
-  "total_records": 840574,
+  "generated": "2027-01-02T02:15:14.131Z",
+  "total_datasets": 617,
+  "total_records": 840585,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -14607,6 +14607,31 @@
         "xlsx": {
           "name": "hr-opremljenost-kucanstava-trajnim-dobrima_HR.xlsx",
           "size": 10083
+        }
+      }
+    },
+    {
+      "id": "hr-osmobitna-racunala",
+      "name": "8-bitna računala hrvatske proizvodnje",
+      "category": "tech",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "manufacturer",
+        "location",
+        "year"
+      ],
+      "source": "https://hr.wikipedia.org/wiki/Ra%C4%8Dunalna_djelatnost_u_Hrvatskoj",
+      "updated": "2027-01",
+      "size": 2940,
+      "files": {
+        "csv": {
+          "name": "hr-osmobitna-racunala_HR.csv",
+          "size": 489
+        },
+        "xlsx": {
+          "name": "hr-osmobitna-racunala_HR.xlsx",
+          "size": 7144
         }
       }
     },
